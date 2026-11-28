@@ -1,0 +1,44 @@
+name: NYC & Boston pull (3 times a day)
+
+on:
+  schedule:
+    # Morning, midday and evening, Montreal time (UTC-5 in winter): 07:40, 12:40 and 18:40.
+    # Offset from the Canada book's runs so the two LinkedIn sweeps don't overlap.
+    - cron: "40 12,17,23 * * *"
+  workflow_dispatch:        # "Run workflow" button for an on-demand refresh
+  push:                     # rebuild right away when the engine or the employer list changes
+    branches: [main]
+    paths: ["us_tn.py", "template_tn.html", "reqs.py", "data/tn_boards.json", ".github/workflows/tn.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tn-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: America/Toronto
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python us_tn.py
+      - name: Save the page
+        run: |
+          git config user.name  "position-book-bot"
+          git config user.email "position-book-bot@users.noreply.github.com"
+          git add docs/tn.html data/tn_seen.json data/tn_reqs.json
+          git diff --cached --quiet || git commit -m "NYC & Boston book for $(date +%F-%H%M)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push && break
+            sleep 15
+          done

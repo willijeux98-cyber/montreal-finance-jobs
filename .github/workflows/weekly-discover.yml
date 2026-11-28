@@ -26,6 +26,8 @@ jobs:
         run: python rc_directory.py && python directories.py
       - name: Find every firm's job board
         run: python discover.py && python clean_boards.py
+      - name: Re-check the NYC & Boston employer boards
+        run: python tn_discover.py
       - name: Save the board list
         run: |
           git config user.name  "position-book-bot"
