@@ -33,7 +33,7 @@ import requests
 import reqs
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-TEMPLATE = os.path.join(ROOT, "template_tn.html")
+TEMPLATE = os.path.join(ROOT, "template.html")   # the same page as the Canada book, switched to this book by CONF
 OUT = os.path.join(ROOT, "docs", "tn.html")
 BOARDS = os.path.join(ROOT, "data", "tn_boards.json")
 SEEN_PATH = os.path.join(ROOT, "data", "tn_seen.json")
@@ -519,12 +519,60 @@ def boards():
     return out, len(out), errors
 
 
+# ------------------------------------------------------------------------------------------------ industry (for the map)
+IND_FIN = re.compile(r"bank|capital|financ|securities|asset|invest|fund|trading|markets?\b|insur|assur|mutual|\blife\b|credit|"
+                     r"payment|\bpay\b|fintech|brokerage|wealth|equity|advisors|lending|mortgage|citi\b|morgan|goldman|fidelity|"
+                     r"state street|\bbny\b|jane street|point72|\baqr\b|two sigma|citadel|robinhood|affirm|brex|\bramp\b|sofi|"
+                     r"chime|betterment|gemini|carta|nasdaq|\bice\b|s&p|moody|broadridge|dtcc|metlife|prudential|\baig\b|"
+                     r"travelers|hancock|tiaa|guardian|new york life|blackrock|vanguard|schwab|jefferies|lazard|barclays|"
+                     r"deutsche|\bubs\b|bnp|mizuho|nomura|\btd\b|\brbc\b|\bbmo\b|cibc|scotiabank|wells fargo|jpmorgan|chase|"
+                     r"american express|mastercard|\bvisa\b|paypal|bloomberg|\bion\b|hudson river|\bimc\b|schonfeld|dv trading|"
+                     r"clear street|alphasense|\bbill\b|plaid|stripe|marqeta|toast|mufg|ss&c|marsh|lseg|pimco|invesco|"
+                     r"franklin|alliancebernstein|northern trust|wellington|voya|hartford|liberty mutual|massmutual|axa", re.I)
+IND_HEALTH = re.compile(r"health|hospital|medical|medicine|clinic|pharma|therapeut|\bbio|langone|sinai|sloan|dana-farber|brigham|"
+                        r"\bcvs\b|pfizer|moderna|vertex|biogen|takeda|thermo|boston scientific|oscar|zocdoc|one medical|"
+                        r"pathai|\bro\b|hims|cityblock|children|\bcare\b|amylyx|genomic|diagnostic|dental|nurs", re.I)
+IND_SERV = re.compile(r"consult|deloitte|accenture|kpmg|pwc|\bey\b|ernst|capgemini|cognizant|infosys|wipro|\btcs\b|tata|\bibm\b|"
+                      r"slalom|epam|globant|ltimindtree|mphasis|virtusa|hexaware|staffing|recruit|talent|search partners|"
+                      r"robert half|insight global|teksystems|randstad|kforce|apex|collabera|cyber ?coders|dice|"
+                      r"\bllp\b|law\b|mcguirewoods|advisory", re.I)
+IND_TECH = re.compile(r"software|tech|\bai\b|data|cloud|systems|labs?\b|digital|\.io|app|platform|cyber|security|network|"
+                      r"datadog|mongodb|gitlab|twilio|elastic|okta|hubspot|klaviyo|braze|squarespace|etsy|peloton|duolingo|"
+                      r"spotify|palantir|notion|harvey|cohere|perplexity|supabase|vanta|cursor|replit|linear|hex\b|writer|"
+                      r"modal|decagon|sierra|warp|sigma|compass|seatgeek|cargurus|simplisafe|formlabs|recorded future|"
+                      r"new relic|trade desk|attentive|justworks|ziprecruiter|rapid7|akamai|dell|verizon|google|microsoft|"
+                      r"amazon|meta\b|apple|ibm|oracle|salesforce|adobe|intuit|whoop|commvault|juniper|pluralsight|highlevel", re.I)
+
+
+def industry(company):
+    for cat, rx in (("fin", IND_FIN), ("health", IND_HEALTH), ("services", IND_SERV), ("tech", IND_TECH)):
+        if rx.search(company or ""):
+            return cat
+    return "other"
+
+
+AREA_NAME = {"nyc": "New York area", "bos": "Boston area", "remote": "Remote US"}
+HAVE_YEARS = 5
+
+
 # ------------------------------------------------------------------------------------------------ build
 CO_STOP = re.compile(r"\b(inc|corp|corporation|ltd|limited|llc|lp|plc|co|company|group|the|holdings?|na|n\.a)\b\.?", re.I)
 
 
 def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", CO_STOP.sub(" ", (s or "").lower())).strip()
+
+
+CO_SUFFIX = re.compile(r"[,\s]+(inc\.?|incorporated|llc|l\.l\.c\.?|llp|lp|l\.p\.?|ltd\.?|limited|plc|corp\.?|corporation|"
+                       r"co\.?|company)$", re.I)
+
+
+def tidy_co(c):
+    """'State Street Corporation' -> 'State Street', 'Wellington Management Company, LLP' -> 'Wellington Management'."""
+    c, prev = (c or "").strip(), None
+    while prev != c:
+        prev, c = c, CO_SUFFIX.sub("", c).strip(" ,")
+    return c or prev
 
 
 def main():
@@ -579,6 +627,14 @@ def main():
             j["_rank"] = rank
             kept[key] = j
     jobs = list(kept.values())
+    # one name per employer: "Wellington Management Company, LLP" and "Wellington Management" are the same firm
+    for j in jobs:
+        j["c"] = tidy_co(j["c"])
+    by_key = {}
+    for j in jobs:
+        by_key.setdefault(norm(j["c"]), set()).add(j["c"])
+    for j in jobs:
+        j["c"] = min(by_key[norm(j["c"])], key=lambda n: (len(n), n))
     print(f"{sum(read.values())} postings read; {len(jobs)} in NYC / Boston / remote US on a systems track")
 
     # read each posting (cached): citizenship / clearance bars, sponsorship, years asked, pay
@@ -646,9 +702,13 @@ def main():
             s -= 1
         s = max(1, min(10, s))
         pay = j.get("pay") or (tuple(r["pay"]) if r.get("pay") else None)
-        final.append(dict(s=s, c=j["c"], t=j["t"], l=j["l"], u=j["u"], a=j.get("age"), k=j["k"], ar=j["a"],
-                          lv=lv, v=v, y=r.get("yrs"), p=list(pay) if pay else None, o=j["src"],
-                          rd=bool(r)))
+        yrs = r.get("yrs")
+        # the Canada book's row shape, so both books share one page (template.html)
+        final.append(dict(s=s, c=j["c"], cat=industry(j["c"]), t=j["t"], l=j["l"], u=j["u"], a=j.get("age"), m=True, w="",
+                          o="" if j["src"] == "Employer board" else j["src"], g=TRACK_NAME[j["k"]].lower(), lv=lv,
+                          k=j["k"], st=j["k"], ad=None, tm=False, ev=False, pv="", ct=AREA_NAME[j["a"]], ar=j["a"],
+                          r=dict(y=yrs, gap=yrs - HAVE_YEARS, h=HAVE_YEARS) if yrs is not None else None,
+                          v=v, p=list(pay) if pay else None, rd=bool(r)))
 
     # new = first seen today
     try:
@@ -676,8 +736,9 @@ def main():
                 read=read, errors=errors, barred=barred, boards=len(json.load(open(BOARDS, encoding="utf-8"))) if os.path.exists(BOARDS) else 0,
                 firms=len({j["c"] for j in final}), li=STATS, li_read=li_read)
     page = open(TEMPLATE, encoding="utf-8").read()
-    payload = json.dumps({"meta": meta, "jobs": final}, ensure_ascii=True).replace("<", "\\u003c")
-    page = page.replace("/*__DATA__*/null", payload)
+    payload = json.dumps({"meta": meta, "jobs": final, "alive": sorted(live)}, ensure_ascii=True).replace("<", "\\u003c")
+    page = page.replace("/*__DATA__*/null", payload).replace("/*__CONF__*/null", '{"mode": "tn"}')
+    page = page.replace("<title>Position Book</title>", "<title>NYC &amp; Boston · Position Book</title>")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     open(OUT, "w", encoding="utf-8").write(page)
     print(f"{len(final)} roles on the page ({barred} dropped for citizenship / clearance), "

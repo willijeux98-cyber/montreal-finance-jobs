@@ -8,7 +8,7 @@ on:
   workflow_dispatch:        # "Run workflow" button for an on-demand refresh
   push:                     # rebuild right away when the engine or the employer list changes
     branches: [main]
-    paths: ["us_tn.py", "template_tn.html", "reqs.py", "data/tn_boards.json", ".github/workflows/tn.yml"]
+    paths: ["us_tn.py", "template.html", "reqs.py", "data/tn_boards.json", ".github/workflows/tn.yml"]
 
 permissions:
   contents: write

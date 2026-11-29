@@ -27,7 +27,8 @@ Canadian on TN status (USMCA "Computer Systems Analyst" category).
 - `us_tn.py` reads LinkedIn (NYC metro, Greater Boston, remote US), eFinancialCareers, Built In NYC and Built In
   Boston, Remotive, RemoteOK and the Greenhouse / Lever / Ashby / Workday boards in `data/tn_boards.json`, keeps the
   systems tracks (systems analyst, business and solutions analyst, support and reliability, software), reads each
-  posting (cached in `data/tn_reqs.json`) and writes `docs/tn.html` from `template_tn.html`.
+  posting (cached in `data/tn_reqs.json`) and writes `docs/tn.html` from the same `template.html` as the Canada book
+  (switched to this book by `CONF = {"mode": "tn"}`), so both pages share one design.
 - Score out of 10: the title's track (systems analyst 10, programmer and business-systems analyst 9, business analyst
   and support / SRE 8, software 7), +1 for the profile's stack or finance in the title, +1 when the posting says it
   sponsors visas, -1 when it says it won't, -1 for junior or manager titles, -1 for 10+ years asked. Postings that

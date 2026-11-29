@@ -398,7 +398,72 @@ mark{background:rgba(255,214,10,.38);color:inherit;border-radius:3px;padding:0 1
   .p-f{padding-inline:20px}
   .firm-stats b{font-size:24px}
 }
-@media (max-width:430px){.brand{font-size:0;gap:0}.links{gap:0}.links a{padding:7px 8px}}
+@media (max-width:430px){.brand{font-size:0;gap:0}.links{gap:0}.links a{padding:7px 8px}.books a{padding:0 10px}}
+
+/* ---------------------------------------------------------------- book switch (Canada / NYC · Boston) */
+.books{display:inline-flex;padding:2px;border-radius:999px;background:var(--fill);flex:none}
+.books a{height:30px;display:inline-flex;align-items:center;padding:0 13px;border-radius:999px;color:var(--ink-2);font-size:13px;font-weight:500;white-space:nowrap;transition:background .2s var(--ease),color .2s var(--ease)}
+.books a:hover{text-decoration:none;color:var(--ink)}
+.books a[aria-current="page"]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1),0 0 0 .5px rgba(0,0,0,.04)}
+.books .s{display:none}
+@media (max-width:720px){.books .l{display:none}.books .s{display:inline}.links a[data-nav="market"]{display:none}}
+
+/* ---------------------------------------------------------------- active filters */
+.active{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;min-height:0}
+.active:empty{display:none}
+.active .lh{font-size:12px;font-weight:600;color:var(--faint);margin-right:4px}
+.af{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 4px 0 12px;border-radius:999px;background:var(--blue-soft);color:var(--blue-ink);font-size:13px;font-weight:500;border:0;cursor:pointer;white-space:nowrap}
+.af:hover{background:rgba(0,113,227,.14)}
+.af .x{width:22px;height:22px;border-radius:50%;display:grid;place-items:center}
+.af .x .ico{width:10px;height:10px;stroke-width:2.4}
+.af-clear{border:0;background:none;color:var(--mute);font-size:13px;font-weight:500;cursor:pointer;padding:4px 8px;border-radius:999px}
+.af-clear:hover{color:var(--ink);background:var(--fill)}
+
+/* ---------------------------------------------------------------- sticky toolbar (wide screens) */
+@media (min-width:901px){
+  .tools.stick{position:sticky;top:52px;z-index:20;margin-inline:-14px;padding:10px 14px;border-radius:0 0 16px 16px;background:rgba(251,251,253,.92);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);transition:box-shadow .25s var(--ease)}
+  .tools.stick.stuck{box-shadow:0 1px 0 var(--hair),0 8px 24px -16px rgba(0,0,0,.18)}
+  .grp-h{top:118px}
+}
+
+/* ---------------------------------------------------------------- market at a glance */
+.mk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mk-card{background:var(--card);border-radius:var(--r-l);box-shadow:var(--sh-1),inset 0 0 0 1px var(--hair);padding:20px 20px 16px;min-width:0;display:flex;flex-direction:column}
+.mk-card.wide{grid-column:1/-1}
+.mk-card h3{margin:0;font-family:var(--display);font-size:17px;font-weight:600;letter-spacing:-.022em}
+.mk-card .cap{margin:3px 0 14px;font-size:12.5px;color:var(--mute)}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.mk-card.wide .bars{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.bar{width:100%;display:grid;grid-template-columns:minmax(0,46%) minmax(36px,1fr) minmax(2.6em,auto);gap:10px;align-items:center;padding:5px 6px;margin:0 -6px;border:0;border-radius:10px;background:none;text-align:left;cursor:pointer;font-size:13.5px;color:var(--ink-2);transition:background .2s var(--ease)}
+.bar:hover{background:var(--alt)}
+.bar[aria-pressed="true"]{background:var(--blue-soft);color:var(--blue-ink)}
+.bar .lb{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .tk{height:10px;border-radius:999px;background:var(--fill);overflow:hidden}
+.bar .fl{display:block;height:100%;border-radius:999px;background:var(--ink-2);transform-origin:left;animation:grow .7s var(--spring) both}
+.bar .fl.b{background:linear-gradient(90deg,var(--blue),var(--violet))}
+.bar .fl.g{background:var(--green)}.bar .fl.a{background:var(--amber)}.bar .fl.m{background:var(--ghost)}
+.bar .n{text-align:right;font-variant-numeric:tabular-nums;color:var(--faint);font-size:12.5px;white-space:nowrap}
+.mk-card.wide .bar{grid-template-columns:minmax(0,40%) minmax(36px,1fr) minmax(4.6em,auto)}
+.bar[aria-pressed="true"] .n{color:var(--blue-ink)}
+.bar[disabled]{cursor:default;opacity:.45}
+@keyframes grow{from{transform:scaleX(0)}}
+.cols5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:end;height:150px;margin-top:auto}
+.col5{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;gap:6px;border:0;background:none;padding:4px 2px 0;border-radius:10px;cursor:pointer;transition:background .2s var(--ease)}
+.col5:hover{background:var(--alt)}
+.col5[aria-pressed="true"]{background:var(--blue-soft)}
+.col5 .v{font-size:12.5px;color:var(--mute);font-variant-numeric:tabular-nums;text-align:center}
+.col5 .pl{border-radius:8px 8px 3px 3px;min-height:3px;transform-origin:bottom;animation:rise .7s var(--spring) both}
+.col5 .lb{font-family:var(--display);font-weight:600;font-size:15px;text-align:center;color:var(--ink)}
+@keyframes rise{from{transform:scaleY(0)}}
+.mk-foot{margin-top:12px;padding-top:10px;border-top:1px solid var(--hair);font-size:12.5px;color:var(--mute)}
+.mk-foot b{color:var(--ink);font-variant-numeric:tabular-nums}
+.pill.pay{background:none;box-shadow:inset 0 0 0 1px var(--hair-2);color:var(--ink-2)}
+.guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.guide .mk-card p,.guide .mk-card li{font-size:14px;color:var(--ink-2);margin:0;line-height:1.5}
+.guide ul{margin:6px 0 0;padding-left:18px}
+.guide li+li{margin-top:6px}
+@media (max-width:900px){.mk-grid,.guide{grid-template-columns:repeat(2,minmax(0,1fr))}.mk-card.wide .bars{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.mk-grid,.guide{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -407,11 +472,15 @@ mark{background:rgba(255,214,10,.38);color:inherit;border-radius:3px;padding:0 1
 <header class="gnav" id="gnav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Position Book, back to top"><span class="mk" aria-hidden="true"><i></i></span>Position Book</a>
+    <nav class="books" aria-label="Books">
+      <a href="index.html" data-book="ca"><span class="l">Canada</span><span class="s">CA</span></a>
+      <a href="tn.html" data-book="tn"><span class="l">NYC · Boston</span><span class="s">NYC·BOS</span></a>
+    </nav>
     <nav class="links" aria-label="Sections">
       <a href="#roles" data-nav="roles">Roles</a>
+      <a href="#market" data-nav="market">Market</a>
       <a href="#firms" data-nav="firms">Firms</a>
       <a href="#pipeline" data-nav="pipeline">Pipeline<span class="n" id="nav-pipe" hidden></span></a>
-      <a href="tn.html" data-nav="tn">NYC · Boston</a>
     </nav>
     <span class="updated" id="updated"></span>
   </div>
@@ -430,11 +499,11 @@ mark{background:rgba(255,214,10,.38);color:inherit;border-radius:3px;padding:0 1
     <section class="sec wrap" id="roles" aria-labelledby="roles-title">
       <div class="sec-head rv">
         <div><h2 id="roles-title">Every city. <span class="dim">One book.</span></h2>
-        <p>Pick a city and a seat. Every role clears the analyst-level bar before it gets here.</p></div>
+        <p id="roles-sub">Pick a city and a seat. Every role clears the analyst-level bar before it gets here.</p></div>
       </div>
       <div class="cities rv"><div class="track" id="cities" role="group" aria-label="City"></div></div>
       <div class="seats rv" id="seats" role="group" aria-label="Seat"></div>
-      <div class="tools rv">
+      <div class="tools stick rv" id="tools">
         <div class="search" id="search-box">
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <input id="q" type="search" placeholder="Search roles, firms, seats" aria-label="Search roles, firms and seats" autocomplete="off">
@@ -454,15 +523,29 @@ mark{background:rgba(255,214,10,.38);color:inherit;border-radius:3px;padding:0 1
         </div>
         <div class="seg" id="sort" role="group" aria-label="Sort"><button data-v="best">Best match</button><button data-v="new">Newest</button></div>
       </div>
+      <div class="active" id="active" aria-live="polite"></div>
       <div class="board rv" id="board">
         <div class="board-h" id="board-h"></div>
         <div id="list"></div>
       </div>
     </section>
 
+    <section class="sec wrap" id="market" aria-labelledby="market-title">
+      <div class="sec-head rv">
+        <div><h2 id="market-title">The market. <span class="dim">At a glance.</span></h2>
+        <p id="market-sub">Where the roles are, how strong they are and who is hiring, for whatever you have picked above. Tap any bar to filter the list.</p></div>
+      </div>
+      <div class="mk-grid rv" id="mk"></div>
+    </section>
+
+    <section class="sec wrap" id="guide-sec" hidden aria-labelledby="guide-title">
+      <div class="sec-head rv"><div><h2 id="guide-title"></h2><p id="guide-sub"></p></div></div>
+      <div class="guide rv" id="guide"></div>
+    </section>
+
     <section class="sec wrap" id="firms" aria-labelledby="firms-title">
       <div class="sec-head rv">
-        <div><h2 id="firms-title">The firms. <span class="dim">At a glance.</span></h2>
+        <div><h2 id="firms-title">The firms. <span class="dim">On the map.</span></h2>
         <p id="map-lede">Every firm with an open match. Taller towers hold better and deeper opportunities.</p></div>
       </div>
       <div class="map rv">
@@ -490,7 +573,7 @@ mark{background:rgba(255,214,10,.38);color:inherit;border-radius:3px;padding:0 1
   <div class="wrap">
     <div><h4>Scoring</h4><p id="scoring"></p></div>
     <div><h4>Coverage</h4><p id="coverage"></p></div>
-    <div><h4>Your data</h4><p>Saved roles and your pipeline live in this browser only. Back them up from the Pipeline before switching devices.</p></div>
+    <div><h4>Your data</h4><p id="yourdata">Saved roles and your pipeline live in this browser only. Back them up from the Pipeline before switching devices.</p></div>
   </div>
 </footer>
 
@@ -500,27 +583,57 @@ mark{background:rgba(255,214,10,.38);color:inherit;border-radius:3px;padding:0 1
 
 <script>
 const DATA = /*__DATA__*/null;
+const CONF = /*__CONF__*/null;
+const TN = !!(CONF && CONF.mode === "tn");   // the NYC & Boston book (us_tn.py); the Canada book (fetch.py) leaves CONF null
 const JOBS = ((DATA && DATA.jobs) || []).filter(j => j.ct);
 const META = (DATA && DATA.meta) || {run:"-", boards:0, scanned:0, errors:[]};
 
-/* ---------------------------------------------------------------- vocabulary */
+/* ---------------------------------------------------------------- vocabulary (one per book) */
 const MIN = 6, STRONG = 9;
-const GROUPS = [[10, "Top match", "A seat on your path, and you clear the bar it sets."], [9, "Strong match", "Within about a year of the bar, or one small gap."],
+const GROUPS = TN ? [
+  [10, "Top match", "A systems-analyst seat that maps cleanly to TN, at your level."],
+  [9, "Strong match", "Systems or business-systems work, or a clean seat with one small catch."],
+  [8, "Good match", "Business-analyst, support or reliability work, or software on your stack."],
+  [7, "Worth a shot", "Software engineering: TN works when the duties lean on analysis and design."],
+  [6, "Long shot", "Says it won't sponsor, or sits well above or below your level."]] : [
+  [10, "Top match", "A seat on your path, and you clear the bar it sets."], [9, "Strong match", "Within about a year of the bar, or one small gap."],
   [8, "Good match", "A real shot with a sharp application."], [7, "Worth a shot", "A stretch on experience, or a smaller seat. Apply selectively."],
   [6, "Long shot", "The posting asks for a good deal more than you have. Only if the firm is a real target."]];
 const LABEL = {10:"Top match", 9:"Strong match", 8:"Good match", 7:"Worth a shot", 6:"Long shot"};
-const SEATS = [["pe", "Private equity & VC"], ["hf", "Hedge funds"], ["am", "Asset management"], ["ib", "Investment banking"], ["st", "Sales & trading"],
+const SEATS = TN ? [["csa", "Systems analyst"], ["bsa", "Business & solutions analyst"], ["ops", "Support & reliability"], ["swe", "Software engineering"]] :
+  [["pe", "Private equity & VC"], ["hf", "Hedge funds"], ["am", "Asset management"], ["ib", "Investment banking"], ["st", "Sales & trading"],
   ["credit", "Credit"], ["research", "Research"], ["real", "Real assets"], ["deals", "Corp dev & advisory"], ["quant", "Quant & risk"]];
 const SEAT_NAME = Object.fromEntries(SEATS);
-const FIRM_TYPE = {pension:"Pension & institutional investor", pe_vc:"Private markets", am:"Asset manager", hedge:"Hedge fund & trading", re:"Real estate investor",
+const FIRM_TYPE = TN ? {fin:"Financial services", tech:"Technology", health:"Healthcare & life sciences", services:"Consulting & IT services", other:"Other employer"} :
+  {pension:"Pension & institutional investor", pe_vc:"Private markets", am:"Asset manager", hedge:"Hedge fund & trading", re:"Real estate investor",
   insurer:"Insurer", ib:"Bank & dealer", markets:"Markets & research", advisory:"Deal advisory", corpdev:"Corporate M&A", open:"Other firm"};
-const DISTRICTS = [{name:"BUY SIDE", cats:["pension", "pe_vc", "hedge", "am", "re", "insurer", "open"]}, {name:"SELL SIDE", cats:["ib", "markets"]}, {name:"ADVISORY & CORPORATE", cats:["advisory", "corpdev"]}];
-const PROFILE = ["CFA Level I passed", "Level II candidate", "About two years in", "M&A exposure", "English and French"];
-const ANYWHERE = new Set(["Canada", "Remote", "Multiple cities"]);
+const DISTRICTS = TN ? [{name:"FINANCE", cats:["fin"]}, {name:"TECHNOLOGY", cats:["tech"]}, {name:"HEALTHCARE", cats:["health"]}, {name:"SERVICES & OTHER", cats:["services", "other"]}] :
+  [{name:"BUY SIDE", cats:["pension", "pe_vc", "hedge", "am", "re", "insurer", "open"]}, {name:"SELL SIDE", cats:["ib", "markets"]}, {name:"ADVISORY & CORPORATE", cats:["advisory", "corpdev"]}];
+const TYPE_GROUPS = TN ? null : [["buy", "Buy side", ["pension", "pe_vc", "hedge", "am", "re", "insurer"]], ["sell", "Banks & markets", ["ib", "markets"]],
+  ["adv", "Advisory & corporate", ["advisory", "corpdev"]], ["other", "Other firms", ["open"]]];
+const PROFILE = TN ? ["Canadian citizen, TN status", "Computer Systems Analyst", "About five years in", "C#/.NET, AWS, SQL", "CFA Level II"] :
+  ["CFA Level I passed", "Level II candidate", "About two years in", "M&A exposure", "English and French"];
+const YEARS_HAVE = TN ? 5 : 2;
+const ANYWHERE = new Set(TN ? [] : ["Canada", "Remote", "Multiple cities"]);
 const cityKey = j => ANYWHERE.has(j.ct) ? "any" : j.ct;
 const STAGES = [["saved", "Saved"], ["applied", "Applied"], ["interview", "Interview"], ["offer", "Offer"], ["closed", "Closed"]];
-const SCORING = "Each role gets a personal score out of 10. Only investing, banking, M&amp;A, deal-advisory, markets, research, quant and investment-risk seats are kept, and only at analyst level: nothing titled manager, director or VP, no internships, and nothing whose posting asks for more than three years. The score starts from the firm and the seat, then reads the posting itself: the years it asks for against yours, and hard requirements such as a CFA charter, MBA or CPA. A named city and a recent posting add a small lift. 6 and above are listed; 6 is a long shot.";
-const EXPLAIN = "The score starts from the firm and the seat, then reads the posting itself: the years it asks for against your roughly two (about one on M&amp;A work, none in an investment seat), plus hard requirements such as a CFA charter, MBA or CPA. Meeting the bar adds a point; every year short takes points off. A posting that names its city and one posted this week get a small lift. Fixed rules for one profile, not a prediction of your chances.";
+const WORD = TN ? {
+  firm:"employer", firms:"employers", Firm:"Employer", seat:"track", Seat:"Track", seats:"tracks", allPlaces:"All areas", everywhere:"across both areas",
+  type:"Industry", search:"Search roles, employers, tracks", store:"position-book-tn-", title:"NYC & Boston · Position Book",
+  rolesTitle:'Every area. <span class="dim">One book.</span>', rolesSub:"Pick an area and a track. Roles that need US citizenship or a security clearance never get here.",
+  firmsTitle:'The employers. <span class="dim">On the map.</span>'} : {
+  firm:"firm", firms:"firms", Firm:"Firm", seat:"seat", Seat:"Seat", seats:"seats", allPlaces:"All Canada", everywhere:"across Canada",
+  type:"Firm type", search:"Search roles, firms, seats", store:"position-book-", title:"Position Book",
+  rolesTitle:'Every city. <span class="dim">One book.</span>', rolesSub:"Pick a city and a seat. Every role clears the analyst-level bar before it gets here.",
+  firmsTitle:'The firms. <span class="dim">On the map.</span>'};
+const SCORING = TN ? "Each role gets a score out of 10 for a Canadian on TN status in the Computer Systems Analyst category. The title sets the start: systems analyst 10, programmer and business-systems analyst 9, business analyst and support or reliability engineering 8, software engineering 7. Then the posting itself: +1 for the profile&rsquo;s stack (.NET, C#, AWS, SQL, Java) or finance in the title, +1 when it says it sponsors visas, &minus;1 when it says it won&rsquo;t, &minus;1 for junior or manager titles and &minus;1 for 10+ years asked. Roles that need US citizenship or a security clearance are dropped." :
+  "Each role gets a personal score out of 10. Only investing, banking, M&amp;A, deal-advisory, markets, research, quant and investment-risk seats are kept, and only at analyst level: nothing titled manager, director or VP, no internships, and nothing whose posting asks for more than three years. The score starts from the firm and the seat, then reads the posting itself: the years it asks for against yours, and hard requirements such as a CFA charter, MBA or CPA. A named city and a recent posting add a small lift. 6 and above are listed; 6 is a long shot.";
+const EXPLAIN = TN ? "The title sets the start (how cleanly it maps to TN&rsquo;s Computer Systems Analyst category), then the posting adjusts it: the profile&rsquo;s stack or finance in the title, what it says about visa sponsorship, the level of the title and the years it asks for. Fixed rules for one profile, not a prediction of your chances." :
+  "The score starts from the firm and the seat, then reads the posting itself: the years it asks for against your roughly two (about one on M&amp;A work, none in an investment seat), plus hard requirements such as a CFA charter, MBA or CPA. Meeting the bar adds a point; every year short takes points off. A posting that names its city and one posted this week get a small lift. Fixed rules for one profile, not a prediction of your chances.";
+const GUIDE = TN ? {title:'TN in one page. <span class="dim">The practical bits.</span>', sub:"What a Canadian needs to take one of these roles. A quick guide, not legal advice.", cards:[
+  ["What the category needs", ["Canadian citizenship (permanent residents don&rsquo;t qualify).", "A bachelor&rsquo;s degree, or a post-secondary diploma plus three years of experience.", "A US employer&rsquo;s offer for systems analysis and design work, not pure coding."]],
+  ["At the border", ["An offer letter describing the duties in systems-analyst terms, with title, pay and dates.", "Degree, transcripts and reference letters for your experience.", "Passport and the fee. Granted at the port of entry or pre-flight inspection, for up to three years, renewable."]],
+  ["Reading the badges", ["<b>Sponsors visas</b>: the posting says so, so visas are routine there.", "<b>No sponsorship</b>: a TN needs no petition, so many of these still hire on TN. Ask the recruiter.", "<b>Track</b>: systems and business-systems analyst seats map most cleanly to TN."]]]} : null;
 
 /* what the posting asks for, against where you are */
 const yr = n => String(Math.round(n * 2) / 2);
@@ -545,7 +658,10 @@ function domainText(d){
   if(has("ops")) return "in operations";
   return "of relevant experience";
 }
-const haveText = h => h >= 2 ? "You have about two" : h >= 1 ? "You have about one, on M&A work" : "You have none in that kind of seat";
+const haveText = h => TN ? "You have about five" : h >= 2 ? "You have about two" : h >= 1 ? "You have about one, on M&A work" : "You have none in that kind of seat";
+const money = n => "$" + Math.round(n / 1000) + "K";
+const payText = p => p ? money(p[0]) + (p[1] !== p[0] ? "–" + money(p[1]) : "") : "";
+const VISA = {spon:["ok", "Sponsors visas"], nospon:["far", "No sponsorship"]};
 
 /* ---------------------------------------------------------------- icons (24px grid) */
 const ico = (d, cls) => '<svg class="ico' + (cls ? " " + cls : "") + '" viewBox="0 0 24 24" aria-hidden="true">' + d + '</svg>';
@@ -573,7 +689,7 @@ function jobKey(u){
   if(m) return "gh:" + m[1];
   return u.split("?")[0];
 }
-const KEY = "position-book-applied-v3", OLD_KEYS = ["position-book-applied-v2", "position-book-applied"];
+const KEY = WORD.store + "applied-v3", OLD_KEYS = TN ? ["-", "-"] : ["position-book-applied-v2", "position-book-applied"];
 let tracked = {};   // jobKey -> {u, t, c, l, s, cat, d, st}
 function upgrade(u, a){ const k = jobKey(u); if(!tracked[k]) tracked[k] = Object.assign({u}, a); }
 try{
@@ -589,7 +705,7 @@ const save = () => { try{ localStorage.setItem(KEY, JSON.stringify(tracked)); }c
 const stageOf = u => { const t = tracked[jobKey(u)]; return t ? (t.st || "applied") : null; };
 const isOff = u => { const s = stageOf(u); return !!s && s !== "saved"; };   // applied or later leaves the open list
 
-const SEEN_KEY = "position-book-seen-v1";
+const SEEN_KEY = WORD.store + "seen-v1";
 let sinceVisit = new Set();
 try{
   const raw = JSON.parse(localStorage.getItem(SEEN_KEY) || "null");
@@ -613,7 +729,7 @@ const postedLong = j => j.a == null ? "Date not given" : j.a === 0 ? "Today" : j
 const today = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
 const fmtDay = d => d ? new Date(d + "T12:00:00").toLocaleDateString("en-CA", {month:"short", day:"numeric"}) : "Earlier";
 const seatOf = j => SEAT_NAME[j.st] || cap(j.g) || "";
-const place = j => j.ct === "Canada" ? "Across Canada" : j.ct === "Remote" ? "Remote, Canada" : j.ct || "Canada";
+const place = j => TN ? j.ct : j.ct === "Canada" ? "Across Canada" : j.ct === "Remote" ? "Remote, Canada" : j.ct || "Canada";
 const typeOf = j => FIRM_TYPE[j.cat] || "";
 const sClass = s => s >= 10 ? "s10" : s >= 9 ? "s9" : s >= 8 ? "s8" : "s7";
 const labelOf = s => LABEL[Math.max(6, Math.min(10, s))] || "Match";
@@ -628,18 +744,22 @@ function hl(text, q){
 const inReach = j => !!(j.r && ((j.r.gap != null && j.r.gap <= 1) || (j.r.y == null && j.r.jr)));
 
 /* ---------------------------------------------------------------- state */
-const S = {view:"book", city:"all", seat:"all", quick:"all", q:"", posted:0, source:"all", conf:0, sort:"best", firm:null, peek:null, limit:60};
+const S = {view:"book", city:"all", seat:"all", quick:"all", q:"", posted:0, source:"all", conf:0, sort:"best", firm:null, peek:null, limit:60,
+  score:0, tg:"all", pay:-1, visa:"all"};
+const PAY_BANDS = [["Under $100K", 0, 100000], ["$100K–150K", 100000, 150000], ["$150K–200K", 150000, 200000], ["$200K+", 200000, 1e9]];
+const payBand = j => j.p ? PAY_BANDS.findIndex(([, lo, hi]) => j.p[1] >= lo && j.p[1] < hi) : -1;
+const typeGroup = j => TYPE_GROUPS ? (TYPE_GROUPS.find(g => g[2].includes(j.cat)) || TYPE_GROUPS[3])[0] : j.cat;
 const slug = c => c === "any" ? "canada" : fold(c).replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
 try{
   const u = new URLSearchParams(location.search);
   const c = u.get("city"), st = u.get("seat");
   let saved = {};
-  try{ saved = JSON.parse(localStorage.getItem("position-book-view") || "{}") || {}; }catch(e){}
+  try{ saved = JSON.parse(localStorage.getItem(WORD.store + "view") || "{}") || {}; }catch(e){}
   const hit = c && JOBS.map(cityKey).find(k => slug(k) === fold(c));
   S.city = c ? (hit || "all") : (saved.city || "all");
   S.seat = st && SEAT_NAME[st] ? st : (saved.seat || "all");
 }catch(e){}
-const hay = j => fold(j.t + " " + j.c + " " + seatOf(j) + " " + (j.g || "") + " " + typeOf(j) + " " + j.l + " " + j.ct);
+const hay = j => fold(j.t + " " + j.c + " " + seatOf(j) + " " + (j.g || "") + " " + typeOf(j) + " " + j.l + " " + j.ct + (j.v ? " " + VISA[j.v][1] : ""));
 function matches(j, ignore){
   ignore = ignore || {};
   if(isOff(j.u)) return false;
@@ -653,16 +773,20 @@ function matches(j, ignore){
     if(S.quick === "reach" && !inReach(j)) return false;
     if(S.quick === "saved" && stageOf(j.u) !== "saved") return false;
   }
-  if(S.posted && !(j.n || (j.a != null && j.a <= S.posted))) return false;
-  if(S.source === "direct" && j.o) return false;
-  if(S.source === "net" && !j.o) return false;
+  if(!ignore.posted && S.posted && !(j.n || (j.a != null && j.a <= S.posted))) return false;
+  if(!ignore.source && S.source === "direct" && j.o) return false;
+  if(!ignore.source && S.source === "net" && !j.o) return false;
   if(S.conf && !j.m) return false;
+  if(!ignore.score && S.score && (S.score === MIN ? j.s > MIN : j.s !== S.score)) return false;
+  if(!ignore.tg && S.tg !== "all" && typeGroup(j) !== S.tg) return false;
+  if(!ignore.pay && S.pay >= 0 && payBand(j) !== S.pay) return false;
+  if(!ignore.visa && S.visa !== "all" && (S.visa === "none" ? !!j.v : j.v !== S.visa)) return false;
   return true;
 }
 const openJobs = () => JOBS.filter(j => !isOff(j.u));
 const pipelineCount = () => Object.values(tracked).filter(t => (t.st || "applied") !== "saved").length;
 function remember(){
-  try{ localStorage.setItem("position-book-view", JSON.stringify({city:S.city, seat:S.seat})); }catch(e){}
+  try{ localStorage.setItem(WORD.store + "view", JSON.stringify({city:S.city, seat:S.seat})); }catch(e){}
   try{
     const u = new URL(location.href);
     if(S.city !== "all") u.searchParams.set("city", slug(S.city)); else u.searchParams.delete("city");
@@ -702,18 +826,30 @@ function hero(){
     $("#h-roles").textContent = open.length ? plural(open.length, "role") + "." : "Every seat.";
     $("#h-yours").textContent = strong ? strong.toLocaleString("en-CA") + " made for you." : "Scored for you.";
     const cities = new Set(open.filter(j => !ANYWHERE.has(j.ct)).map(j => j.ct)).size;
-    $("#lede").innerHTML = "Every analyst-level seat in Canadian high finance. Private equity, hedge funds, banking, markets and more, read three times a day from " +
+    $("#lede").innerHTML = TN ?
+      "Every systems seat in the <b>New York</b> and <b>Boston</b> areas, plus remote US: systems analyst, business systems, support and software roles, read three times a day from LinkedIn, Built In, eFinancialCareers and " +
+      "<b>" + Number(META.boards || 0).toLocaleString("en-CA") + " employers&rsquo; own hiring systems</b>, then scored for a Canadian on TN status." :
+      "Every analyst-level seat in Canadian high finance. Private equity, hedge funds, banking, markets and more, read three times a day from " +
       "<b>" + Number(META.boards || 0).toLocaleString("en-CA") + " firms&rsquo; own hiring systems</b>" + (cities > 1 ? " across " + cities + " cities" : "") + ", then scored against your profile.";
     $("#profile").innerHTML = '<span class="lh">Scored for</span>' + PROFILE.map(p => '<span class="p">' + esc(p) + '</span>').join("");
     heroDone = true;
   }
-  const st = [[new Set(open.map(j => j.c)).size, "Firms hiring", ""], [strong, "Strong matches", "acc"], [open.filter(isNew).length, "New this week", ""], [pipelineCount(), "In your pipeline", ""]];
+  const st = [[new Set(open.map(j => j.c)).size, WORD.Firm + "s hiring", ""], [strong, "Strong matches", "acc"], [open.filter(isNew).length, "New this week", ""], [pipelineCount(), "In your pipeline", ""]];
   const host = $("#stats");
   if(!host.children.length) host.innerHTML = st.map(([v, k, c]) => '<li class="' + c + '"><b data-v="0">0</b><span>' + k + '</span></li>').join("");
   host.querySelectorAll("b").forEach((b, i) => countUp(b, st[i][0]));
 }
 function coverage(){
   const net = META.net || {};
+  if(TN){
+    const r = META.read || {};
+    let t = "Read from LinkedIn (New York metro, Greater Boston and remote US), Built In NYC and Built In Boston, eFinancialCareers, Remotive, RemoteOK and " +
+      Number(META.boards || 0).toLocaleString("en-CA") + " employers&rsquo; own Greenhouse, Lever, Ashby and Workday boards. " +
+      Object.values(r).reduce((a, b) => a + b, 0).toLocaleString("en-CA") + " postings screened in the last build; " + Number(META.barred || 0).toLocaleString("en-CA") +
+      " dropped for needing US citizenship or a security clearance. Rebuilt three times a day.";
+    if(META.errors && META.errors.length) t += ' <span class="warn">Unreachable in this build: ' + esc(META.errors.slice(0, 8).map(e => e.split(":")[0]).join(", ")) + (META.errors.length > 8 ? " and " + (META.errors.length - 8) + " more" : "") + '.</span>';
+    $("#coverage").innerHTML = t; $("#scoring").innerHTML = SCORING; return;
+  }
   let h = "Read directly from " + Number(META.boards || 0).toLocaleString("en-CA") + " firms&rsquo; own hiring systems: pensions, banks, dealers, asset managers, hedge funds, and the private-equity, venture and M&amp;A boutiques listed by the CVCA, PMAC and R&eacute;seau Capital" +
     (net.read ? ". Then LinkedIn, eFinancialCareers and the federal Job Bank, Canada-wide, for anything those miss" : "") +
     ". " + Number(META.scanned || 0).toLocaleString("en-CA") + " postings screened in the last build; rebuilt three times a day: morning, midday and evening.";
@@ -730,7 +866,7 @@ function cities(){
   const size = new Map(); JOBS.forEach(j => { if(!isOff(j.u)) size.set(cityKey(j), (size.get(cityKey(j)) || 0) + 1); });   // a stable order: by the whole book, not the current filter
   const order = Array.from(all).filter(c => c !== "any").sort((a, b) => (size.get(b) || 0) - (size.get(a) || 0) || a.localeCompare(b, "fr-CA"));
   if(all.has("any")) order.push("any");
-  const defs = [["all", "All Canada", base.length]].concat(order.map(c => [c, c === "any" ? "Multi-city & remote" : c, n.get(c) || 0]).filter(d => d[2] || d[0] === S.city));
+  const defs = [["all", WORD.allPlaces, base.length]].concat(order.map(c => [c, c === "any" ? "Multi-city & remote" : c, n.get(c) || 0]).filter(d => d[2] || d[0] === S.city));
   $("#cities").innerHTML = defs.map(([k, name, c]) => '<button class="city" data-k="' + esc(k) + '" aria-pressed="' + (S.city === k) + '">' + esc(name) + '<span class="n">' + c.toLocaleString("en-CA") + '</span></button>').join("");
   $("#cities").querySelectorAll(".city").forEach(b => b.onclick = () => {
     S.city = b.dataset.k; S.firm = null; S.limit = 60; remember(); render();
@@ -740,7 +876,7 @@ function cities(){
 function seats(){
   const base = JOBS.filter(j => matches(j, {seat:true}));
   const n = {}; base.forEach(j => n[j.st] = (n[j.st] || 0) + 1);
-  const defs = [["all", "All seats", base.length]].concat(SEATS.map(([k, name]) => [k, name, n[k] || 0]).filter(d => d[2] || d[0] === S.seat));
+  const defs = [["all", "All " + WORD.seats, base.length]].concat(SEATS.map(([k, name]) => [k, name, n[k] || 0]).filter(d => d[2] || d[0] === S.seat));
   $("#seats").innerHTML = defs.map(([k, name, c]) => '<button class="seat" data-k="' + k + '" aria-pressed="' + (S.seat === k) + '">' + esc(name) + '<span class="n">' + c + '</span></button>').join("");
   $("#seats").querySelectorAll(".seat").forEach(b => b.onclick = () => { S.seat = S.seat === b.dataset.k && b.dataset.k !== "all" ? "all" : b.dataset.k; S.limit = 60; remember(); render(); });
 }
@@ -750,8 +886,7 @@ function quick(){
     ["reach", "Within reach", base.filter(inReach).length, ""], ["saved", "Saved", base.filter(j => stageOf(j.u) === "saved").length, ""]];
   $("#quick").innerHTML = defs.filter(d => d[2] || d[0] === S.quick).map(([k, name, c, pre]) => '<button class="qb" data-k="' + k + '" aria-pressed="' + (S.quick === k) + '">' + pre + name + '<span class="n">' + c + '</span></button>').join("");
   $("#quick").querySelectorAll(".qb").forEach(b => b.onclick = () => { S.quick = S.quick === b.dataset.k ? "all" : b.dataset.k; S.limit = 60; render(); });
-  $("#firm-tag").innerHTML = S.firm ? '<span class="firm-tag">' + esc(S.firm) + '<button id="firm-x" aria-label="Show all firms">' + I.xs + '</button></span>' : "";
-  const fx = $("#firm-x"); if(fx) fx.onclick = () => { S.firm = null; render(); };
+  $("#firm-tag").innerHTML = "";   // the firm filter now shows with the others, in the "Showing" row
   const k = (S.posted ? 1 : 0) + (S.source !== "all" ? 1 : 0) + (S.conf ? 1 : 0);
   $("#more-n").hidden = !k; $("#more-n").textContent = k;
   document.querySelectorAll(".pop .seg").forEach(sg => sg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(String(S[sg.dataset.f]) === b.dataset.v))));
@@ -767,8 +902,12 @@ function rowHtml(j){
     '<button class="row-main cols" data-open="' + esc(j.u) + '" aria-label="' + esc(j.t + ", " + j.c + ", " + place(j) + ", " + labelOf(j.s) + " " + j.s) + '">' +
       '<span class="sc">' + j.s + '</span>' +
       '<span class="role"><span class="t">' + hl(j.t, q) + '</span><span class="f"><span>' + hl(j.c, q) + '</span>' +
-        (fresh(j) ? '<i class="dotn" title="New since your last visit"></i>' : "") + reqTag(j) + (j.o ? '<span class="pill via">via ' + esc(j.o) + '</span>' : "") + '</span>' +
-        '<span class="m"><span>' + esc(place(j)) + '</span><span aria-hidden="true">·</span><span class="sn">' + esc(seatOf(j)) + '</span><span aria-hidden="true">·</span><span>' + posted(j) + '</span></span></span>' +
+        (fresh(j) ? '<i class="dotn" title="New since your last visit"></i>' : "") + reqTag(j) +
+        (j.v ? '<span class="pill ' + VISA[j.v][0] + '">' + VISA[j.v][1] + '</span>' : "") + (j.p ? '<span class="pill pay">' + payText(j.p) + '</span>' : "") +
+        (j.o ? '<span class="pill via">via ' + esc(j.o) + '</span>' : "") + '</span>' +
+        '<span class="m"><span>' + esc(place(j)) + '</span><span aria-hidden="true">·</span><span>' + posted(j) + '</span>' +
+        (j.p ? '<span aria-hidden="true">·</span><span>' + payText(j.p) + '</span>' : "") + (j.v === "spon" ? '<span aria-hidden="true">·</span><span style="color:var(--green)">Sponsors</span>' : "") +
+        '<span aria-hidden="true">·</span><span class="sn">' + esc(seatOf(j)) + '</span></span></span>' +
       '<span class="area">' + hl(seatOf(j), q) + '</span>' +
       '<span class="loc">' + esc(place(j)) + '</span>' +
       '<span class="when">' + posted(j) + '</span><span></span>' +
@@ -780,7 +919,7 @@ function list(){
   if(S.sort === "new") rows.sort((a, b) => (b.n - a.n) || ((a.a ?? 999) - (b.a ?? 999)) || b.s - a.s);
   else rows.sort((a, b) => b.s - a.s || (b.n - a.n) || ((a.a ?? 999) - (b.a ?? 999)));
   const total = openJobs().length;
-  const where = S.city === "all" ? "across Canada" : S.city === "any" ? "posted multi-city or remote" : "in " + S.city;
+  const where = S.city === "all" ? WORD.everywhere : S.city === "any" ? "posted multi-city or remote" : "in " + S.city;
   $("#board-h").innerHTML = '<b>' + rows.length.toLocaleString("en-CA") + '</b>' + (rows.length === 1 ? " role " : " roles ") + esc(where) + (S.seat !== "all" ? " · " + esc(SEAT_NAME[S.seat]) : "") + (rows.length !== total ? '<span style="margin-left:auto">of ' + total.toLocaleString("en-CA") + '</span>' : "");
   const host = $("#list");
   const shown = rows.slice(0, S.limit);
@@ -810,7 +949,7 @@ function emptyState(){
   if(S.quick === "new") return box(I.inbox, "No new roles this week", "Nothing new has cleared the bar here in the last seven days. The book is rebuilt three times a day.", "Show all roles");
   return box(I.pin, "Nothing open on these filters", "Try another city or seat, or clear the filters to see the whole book.", "Reset filters");
 }
-function resetAll(){ S.quick = "all"; S.q = ""; S.posted = 0; S.source = "all"; S.conf = 0; S.firm = null; S.seat = "all"; S.city = "all"; $("#q").value = ""; remember(); render(); }
+function resetAll(){ S.quick = "all"; S.q = ""; S.posted = 0; S.source = "all"; S.conf = 0; S.firm = null; S.seat = "all"; S.city = "all"; S.score = 0; S.tg = "all"; S.pay = -1; S.visa = "all"; $("#q").value = ""; remember(); render(); }
 
 /* ---------------------------------------------------------------- firm map */
 let mapFirms = [];
@@ -845,13 +984,13 @@ function buildMap(){
   });
   const W = Math.max(x - DGAP + 40, 700);
   mapFirms = order;
-  const where = S.city === "all" ? "across Canada" : S.city === "any" ? "posting multi-city or remote" : "in " + S.city;
-  $("#map-lede").textContent = "Every firm with an open match " + where + (S.seat !== "all" ? " in " + SEAT_NAME[S.seat].toLowerCase() : "") + ". Taller towers hold better and deeper opportunities.";
+  const where = S.city === "all" ? WORD.everywhere : S.city === "any" ? "posting multi-city or remote" : "in " + S.city;
+  $("#map-lede").textContent = "Every " + WORD.firm + " with an open match " + where + (S.seat !== "all" ? " in " + SEAT_NAME[S.seat].toLowerCase() : "") + ". Taller towers hold better and deeper opportunities.";
   if(!order.length){
-    $("#map-scroll").innerHTML = '<div class="empty" style="padding:56px 16px"><span class="glyph">' + I.tower + '</span><b>No firms on these filters</b><p>Pick another city or seat to fill the skyline.</p></div>';
+    $("#map-scroll").innerHTML = '<div class="empty" style="padding:56px 16px"><span class="glyph">' + I.tower + '</span><b>No ' + WORD.firms + ' on these filters</b><p>Pick another ' + (TN ? "area" : "city") + ' or ' + WORD.seat + ' to fill the skyline.</p></div>';
     $("#map-cap").textContent = ""; $("#leaders").innerHTML = ""; $("#map-note").textContent = ""; return;
   }
-  let g = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" role="group" aria-label="Firm map, ' + order.length + ' firms">' +
+  let g = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" role="group" aria-label="' + WORD.Firm + ' map, ' + order.length + ' ' + WORD.firms + '">' +
     '<defs><linearGradient id="towerFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6E6EB"/><stop offset="1" stop-color="#F0F0F3"/></linearGradient></defs>';
   g += '<text class="grid-t" x="' + (LEFT - 12) + '" y="20" text-anchor="end">Score</text>';
   [6, 7, 8, 9, 10].forEach(s => {
@@ -875,9 +1014,9 @@ function buildMap(){
     g += '<text class="dist" x="' + m.x0 + '" y="' + (BASE + 28) + '">' + m.name + '<tspan fill="var(--faint)" font-weight="400">  ' + m.n + '</tspan></text>';
   });
   $("#map-scroll").innerHTML = g + '</svg>';
-  $("#map-cap").textContent = plural(totalFirms, "firm") + " · " + plural(JOBS.filter(j => matches(j, {firm:true, quick:true})).length, "role");
+  $("#map-cap").textContent = plural(totalFirms, WORD.firm) + " · " + plural(JOBS.filter(j => matches(j, {firm:true, quick:true})).length, "role");
   $("#map-key").innerHTML = '<span><i class="k10"></i>10</span><span><i class="k9"></i>9</span><span><i class="k8"></i>8</span><span><i class="k7"></i>6–7</span><span><i class="kn"></i>New this week</span>';
-  $("#map-note").textContent = totalFirms > MAP_MAX ? "Showing the " + MAP_MAX + " strongest of " + totalFirms + " firms. Pick a city or seat to see the rest." : "";
+  $("#map-note").textContent = totalFirms > MAP_MAX ? "Showing the " + MAP_MAX + " strongest of " + totalFirms + " " + WORD.firms + ". Pick a " + (TN ? "place" : "city") + " or " + WORD.seat + " to see the rest." : "";
   const lead = firms.slice().sort((a, b) => b.best - a.best || b.js.length - a.js.length || b.strong - a.strong).slice(0, 6);
   $("#leaders").innerHTML = '<span class="lh">Deepest benches</span>' + lead.map(f =>
     '<button data-firm-lead="' + esc(f.c) + '">' + esc(f.c) + '<span>' + f.best + ' · ' + plural(f.js.length, "role") + '</span></button>').join("");
@@ -997,7 +1136,33 @@ function closePanel(){
   if(S.peek){ S.peek = null; dimMap(); }
   if(lastFocus && document.contains(lastFocus)) lastFocus.focus({preventScroll:true});
 }
+const STACK_RX = /\.net\b|\bc#|\baws\b|azure|\bsql\b|java\b|servicenow|dynatrace|kafka|terraform|python|fintech|banking|financial|trading|wealth|insurance|payments|capital markets/i;
+function evidenceTN(j){
+  const L = [], r = j.r;
+  L.push({csa:["ok", "Systems-analyst title: the cleanest fit for TN’s Computer Systems Analyst category"],
+    bsa:["ok", "Business-systems or solutions analyst: fits TN when the offer letter stresses systems analysis"],
+    ops:["mid", "Support or reliability engineering: frame the duties as systems analysis and design"],
+    swe:["mid", "Software engineering: TN works when the duties lean on analysis and design, not pure coding"]}[j.st] || ["mid", "Systems role"]);
+  const m = String(j.t).match(STACK_RX);
+  if(m) L.push(["ok", "On the profile’s ground: " + m[0].replace(/^./, c => c.toUpperCase()) + " in the title"]);
+  if(j.v === "spon") L.push(["ok", "The posting says it sponsors visas"]);
+  else if(j.v === "nospon") L.push(["warn", "The posting says it won’t sponsor. A TN needs no petition, so ask the recruiter whether TN works"]);
+  else if(j.rd) L.push(["mid", "The posting doesn’t mention visa sponsorship"]);
+  if(r && r.y != null){
+    const ask = "Asks for " + barText(r).replace("Up to", "up to").replace("yrs", "years") + ". ";
+    L.push(r.gap <= 0 ? ["ok", ask + "You have about five: you meet it."] : r.gap <= 1 ? ["mid", ask + "You have about five: close enough to argue."] : ["warn", ask + "You have about five: a stretch."]);
+  } else if(!j.rd) L.push(["mid", "The posting couldn’t be read, so this is scored from the title alone"]);
+  const lv = {Senior:["ok", "Senior title, at your level"], Mid:["ok", "Mid-level title, at or just under your level"],
+    Junior:["mid", "Junior title, below your level"], "Manager+":["mid", "Manager title, a step above an individual-contributor seat"]}[j.lv];
+  if(lv) L.push(lv);
+  if(j.p) L.push(["ok", "Pays " + payText(j.p) + " a year"]);
+  L.push(j.ct === "Remote US" ? ["mid", "Remote US: on TN you would still live and work in the US"] : ["ok", "Based in the " + j.ct + (j.l && j.l !== j.ct ? " (" + j.l + ")" : "")]);
+  if(j.a != null && j.a <= 7) L.push(["ok", "Posted " + postedLong(j).toLowerCase()]);
+  else if(j.a != null && j.a > 30) L.push(["mid", "Open for more than a month"]);
+  return L;
+}
 function evidence(j){
+  if(TN) return evidenceTN(j);
   const L = [], core = ["pension", "pe_vc", "am", "hedge"].includes(j.cat), r = j.r;
   L.push([core || j.cat === "re" ? "ok" : "mid", (FIRM_TYPE[j.cat] || "Firm") + (core ? ", a core buy-side employer" : "")]);
   if(j.g) L.push([j.k === "strong" || j.k === "quant" ? "ok" : "mid", cap(j.g) + (j.k === "strong" || j.k === "quant" ? " seat, on your target path" : " seat")]);
@@ -1040,7 +1205,8 @@ function openRole(u, from){
   let h = '<div class="p-h"><span class="crumb">' + (panelStack.length ? '<button id="p-back">' + I.back + esc(panelStack[0]) + '</button>' : esc(typeOf(r) || "Role")) + '</span>' +
     '<button class="icon-b" id="p-close" aria-label="Close">' + I.x + '</button></div><div class="p-b">';
   h += '<div class="p-firm"><button data-firm="' + esc(r.c) + '">' + esc(r.c) + '</button></div><h2 class="p-title" id="p-title" data-first tabindex="-1">' + esc(r.t) + '</h2>';
-  if(j) h += '<div class="p-tags"><span class="pill">' + esc(place(j)) + '</span>' + (seatOf(j) ? '<span class="pill">' + esc(seatOf(j)) + '</span>' : "") + reqTag(j) + (isNew(j) ? '<span class="pill ok">' + (j.n ? "New today" : "Posted " + postedLong(j).toLowerCase()) + '</span>' : "") + '</div>';
+  if(j) h += '<div class="p-tags"><span class="pill">' + esc(place(j)) + '</span>' + (seatOf(j) ? '<span class="pill">' + esc(seatOf(j)) + '</span>' : "") + reqTag(j) +
+    (j.v ? '<span class="pill ' + VISA[j.v][0] + '">' + VISA[j.v][1] + '</span>' : "") + (j.p ? '<span class="pill pay">' + payText(j.p) + '</span>' : "") + (isNew(j) ? '<span class="pill ok">' + (j.n ? "New today" : "Posted " + postedLong(j).toLowerCase()) + '</span>' : "") + '</div>';
   if(r.s){
     h += '<div class="scorebox ' + sClass(r.s) + '">' + ringHtml(r.s) + '<span class="lbl">' + labelOf(r.s) + '</span>' +
       '<span class="sub">Personal relevance, out of 10. <button id="why-score" aria-expanded="false" aria-controls="explain">How it works</button></span>' +
@@ -1051,9 +1217,11 @@ function openRole(u, from){
     (j && j.r && j.r.q ? '<figure class="req-q"><blockquote>&ldquo;' + esc(j.r.q) + '&rdquo;</blockquote><figcaption>From the posting</figcaption></figure>' : "") + '</div>';
   if(j && j.ad) h += '<div class="p-sec"><h3>How to pitch it</h3><p class="pitch">' + esc(j.ad) + '</p></div>';
   h += '<div class="p-sec"><h3>Details</h3><dl class="facts">' +
-    '<dt>Seat</dt><dd>' + esc((j && seatOf(j)) || cap(r.g) || "Not specified") + '</dd>' +
-    '<dt>Firm type</dt><dd>' + esc(typeOf(r) || "—") + '</dd>' +
+    '<dt>' + WORD.Seat + '</dt><dd>' + esc((j && seatOf(j)) || cap(r.g) || "Not specified") + '</dd>' +
+    '<dt>' + WORD.type + '</dt><dd>' + esc(typeOf(r) || "—") + '</dd>' +
     '<dt>Location</dt><dd>' + esc(r.l || (j ? place(j) : "Not stated")) + '</dd>' +
+    (j && j.p ? '<dt>Pay</dt><dd>' + payText(j.p) + ' a year, as posted</dd>' : "") +
+    (TN && j ? '<dt>Visa</dt><dd>' + (j.v === "spon" ? "Says it sponsors" : j.v === "nospon" ? "Says it won’t sponsor (TN may still work)" : j.rd ? "Not mentioned" : "Posting not read yet") + '</dd>' : "") +
     '<dt>Posted</dt><dd>' + (j ? postedLong(j) : "—") + (j && j.n ? ' · <span style="color:var(--green)">new today</span>' : "") + '</dd>' +
     '<dt>Source</dt><dd>' + (r.o ? "Found via " + esc(r.o) : "The firm&rsquo;s own job board") + '</dd>' +
     '<dt>Status</dt><dd>' + esc(status) + (t && t.d ? " · " + fmtDay(t.d) : "") + '</dd></dl></div>';
@@ -1100,27 +1268,162 @@ function bindPanelCommon(){
   document.querySelectorAll("#panel [data-firm]").forEach(b => b.onclick = () => openFirm(b.dataset.firm));
 }
 
+/* ---------------------------------------------------------------- active filters: everything that narrows the list, one tap to undo */
+const QUICK_NAME = {new:"New", strong:"Strong matches", reach:"Within reach", saved:"Saved"};
+function activeFilters(){
+  const A = [];
+  if(S.city !== "all") A.push([S.city === "any" ? "Multi-city & remote" : S.city, () => S.city = "all"]);
+  if(S.seat !== "all") A.push([SEAT_NAME[S.seat], () => S.seat = "all"]);
+  if(S.firm) A.push([S.firm, () => S.firm = null]);
+  if(S.quick !== "all") A.push([QUICK_NAME[S.quick], () => S.quick = "all"]);
+  if(S.score) A.push([S.score === MIN ? "Score 6 and under" : "Score " + S.score, () => S.score = 0]);
+  if(S.tg !== "all") A.push([TYPE_GROUPS ? TYPE_GROUPS.find(g => g[0] === S.tg)[1] : FIRM_TYPE[S.tg], () => S.tg = "all"]);
+  if(S.pay >= 0) A.push(["Pay " + PAY_BANDS[S.pay][0], () => S.pay = -1]);
+  if(S.visa !== "all") A.push([{spon:"Sponsors visas", nospon:"Says no sponsorship", none:"Visa not mentioned"}[S.visa], () => S.visa = "all"]);
+  if(S.posted) A.push([S.posted <= 1 ? "Posted since yesterday" : "Posted within " + S.posted + " days", () => S.posted = 0]);
+  if(S.source !== "all") A.push([S.source === "direct" ? "Own boards only" : "Job sites only", () => S.source = "all"]);
+  if(S.conf) A.push(["City confirmed", () => S.conf = 0]);
+  if(S.q) A.push(["“" + $("#q").value.trim() + "”", () => { S.q = ""; $("#q").value = ""; }]);
+  const host = $("#active");
+  if(!A.length){ host.innerHTML = ""; return; }
+  host.innerHTML = '<span class="lh">Showing</span>' + A.map(([name], i) => '<button class="af" data-af="' + i + '" aria-label="Remove filter: ' + esc(name) + '">' + esc(name) + '<span class="x">' + I.xs + '</span></button>').join("") +
+    (A.length > 1 ? '<button class="af-clear" id="af-clear">Clear all</button>' : "");
+  host.querySelectorAll("[data-af]").forEach(b => b.onclick = () => { A[+b.dataset.af][1](); S.limit = 60; remember(); render(); });
+  const c = $("#af-clear"); if(c) c.onclick = resetAll;
+}
+
+/* ---------------------------------------------------------------- market at a glance: every chart filters the list */
+function barsHtml(rows, key, max, cls){
+  return '<ul class="bars">' + rows.map(([k, label, n, c2]) =>
+    '<li><button class="bar" data-mk="' + key + '" data-v="' + esc(k) + '" aria-pressed="' + (String(S[key]) === String(k)) + '"' + (n ? "" : " disabled") + ' aria-label="' + esc(label) + ', ' + n + ' roles">' +
+    '<span class="lb">' + esc(label) + '</span><span class="tk"><span class="fl ' + (c2 || cls || "") + '" style="width:' + (max ? Math.max(2, n / max * 100) : 0).toFixed(1) + '%"></span></span><span class="n">' + n.toLocaleString("en-CA") + '</span></button></li>').join("") + '</ul>';
+}
+function card(title, cap, body, foot, wide){
+  return '<div class="mk-card' + (wide ? " wide" : "") + '"><h3>' + title + '</h3><p class="cap">' + cap + '</p>' + body + (foot ? '<div class="mk-foot">' + foot + '</div>' : "") + '</div>';
+}
+function market(){
+  const cards = [];
+  // match quality: one column per score
+  const sb = JOBS.filter(j => matches(j, {score:true}));
+  const sc = [10, 9, 8, 7, 6].map(s => [s, sb.filter(j => s === MIN ? j.s <= MIN : j.s === s).length]);
+  const smax = Math.max(1, ...sc.map(x => x[1]));
+  const COL = {10:"var(--t10)", 9:"var(--t9)", 8:"var(--t8)", 7:"var(--t7)", 6:"var(--fill-2)"};
+  cards.push(card("Match quality", "Roles by score out of 10", '<div class="cols5">' + sc.map(([s, n]) =>
+    '<button class="col5" data-mk="score" data-v="' + s + '" aria-pressed="' + (S.score === s) + '" aria-label="Score ' + s + ', ' + n + ' roles"><span class="v">' + n + '</span>' +
+    '<span class="pl" style="height:' + (n / smax * 96).toFixed(1) + 'px;background:' + COL[s] + '"></span><span class="lb">' + (s === MIN ? "≤6" : s) + '</span></button>').join("") + '</div>',
+    '<b>' + sb.filter(j => j.s >= STRONG).length + '</b> strong matches (9+) of <b>' + sb.length + '</b>'));
+  // where
+  const cb = JOBS.filter(j => matches(j, {city:true})), cm = new Map();
+  cb.forEach(j => cm.set(cityKey(j), (cm.get(cityKey(j)) || 0) + 1));
+  const cr = Array.from(cm).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([k, n]) => [k, k === "any" ? "Multi-city & remote" : k, n, "b"]);
+  cards.push(card("Where", (TN ? "Roles by area" : "Roles by city") + (cm.size > 8 ? ", top 8 of " + cm.size : ""), barsHtml(cr, "city", Math.max(1, ...cr.map(r => r[2]))),
+    cr.length ? '<b>' + esc(cr[0][1]) + '</b> leads with <b>' + Math.round(cr[0][2] / Math.max(1, cb.length) * 100) + '%</b> of roles' : ""));
+  // seats / tracks
+  const tb = JOBS.filter(j => matches(j, {seat:true})), tm = {};
+  tb.forEach(j => tm[j.st] = (tm[j.st] || 0) + 1);
+  const tr = SEATS.map(([k, name]) => [k, name, tm[k] || 0, "b"]).filter(r => r[2]).sort((a, b) => b[2] - a[2]);
+  const best = tr.map(([k]) => [k, tb.filter(j => j.st === k && j.s >= STRONG).length]).sort((a, b) => b[1] - a[1])[0];
+  cards.push(card(TN ? "Tracks" : "Seats", "Roles by " + WORD.seat, barsHtml(tr, "seat", Math.max(1, ...tr.map(r => r[2]))),
+    best && best[1] ? 'Most strong matches: <b>' + esc(SEAT_NAME[best[0]]) + '</b> (' + best[1] + ')' : ""));
+  // freshness (cumulative windows)
+  const fb = JOBS.filter(j => matches(j, {posted:true}));
+  const within = d => fb.filter(j => j.n || (j.a != null && j.a <= d)).length;
+  const fr = [[1, "Since yesterday", within(1), "g"], [7, "This week", within(7), "g"], [14, "Last 2 weeks", within(14), "g"], [30, "Last 30 days", within(30), "g"]];
+  cards.push(card("Freshness", "Roles posted within each window", barsHtml(fr, "posted", Math.max(1, fb.length)),
+    '<b>' + fb.filter(j => j.a == null).length + '</b> with no posting date · <b>' + fb.filter(j => j.a != null && j.a > 30).length + '</b> older than 30 days'));
+  if(TN){
+    const pb = JOBS.filter(j => matches(j, {pay:true})), withPay = pb.filter(j => j.p);
+    const pr = PAY_BANDS.map(([name], i) => [i, name, withPay.filter(j => payBand(j) === i).length, "g"]);
+    const mids = withPay.map(j => (j.p[0] + j.p[1]) / 2).sort((a, b) => a - b);
+    cards.push(card("Pay", "Top of the posted range, where the posting gives one", barsHtml(pr, "pay", Math.max(1, ...pr.map(r => r[2]))),
+      mids.length ? 'Median midpoint <b>' + money(mids[Math.floor(mids.length / 2)]) + '</b> · <b>' + withPay.length + '</b> of ' + pb.length + ' show pay' : "No pay ranges on these filters"));
+    const vb = JOBS.filter(j => matches(j, {visa:true}));
+    const vr = [["spon", "Says it sponsors", vb.filter(j => j.v === "spon").length, "g"], ["none", "Doesn’t say", vb.filter(j => !j.v).length, "m"],
+      ["nospon", "Says it won’t", vb.filter(j => j.v === "nospon").length, "a"]];
+    cards.push(card("Visa signal", "What each posting says about sponsorship", barsHtml(vr, "visa", Math.max(1, vb.length)),
+      "A TN needs no petition: “won’t sponsor” often still allows TN."));
+  } else {
+    const gb = JOBS.filter(j => matches(j, {tg:true}));
+    const gr = TYPE_GROUPS.map(([k, name, cats]) => [k, name, gb.filter(j => cats.includes(j.cat)).length, "b"]).filter(r => r[2]);
+    cards.push(card("Firm types", "Who the roles are with", barsHtml(gr, "tg", Math.max(1, ...gr.map(r => r[2]))),
+      '<b>' + new Set(gb.map(j => j.c)).size + '</b> firms hiring on these filters'));
+    const ob = JOBS.filter(j => matches(j, {source:true}));
+    const orr = [["direct", "Firms’ own boards", ob.filter(j => !j.o).length, "b"], ["net", "Job sites", ob.filter(j => j.o).length, "m"]];
+    cards.push(card("Sources", "Where each role was found", barsHtml(orr, "source", Math.max(1, ob.length)),
+      "Own boards are read directly; job sites fill in firms without one."));
+  }
+  // who is hiring (wide)
+  const hb = JOBS.filter(j => matches(j, {firm:true})), hm = new Map();
+  hb.forEach(j => { const f = hm.get(j.c) || {n:0, best:0, strong:0}; f.n++; f.best = Math.max(f.best, j.s); if(j.s >= STRONG) f.strong++; hm.set(j.c, f); });
+  const hr = Array.from(hm).sort((a, b) => b[1].strong - a[1].strong || b[1].n - a[1].n || b[1].best - a[1].best).slice(0, 12);
+  const hmax = Math.max(1, ...hr.map(([, f]) => f.n));
+  cards.push(card("Who’s hiring", "The " + WORD.firms + " with the most strong matches, then the most roles. Tap one to see its roles.",
+    '<ul class="bars">' + hr.map(([c, f]) => '<li><button class="bar" data-firmbar="' + esc(c) + '" aria-pressed="' + (S.firm === c) + '" aria-label="' + esc(c) + ', ' + f.n + ' roles, best ' + f.best + '">' +
+      '<span class="lb">' + esc(c) + '</span><span class="tk"><span class="fl b" style="width:' + Math.max(2, f.n / hmax * 100).toFixed(1) + '%"></span></span><span class="n">' + f.n + (f.strong ? ' · ' + f.strong + '★' : "") + '</span></button></li>').join("") + '</ul>',
+    '<b>' + hm.size + '</b> ' + WORD.firms + ' on these filters · ★ = roles scored 9+', true));
+  $("#mk").innerHTML = cards.join("");
+  $("#mk").querySelectorAll("[data-mk]").forEach(b => b.onclick = () => {
+    const k = b.dataset.mk, v = b.dataset.v;
+    const val = k === "score" || k === "posted" || k === "pay" ? +v : v;
+    const off = {score:0, posted:0, pay:-1, city:"all", seat:"all", tg:"all", visa:"all", source:"all"}[k];
+    S[k] = String(S[k]) === String(val) ? off : val;
+    if(k === "city" || k === "seat") S.firm = null;
+    S.limit = 60; remember(); render(); toRoles();
+  });
+  $("#mk").querySelectorAll("[data-firmbar]").forEach(b => b.onclick = () => openFirm(b.dataset.firmbar));
+}
+function toRoles(){
+  const r = $("#roles").getBoundingClientRect();
+  if(r.top < -40 || r.top > innerHeight * .6) toast("List updated", null, "See roles");
+}
+
+/* ---------------------------------------------------------------- per-book page text */
+function setupBook(){
+  document.title = WORD.title;
+  document.querySelectorAll("[data-book]").forEach(a => a.setAttribute("aria-current", (a.dataset.book === "tn") === TN ? "page" : "false"));
+  $("#roles-title").innerHTML = WORD.rolesTitle; $("#roles-sub").textContent = WORD.rolesSub;
+  $("#firms-title").innerHTML = WORD.firmsTitle;
+  $("#q").placeholder = WORD.search;
+  document.querySelector('.links a[data-nav="firms"]').firstChild.textContent = TN ? "Employers" : "Firms";
+  if(TN){
+    $("#yourdata").textContent = "Saved roles and your pipeline live in this browser only, separately from the Canada book. Back them up from the Pipeline before switching devices.";
+    const c = document.querySelector('.pop .seg[data-f="conf"]'); if(c) c.closest(".grp").hidden = true;   // every NYC & Boston role has a known area
+  }
+  if(GUIDE){
+    $("#guide-sec").hidden = false;
+    $("#guide-title").innerHTML = GUIDE.title; $("#guide-sub").textContent = GUIDE.sub;
+    $("#guide").innerHTML = GUIDE.cards.map(([t, items]) => '<div class="mk-card"><h3>' + t + '</h3><ul>' + items.map(x => '<li>' + x + '</li>').join("") + '</ul></div>').join("");
+  }
+  const tools = $("#tools");
+  if(tools){
+    const mark = document.createElement("div"); tools.before(mark);
+    const check = () => tools.classList.toggle("stuck", mark.getBoundingClientRect().top < 53 && tools.getBoundingClientRect().top <= 53);
+    window.addEventListener("scroll", check, {passive:true}); check();
+  }
+}
+
 /* ---------------------------------------------------------------- views + render */
 function setView(v){
   S.view = v;
   $("#view-book").hidden = v === "pipeline";
   $("#view-pipeline").hidden = v !== "pipeline";
-  const active = v === "pipeline" ? "pipeline" : (location.hash === "#firms" ? "firms" : location.hash === "#roles" ? "roles" : "");
+  const active = v === "pipeline" ? "pipeline" : (["#firms", "#roles", "#market"].includes(location.hash) ? location.hash.slice(1) : "");
   document.querySelectorAll("[data-nav]").forEach(a => a.setAttribute("aria-current", a.dataset.nav === active ? "page" : "false"));
 }
 let mapSig = null;
 function render(){
-  header(); hero(); cities(); seats(); quick(); list();
-  const sig = Object.entries(tracked).map(([k, t]) => k + ":" + (t.st || "")).sort().join("|") + "#" + S.city + "#" + S.seat + "#" + S.q + "#" + S.posted + S.source + S.conf;
+  header(); hero(); cities(); seats(); quick(); activeFilters(); list(); market();
+  const sig = Object.entries(tracked).map(([k, t]) => k + ":" + (t.st || "")).sort().join("|") + "#" + S.city + "#" + S.seat + "#" + S.q + "#" + S.posted + S.source + S.conf + "#" + S.score + S.tg + S.pay + S.visa;
   if(sig !== mapSig){ mapSig = sig; buildMap(); } else dimMap();
   if(S.view === "pipeline") pipeline();
 }
 let toastT = null;
-function toast(msg, undo){
+function toast(msg, undo, go){
   const el = $("#toast");
-  el.innerHTML = '<span>' + esc(msg) + '</span>' + (undo ? '<button id="t-undo">Undo</button>' : "");
+  el.innerHTML = '<span>' + esc(msg) + '</span>' + (undo ? '<button id="t-undo">Undo</button>' : go ? '<button id="t-undo">' + esc(go) + '</button>' : "");
   el.classList.add("on");
   if(undo) $("#t-undo").onclick = () => { el.classList.remove("on"); undo(); };
+  else if(go) $("#t-undo").onclick = () => { el.classList.remove("on"); $("#roles").scrollIntoView({behavior:"smooth"}); };
   clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove("on"), 4500);
 }
 function reveal(){
@@ -1174,6 +1477,7 @@ $("#bk-in").onclick = () => {
 
 if(S.city !== "all" && !JOBS.some(j => cityKey(j) === S.city)) S.city = "all";
 if(S.seat !== "all" && !JOBS.some(j => j.st === S.seat)) S.seat = "all";
+setupBook();
 coverage();
 route();
 render();
