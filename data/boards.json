@@ -23,7 +23,7 @@
     ]
    ]
   ],
-  "careers": "https://www.lacaisse.com/en/careers",
+  "careers": "https://www.lacaisse.com/fr/carrieres",
   "rc": false
  },
  {
@@ -71,7 +71,7 @@
     ]
    ]
   ],
-  "careers": "https://www.fondsftq.com/fr-ca/carriere",
+  "careers": "https://www.fondsftq.com/erreur-404.aspx?item=%2femplois&user=espaceepargnant%5cAnonymous&site=espaceepargnant",
   "rc": false
  },
  {
@@ -81,7 +81,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.fondaction.com/nous-joindre/",
+  "careers": "https://www.fondaction.com/carrieres",
   "rc": true
  },
  {
@@ -100,7 +100,7 @@
     ]
    ]
   ],
-  "careers": "https://www.investquebec.com/fr/nous-joindre/infolettre",
+  "careers": "https://www.investquebec.com/fr/nous-joindre/nos-bureaux",
   "rc": false
  },
  {
@@ -149,7 +149,7 @@
     ]
    ]
   ],
-  "careers": "https://www.otpp.com/en-ca/careers/meet-our-team/corporate-affairs/",
+  "careers": "https://www.otpp.com/en-ca/careers/early-talent/new-graduates/",
   "rc": false
  },
  {
@@ -185,8 +185,17 @@
   "cat": "pension",
   "city": "Toronto",
   "src": "seed",
-  "boards": [],
-  "careers": null,
+  "boards": [
+   [
+    "workday",
+    [
+     "optrust",
+     "3",
+     "OPTrust"
+    ]
+   ]
+  ],
+  "careers": "https://www.optrust.com/careers",
   "rc": false
  },
  {
@@ -225,7 +234,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://myupp.ca/upp-joint-sponsors-appoint-next-chair-of-the-board-of-trustees/",
+  "careers": "https://myupp.ca/careers/",
   "rc": false
  },
  {
@@ -273,7 +282,7 @@
   "city": "Fredericton",
   "src": "seed",
   "boards": [],
-  "careers": "https://vestcor.org/en/about-us/careers/",
+  "careers": "https://vestcor.org/fr/notre-organisation/carrieres/",
   "rc": false
  },
  {
@@ -292,7 +301,7 @@
     "banquedelinfrastructureducanada"
    ]
   ],
-  "careers": "https://cib-bic.ca/en/work-with-us/research/",
+  "careers": "https://cib-bic.ca/en/about-us/careers/",
   "rc": false
  },
  {
@@ -408,7 +417,7 @@
     ]
    ]
   ],
-  "careers": "https://www.desjardins.com/fr/carriere/processus-recrutement.html?navigMW=pp",
+  "careers": "https://www.desjardins.com/en/careers.html?utm_campaign=vanity-url&utm_medium=vanity&utm_source=desjardins&utm_term=/careers/index.jsp",
   "rc": true
  },
  {
@@ -430,14 +439,14 @@
   "boards": [
    [
     "rippling",
-    "novacapexprimez"
+    "novacapexpress"
    ],
    [
     "rippling",
-    "novacapexpress"
+    "novacapexprimez"
    ]
   ],
-  "careers": "https://novacapcorp.com/fr/carrieres/",
+  "careers": "https://novacapcorp.com/careers/",
   "rc": false
  },
  {
@@ -487,7 +496,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.axiuminfra.com/carrieres/",
+  "careers": "https://www.axiuminfra.com/careers/?lang=en",
   "rc": false
  },
  {
@@ -506,7 +515,7 @@
     ]
    ]
   ],
-  "careers": "https://www.brookfield.com/careers/life-at-brookfield",
+  "careers": "https://www.brookfield.com/careers/career-opportunities",
   "rc": false
  },
  {
@@ -546,7 +555,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.clairvest.com/careers",
+  "careers": "https://www.clairvest.com/careers/",
   "rc": false
  },
  {
@@ -576,7 +585,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.imperialcap.com/careers",
+  "careers": "https://www.imperialcap.com/en/about/careers",
   "rc": false
  },
  {
@@ -611,7 +620,7 @@
     "northleafcapitalpartners"
    ]
   ],
-  "careers": "https://www.northleafcapital.com/news/northleaf-and-inovia-join-forces-accelerate-canadian-venture-ecosystem",
+  "careers": "https://www.northleafcapital.com/careers",
   "rc": false
  },
  {
@@ -631,7 +640,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://banyancapitalpartners.cclgroup.com/insight/news-jeff-wigle-joins-alex-rawlings-on-the-private-equity-podcast/",
+  "careers": "https://cclfg.cclgroup.com/careers/working-at-ccl/",
   "rc": false
  },
  {
@@ -680,7 +689,7 @@
     ]
    ]
   ],
-  "careers": "https://fengate.wd10.myworkdayjobs.com/Fengate_Careers",
+  "careers": "https://fengate.com/careers",
   "rc": false
  },
  {
@@ -715,7 +724,7 @@
     "georgian"
    ]
   ],
-  "careers": "https://georgian.io/careers",
+  "careers": "https://careers.georgian.io/jobs",
   "rc": false
  },
  {
@@ -965,7 +974,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://frontrow.ventures/en/join-us/",
+  "careers": "https://pinchtalent.com/",
   "rc": true
  },
  {
@@ -984,7 +993,7 @@
     ]
    ]
   ],
-  "careers": "https://www.ardian.com/talent/ardian-women",
+  "careers": "https://www.ardian.com/join-us",
   "rc": true
  },
  {
@@ -1057,7 +1066,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.kkr.com/careers",
+  "careers": "https://www.kkr.com/insights/asias-private-capital-opportunity",
   "rc": false
  },
  {
@@ -1235,7 +1244,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://carrieres.optimumfinancier.com/postes-disponibles",
+  "careers": "https://carrieres.optimumfinancier.com/en/available-positions",
   "rc": false
  },
  {
@@ -1314,7 +1323,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.burgundyasset.com/fr/carrieres/",
+  "careers": "https://www.burgundyasset.com/careers/",
   "rc": false
  },
  {
@@ -1387,7 +1396,7 @@
     "sprott"
    ]
   ],
-  "careers": "https://sprott.com/about-us/careers/",
+  "careers": "https://sprott.com/insights/opportunities-in-precious-metals-and-critical-materials-in-todays-market/",
   "rc": false
  },
  {
@@ -1427,7 +1436,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.hazelview.com/careers-and-culture",
+  "careers": "https://www.hazelview.com/join-us",
   "rc": false
  },
  {
@@ -1447,7 +1456,7 @@
   "city": "Calgary",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.mawer.com/en/about/careers",
+  "careers": "https://www.mawer.com/en/careers",
   "rc": false
  },
  {
@@ -1457,7 +1466,7 @@
   "city": "Vancouver",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.leithwheeler.com/careers",
+  "careers": "https://www.leithwheeler.com/careers/",
   "rc": false
  },
  {
@@ -1540,7 +1549,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.metlife.com/investments/global/about-us/careers/",
+  "careers": "https://www.metlifecareers.com/en_US/ml",
   "rc": false
  },
  {
@@ -1640,7 +1649,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.drw.com/work-at-drw/listings",
+  "careers": "https://www.drw.com/work-at-drw",
   "rc": false
  },
  {
@@ -1660,7 +1669,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.optiver.com/join-us/locations/",
+  "careers": "https://www.optiver.com/join-us/locations/austin/",
   "rc": false
  },
  {
@@ -1679,7 +1688,7 @@
     ]
    ]
   ],
-  "careers": "https://ia.ca/emploi",
+  "careers": "https://ia.ca/jobs",
   "rc": false
  },
  {
@@ -1689,7 +1698,7 @@
   "city": "Québec City",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.beneva.ca/jobs",
+  "careers": "https://www.beneva.ca/join-us",
   "rc": false
  },
  {
@@ -1708,7 +1717,7 @@
     ]
    ]
   ],
-  "careers": "https://careers.manulife.com/global/en",
+  "careers": "https://careers.manulife.com/ca/fr",
   "rc": false
  },
  {
@@ -1728,7 +1737,7 @@
   "city": "Winnipeg",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.careers.canadalife.com:443/fr.html",
+  "careers": "https://www.careers.canadalife.com:443/",
   "rc": false
  },
  {
@@ -1757,7 +1766,7 @@
     ]
    ]
   ],
-  "careers": "https://www.desjardins.com/fr/carriere/processus-recrutement.html?navigMW=pp",
+  "careers": "https://www.desjardins.com/en/careers.html?utm_campaign=vanity-url&utm_medium=vanity&utm_source=desjardins&utm_term=/careers/index.jsp",
   "rc": false
  },
  {
@@ -1816,7 +1825,7 @@
     ]
    ]
   ],
-  "careers": "https://www.td.com/us/en/personal-banking/learning/student-and-careers",
+  "careers": "https://careers.td.com/",
   "rc": true
  },
  {
@@ -1863,7 +1872,7 @@
   "city": "Edmonton",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.atb.com/company/careers/",
+  "careers": "https://www.atb.com:443/company/careers",
   "rc": false
  },
  {
@@ -2018,7 +2027,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.morganstanley.com/careers/career-opportunities-search",
+  "careers": "https://www.morganstanley.com/insights/articles/healthcare-consumerism-drives-26-b-opportunity-2026",
   "rc": false
  },
  {
@@ -2028,7 +2037,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.goldmansachs.com/careers/students",
+  "careers": "https://www.goldmansachs.com/careers/benefits",
   "rc": false
  },
  {
@@ -2038,7 +2047,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.jpmorganchase.com/careers/work-with-us",
+  "careers": "https://www.jpmorganchase.com/impact/careers-and-skills",
   "rc": false
  },
  {
@@ -2077,7 +2086,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.jefferies.com/careers/",
+  "careers": "https://www.jefferies.com/careers/experienced-professionals/",
   "rc": false
  },
  {
@@ -2087,7 +2096,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.ca-cib.com/en/careers/diversity-and-inclusion",
+  "careers": "https://www.ca-cib.com/en/careers/students-and-young-graduates",
   "rc": false
  },
  {
@@ -2116,7 +2125,7 @@
     ]
    ]
   ],
-  "careers": "https://www.tmx.com/fr/careers",
+  "careers": "https://www.tmx.com/en/careers",
   "rc": false
  },
  {
@@ -2172,7 +2181,7 @@
     "Deloitte6"
    ]
   ],
-  "careers": "https://www.deloitte.com/us/en/careers/join-deloitte/why-join-deloitte.html",
+  "careers": "https://www.deloitte.com/us/en/insights/topics/talent/board-governance-workforce-transformation-ai.html",
   "rc": true
  },
  {
@@ -2192,7 +2201,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.ey.com/en_us/careers/industry-focused-careers",
+  "careers": "https://www.ey.com/en_us/careers/assurance",
   "rc": false
  },
  {
@@ -2202,7 +2211,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://kpmg.com/xx/en/careers/working-at-kpmg.html",
+  "careers": "https://kpmg.com/xx/en/careers.html",
   "rc": false
  },
  {
@@ -2221,7 +2230,7 @@
     ]
    ]
   ],
-  "careers": "https://www.bdo.ca/careers",
+  "careers": "https://www.bdo.ca/insights/capital-flow-and-strategic-m-and-a-opportunities",
   "rc": true
  },
  {
@@ -2231,7 +2240,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.doanegrantthornton.ca:443/en/careers/",
+  "careers": "https://www.doanegrantthornton.ca:443/careers/",
   "rc": false
  },
  {
@@ -2250,7 +2259,7 @@
     ]
    ]
   ],
-  "careers": "https://www.rcgt.com/fr/careers/",
+  "careers": "https://www.rcgt.com/fr/nous-joindre/",
   "rc": false
  },
  {
@@ -2280,7 +2289,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://cdncases.alixpartners.com/en/about/careers",
+  "careers": "https://cdncases.alixpartners.com/fr/carrieres",
   "rc": false
  },
  {
@@ -2360,7 +2369,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.sequeirapartners.com/careers/",
+  "careers": "https://www.sequentadvisory.com/careers/",
   "rc": false
  },
  {
@@ -2405,7 +2414,7 @@
   "city": "",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.lazard.com/careers/inside-lazard/",
+  "careers": "https://www.lazard.com/careers/",
   "rc": false
  },
  {
@@ -2494,19 +2503,11 @@
     [
      "rothschildandco",
      "3",
-     "Rothschildandco_Lateral"
-    ]
-   ],
-   [
-    "workday",
-    [
-     "rothschildandco",
-     "3",
      "RothschildAndCo_Lateral"
     ]
    ]
   ],
-  "careers": "https://www.rothschildandco.com/en-us/careers/working-here/",
+  "careers": "https://www.rothschildandco.com/en/careers/students-and-graduates/early-insights/",
   "rc": false
  },
  {
@@ -2516,7 +2517,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.oxfordproperties.com/carrieres",
+  "careers": "https://www.oxfordproperties.com/fr/carrieres",
   "rc": false
  },
  {
@@ -2583,7 +2584,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.slateam.com/careers/young-professionals/",
+  "careers": "https://www.slateam.com/careers/",
   "rc": false
  },
  {
@@ -2603,7 +2604,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://crestpoint.cclgroup.com/careers/",
+  "careers": "https://crestpoint.cclgroup.com/careers/?functions=Crestpoint%20Real%20Estate%20Investments",
   "rc": false
  },
  {
@@ -2628,7 +2629,7 @@
     "alliedreit"
    ]
   ],
-  "careers": "https://alliedreit.com/company/careers/",
+  "careers": "https://alliedreit.com/fr/compagnie/carrieres/",
   "rc": false
  },
  {
@@ -2643,7 +2644,7 @@
     "riocan"
    ]
   ],
-  "careers": "https://jobs.lever.co/riocan",
+  "careers": "https://jobs.lever.co:443/riocan",
   "rc": false
  },
  {
@@ -2658,7 +2659,7 @@
     "fcr"
    ]
   ],
-  "careers": "https://fcr.ca/careers/",
+  "careers": "https://fcr.ca/wp-content/uploads/2020/02/Careers-e1582582237406.jpg",
   "rc": false
  },
  {
@@ -2683,7 +2684,7 @@
     "careers-capreit.icims.com"
    ]
   ],
-  "careers": "https://careers-capreit.icims.com/",
+  "careers": "https://careers-capreit.icims.com/jobs/search",
   "rc": false
  },
  {
@@ -2713,7 +2714,7 @@
     "Morguard"
    ]
   ],
-  "careers": "https://careers.smartrecruiters.com/Morguard",
+  "careers": "https://careers.morguard.com/",
   "rc": false
  },
  {
@@ -2753,7 +2754,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.cgi.com/en/careers/top-roles",
+  "careers": "https://www.cgi.com/fr/carrieres",
   "rc": false
  },
  {
@@ -2772,7 +2773,7 @@
     ]
    ]
   ],
-  "careers": "https://www.cae.com/2025-aviation-talent-forecast",
+  "careers": "https://www.cae.com/careers/",
   "rc": false
  },
  {
@@ -2811,7 +2812,7 @@
     ]
    ]
   ],
-  "careers": "https://www.saputo.com/careers",
+  "careers": "https://www.saputo.com/en/our-promise/our-people/talent",
   "rc": false
  },
  {
@@ -2831,7 +2832,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.dollarama.com/en-CA/corp/careers",
+  "careers": "https://www.dollarama.com/en-ca/faq/careers/store/",
   "rc": false
  },
  {
@@ -2841,7 +2842,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://careers.aircanada.com/ca/fr",
+  "careers": "https://careers.aircanada.com/ca/en",
   "rc": false
  },
  {
@@ -2881,7 +2882,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.nuvei.com/service-pages/joint-use-of-merchant-information-japan",
+  "careers": "https://www.nuvei.com/fr/carrieres",
   "rc": false
  },
  {
@@ -2903,10 +2904,14 @@
   "boards": [
    [
     "icims",
+    "careers-gildan.icims.com"
+   ],
+   [
+    "icims",
     "uscareers-gildan.icims.com"
    ]
   ],
-  "careers": "https://gildancorp.com/en/careers/",
+  "careers": "https://gildancorp.com/en/careers/discover-where-we-work/",
   "rc": false
  },
  {
@@ -2916,7 +2921,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.stella-jones.com/en/careers",
+  "careers": "https://www.stella-jones.com/en-CA/careers",
   "rc": false
  },
  {
@@ -2926,7 +2931,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.boralex.com/en/careers/why-joining-us",
+  "careers": "https://www.boralex.com/en/careers",
   "rc": false
  },
  {
@@ -2936,7 +2941,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.innergex.com/carrieres",
+  "careers": "https://www.innergex.com/en/careers",
   "rc": false
  },
  {
@@ -2975,7 +2980,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.quebecor.com/fr/carrieres",
+  "careers": "https://www.quebecor.com/en/careers",
   "rc": false
  },
  {
@@ -2995,7 +3000,7 @@
   "city": "Montréal",
   "src": "seed",
   "boards": [],
-  "careers": "https://orroyalties.com/English/careers/default.aspx",
+  "careers": "https://www.osiskogr.com/careers/",
   "rc": false
  },
  {
@@ -3034,7 +3039,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://jobs.rogers.com/?utm_source=Rogerscorporate&utm_campaign=corpfooter",
+  "careers": "https://www.rogers.com/careers/",
   "rc": false
  },
  {
@@ -3054,7 +3059,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.magna.com/careers",
+  "careers": "https://www.magna.com/careers/beware-of-fraudulent-job-offers",
   "rc": false
  },
  {
@@ -3064,7 +3069,7 @@
   "city": "Toronto",
   "src": "seed",
   "boards": [],
-  "careers": "https://careers.rbi.com/global/en",
+  "careers": "https://www.rbi.com/English/sustainability/talent-development/default.aspx",
   "rc": false
  },
  {
@@ -3087,7 +3092,7 @@
     "ColliersInternationalEMEA"
    ]
   ],
-  "careers": "https://colliers.wd3.myworkdayjobs.com/Colliers-External-Career-Site?Location_Country=bc33aa3152ec42d4995f4791a106ed09&amp;jobFamilyGroup=f7577abe210301eb892a85a6f3186e2e",
+  "careers": "https://www.colliers.com/en/careers",
   "rc": false
  },
  {
@@ -3126,7 +3131,7 @@
     ]
    ]
   ],
-  "careers": "https://www.elementfleet.com/about/careers",
+  "careers": "https://www.elementfleet.com/careers",
   "rc": false
  },
  {
@@ -3205,7 +3210,7 @@
   "city": "Waterloo Region",
   "src": "seed",
   "boards": [],
-  "careers": "https://careers.descartes.com/",
+  "careers": "https://www.descartes.com/solutions/transportation-management/carrier-connectivity",
   "rc": false
  },
  {
@@ -3215,7 +3220,7 @@
   "city": "Vancouver",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.telus.com/en/about/careers",
+  "careers": "https://www.telus.com/en/about/careers?linktype=ge-footer",
   "rc": false
  },
  {
@@ -3225,7 +3230,7 @@
   "city": "Vancouver",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.teck.com/careers/work-at-teck/",
+  "careers": "https://www.teck.com/careers/",
   "rc": false
  },
  {
@@ -3264,7 +3269,7 @@
     ]
    ]
   ],
-  "careers": "https://www.enbridge.com/work-with-enbridge/careers",
+  "careers": "https://www.enbridge.com/stories/2026/november/enbridge-ceo-harradence-trbot-calgary-chamber-build-capacity-attract-capital-seize-opportunity",
   "rc": false
  },
  {
@@ -3283,7 +3288,7 @@
     ]
    ]
   ],
-  "careers": "https://www.tcenergy.com/about/careers/",
+  "careers": "https://www.tcenergie.com/a-propos-de-nous/carriere/",
   "rc": false
  },
  {
@@ -3293,7 +3298,7 @@
   "city": "Calgary",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.cpkcr.com/fr/carrieres",
+  "careers": "https://www.cpkcr.com/en/careers.html",
   "rc": false
  },
  {
@@ -3313,7 +3318,7 @@
   "city": "Calgary",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.cenovus.com/careers",
+  "careers": "https://www.cenovus.com/en/careers",
   "rc": false
  },
  {
@@ -3323,7 +3328,7 @@
   "city": "Calgary",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.pembina.com/emplois",
+  "careers": "https://www.pembina.com/careers/our-hiring-process",
   "rc": false
  },
  {
@@ -3343,7 +3348,7 @@
   "city": "Calgary",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.parkland.ca/careers",
+  "careers": "https://www.sunocolp.com/about-us/careers",
   "rc": false
  },
  {
@@ -3382,7 +3387,7 @@
   "city": "Saskatoon",
   "src": "seed",
   "boards": [],
-  "careers": "https://www.nutrien.com/careers",
+  "careers": "https://www.nutrien.com/careers/culture-and-benefits",
   "rc": false
  },
  {
@@ -3441,7 +3446,7 @@
   "city": "Montreal",
   "src": "cvca",
   "boards": [],
-  "careers": "https://aqccapital.ca/wp-content/uploads/2015/04/jobs.jpg",
+  "careers": "https://aqccapital.ca/nous-joindre/",
   "rc": true
  },
  {
@@ -3591,7 +3596,7 @@
   "city": "Vancouver",
   "src": "cvca",
   "boards": [],
-  "careers": "https://ascentuscap.com/careers/",
+  "careers": "https://ascentuscap.com/carrieres",
   "rc": true
  },
  {
@@ -3836,7 +3841,7 @@
   "city": "Toronto",
   "src": "cvca",
   "boards": [],
-  "careers": "https://www.delvinia.com/join-us/",
+  "careers": "https://www.delvinia.com/careers/",
   "rc": true
  },
  {
@@ -4100,7 +4105,7 @@
   "city": "Toronto",
   "src": "cvca",
   "boards": [],
-  "careers": "https://www.gspv.vc/news/ivy-energy-and-glow-energy-join-forces-to-decarbonize-multi-tenant-buildings",
+  "careers": "https://www.gspv.vc/news/join-us-may-27th-greensoils-2026-summit-why-the-physical-world-wins-the-ai-era",
   "rc": true
  },
  {
@@ -4140,7 +4145,7 @@
   "city": "Toronto",
   "src": "cvca",
   "boards": [],
-  "careers": "https://www.hazelview.com/careers-and-culture",
+  "careers": "https://www.hazelview.com/join-us",
   "rc": true
  },
  {
@@ -4250,7 +4255,7 @@
   "city": "Montreal",
   "src": "cvca",
   "boards": [],
-  "careers": null,
+  "careers": "https://www.jolt-capital.com/news/perrine-bellanger-joins-as-operating-partner",
   "rc": true
  },
  {
@@ -4380,7 +4385,7 @@
   "city": "Montreal",
   "src": "cvca",
   "boards": [],
-  "careers": "https://www.mkbandco.com/fr/carrieres/",
+  "careers": "https://www.mkbandco.com/careers/",
   "rc": true
  },
  {
@@ -4530,7 +4535,7 @@
   "city": "Fredericton",
   "src": "cvca",
   "boards": [],
-  "careers": "https://www.nbif.ca/careers/",
+  "careers": "https://www.nbif.ca/careers",
   "rc": true
  },
  {
@@ -4550,7 +4555,7 @@
   "city": "Vancouver",
   "src": "cvca",
   "boards": [],
-  "careers": "https://nicolawealth.com/careers",
+  "careers": "https://nicolawealth.com/jobs",
   "rc": true
  },
  {
@@ -4565,12 +4570,12 @@
  },
  {
   "name": "Northreach Capital",
-  "domain": "ngif.ca",
+  "domain": "northreachcapital.ca",
   "cat": "pe_vc",
   "city": "Ottawa",
   "src": "cvca",
   "boards": [],
-  "careers": "https://www.ngif.ca/careers/",
+  "careers": null,
   "rc": true
  },
  {
@@ -4799,7 +4804,7 @@
   "city": "Toronto",
   "src": "cvca",
   "boards": [],
-  "careers": null,
+  "careers": "https://jobs.rippleventures.com/",
   "rc": true
  },
  {
@@ -4819,7 +4824,7 @@
   "city": "Toronto",
   "src": "cvca",
   "boards": [],
-  "careers": "https://roadmapcapitalinc.com/en/about/careers",
+  "careers": "https://roadmapcapitalinc.com/en/careers",
   "rc": true
  },
  {
@@ -4848,7 +4853,7 @@
     ]
    ]
   ],
-  "careers": "https://corp.canadiantire.ca/English/careers/default.aspx",
+  "careers": "https://corp.canadiantire.ca/English/careers/retail/Locations/default.aspx",
   "rc": true
  },
  {
@@ -5018,7 +5023,7 @@
   "city": "Montreal",
   "src": "cvca",
   "boards": [],
-  "careers": "https://www.tandemlaunch.com/about/careers",
+  "careers": "https://www.tandemlaunch.com/careers",
   "rc": true
  },
  {
@@ -5048,7 +5053,7 @@
   "city": "Toronto",
   "src": "cvca",
   "boards": [],
-  "careers": "https://taf.ca/publications/red-tape-reduction-opportunities-in-canada/",
+  "careers": "https://taf.ca/publications/red-tape-reduction-opportunities-in-ontario/",
   "rc": true
  },
  {
@@ -5068,7 +5073,7 @@
   "city": "Calgary",
   "src": "cvca",
   "boards": [],
-  "careers": "https://the51.com/careers/",
+  "careers": "https://the51.com/careers",
   "rc": true
  },
  {
@@ -5078,7 +5083,7 @@
   "city": "Vancouver",
   "src": "cvca",
   "boards": [],
-  "careers": "https://topdown.com/careers",
+  "careers": "https://topdown.com/carrieres",
   "rc": true
  },
  {
@@ -5227,7 +5232,7 @@
   "city": "Vancouver",
   "src": "cvca",
   "boards": [],
-  "careers": "https://vistaragrowth.com/careers/",
+  "careers": "https://vistaragrowth.com/vistara-news/kathleen-kaulins-joins-investment-team-vistara-capital-partners/",
   "rc": true
  },
  {
@@ -5357,7 +5362,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://www.dissan.com/en/career-and-culture/",
+  "careers": "https://www.dissan.com/carriere-et-culture/",
   "rc": true
  },
  {
@@ -5452,7 +5457,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://penderhowe.com/en/insights/global-ai-leadership-apac-talent-growth-geopolitics/",
+  "careers": "https://penderhowe.com/en/talent-advisory-solutions/",
   "rc": true
  },
  {
@@ -5462,7 +5467,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://propulsionquebec.com/en/careers",
+  "careers": "https://propulsionquebec.com/nous-joindre",
   "rc": true
  },
  {
@@ -5771,7 +5776,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://www.affq.org/offres-d-emploi",
+  "careers": "https://www.affq.org/carriere-4.0",
   "rc": true
  },
  {
@@ -5841,7 +5846,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://developpementvs.com/nous-joindre/",
+  "careers": "https://developpementvs.com/carrieres/",
   "rc": true
  },
  {
@@ -5861,7 +5866,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://www.beneva.ca/jobs",
+  "careers": "https://www.beneva.ca/join-us",
   "rc": true
  },
  {
@@ -5881,7 +5886,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://www.assurart.com/careers",
+  "careers": "https://www.assurart.com/careers/",
   "rc": true
  },
  {
@@ -5931,7 +5936,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://www.delagglo.ca/en/del/careers",
+  "careers": "https://www.delagglo.ca/fr/del/carrieres",
   "rc": true
  },
  {
@@ -6011,7 +6016,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://jobs.ajg.com:443/ajg-home",
+  "careers": "https://jobs.ajg.com/ajg-home",
   "rc": true
  },
  {
@@ -6021,7 +6026,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://www.axelys.ca/fr/carrieres",
+  "careers": "https://www.axelys.ca/en/careers",
   "rc": true
  },
  {
@@ -6031,7 +6036,7 @@
   "city": "Montréal",
   "src": "rc",
   "boards": [],
-  "careers": "https://www.axelys.ca/fr/carrieres",
+  "careers": "https://www.axelys.ca/en/careers",
   "rc": true
  },
  {

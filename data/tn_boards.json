@@ -2,19 +2,19 @@
  {
   "ats": "ashby",
   "name": "harvey",
-  "area_jobs": 344,
+  "area_jobs": 335,
   "tok": "harvey"
  },
  {
   "ats": "greenhouse",
   "name": "Datadog",
-  "area_jobs": 227,
+  "area_jobs": 228,
   "tok": "datadog"
  },
  {
   "ats": "greenhouse",
   "name": "GitLab",
-  "area_jobs": 222,
+  "area_jobs": 221,
   "tok": "gitlab"
  },
  {
@@ -26,43 +26,43 @@
  {
   "ats": "greenhouse",
   "name": "Affirm",
-  "area_jobs": 217,
+  "area_jobs": 216,
   "tok": "affirm"
  },
  {
   "ats": "greenhouse",
-  "name": "Formlabs",
-  "area_jobs": 181,
-  "tok": "formlabs"
+  "name": "Oscar Health",
+  "area_jobs": 183,
+  "tok": "oscar"
  },
  {
   "ats": "greenhouse",
-  "name": "Oscar Health",
-  "area_jobs": 178,
-  "tok": "oscar"
+  "name": "Formlabs",
+  "area_jobs": 180,
+  "tok": "formlabs"
  },
  {
   "ats": "ashby",
   "name": "ramp",
-  "area_jobs": 174,
+  "area_jobs": 173,
   "tok": "ramp"
  },
  {
   "ats": "ashby",
   "name": "cohere",
-  "area_jobs": 116,
+  "area_jobs": 113,
   "tok": "cohere"
  },
  {
   "ats": "greenhouse",
   "name": "Twilio",
-  "area_jobs": 114,
+  "area_jobs": 113,
   "tok": "twilio"
  },
  {
   "ats": "greenhouse",
   "name": "Elastic",
-  "area_jobs": 109,
+  "area_jobs": 110,
   "tok": "elastic"
  },
  {
@@ -74,20 +74,20 @@
  {
   "ats": "greenhouse",
   "name": "Compass",
-  "area_jobs": 105,
+  "area_jobs": 106,
   "tok": "urbancompass"
- },
- {
-  "ats": "lever",
-  "name": "palantir",
-  "area_jobs": 102,
-  "tok": "palantir"
  },
  {
   "ats": "greenhouse",
   "name": "Point72 ",
   "area_jobs": 101,
   "tok": "point72"
+ },
+ {
+  "ats": "lever",
+  "name": "palantir",
+  "area_jobs": 100,
+  "tok": "palantir"
  },
  {
   "ats": "greenhouse",
@@ -97,15 +97,15 @@
  },
  {
   "ats": "greenhouse",
-  "name": "AlphaSense",
-  "area_jobs": 90,
-  "tok": "alphasense"
- },
- {
-  "ats": "greenhouse",
   "name": "Justworks",
   "area_jobs": 90,
   "tok": "justworks"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "AlphaSense",
+  "area_jobs": 89,
+  "tok": "alphasense"
  },
  {
   "ats": "greenhouse",
@@ -121,15 +121,15 @@
  },
  {
   "ats": "greenhouse",
-  "name": "Braze",
-  "area_jobs": 83,
-  "tok": "braze"
+  "name": "One Medical",
+  "area_jobs": 84,
+  "tok": "onemedical"
  },
  {
   "ats": "greenhouse",
-  "name": "One Medical",
+  "name": "Braze",
   "area_jobs": 82,
-  "tok": "onemedical"
+  "tok": "braze"
  },
  {
   "ats": "ashby",
@@ -140,25 +140,25 @@
  {
   "ats": "greenhouse",
   "name": "Toast",
-  "area_jobs": 79,
+  "area_jobs": 78,
   "tok": "toast"
  },
  {
   "ats": "greenhouse",
   "name": "Chime Financial, Inc",
-  "area_jobs": 76,
+  "area_jobs": 77,
   "tok": "chime"
  },
  {
   "ats": "ashby",
   "name": "perplexity",
-  "area_jobs": 76,
+  "area_jobs": 75,
   "tok": "perplexity"
  },
  {
   "ats": "greenhouse",
   "name": "Klaviyo",
-  "area_jobs": 67,
+  "area_jobs": 68,
   "tok": "klaviyo"
  },
  {
@@ -170,44 +170,38 @@
  {
   "ats": "greenhouse",
   "name": "IMC",
-  "area_jobs": 60,
+  "area_jobs": 59,
   "tok": "imc"
  },
  {
   "ats": "greenhouse",
-  "name": "HubSpot",
-  "area_jobs": 58,
-  "tok": "hubspotjobs"
- },
- {
-  "ats": "ashby",
-  "name": "vanta",
-  "area_jobs": 56,
-  "tok": "vanta"
+  "name": "Okta",
+  "area_jobs": 57,
+  "tok": "okta"
  },
  {
   "ats": "greenhouse",
   "name": "The Trade Desk",
-  "area_jobs": 55,
+  "area_jobs": 57,
   "tok": "thetradedesk"
  },
  {
+  "ats": "ashby",
+  "name": "vanta",
+  "area_jobs": 55,
+  "tok": "vanta"
+ },
+ {
   "ats": "greenhouse",
-  "name": "Okta",
+  "name": "HubSpot",
   "area_jobs": 54,
-  "tok": "okta"
+  "tok": "hubspotjobs"
  },
  {
   "ats": "ashby",
   "name": "cursor",
-  "area_jobs": 50,
+  "area_jobs": 48,
   "tok": "cursor"
- },
- {
-  "ats": "greenhouse",
-  "name": "Zocdoc",
-  "area_jobs": 47,
-  "tok": "zocdoc"
  },
  {
   "ats": "ashby",
@@ -223,9 +217,9 @@
  },
  {
   "ats": "greenhouse",
-  "name": "CarGurus",
-  "area_jobs": 40,
-  "tok": "cargurus"
+  "name": "Zocdoc",
+  "area_jobs": 43,
+  "tok": "zocdoc"
  },
  {
   "ats": "greenhouse",
@@ -234,9 +228,15 @@
   "tok": "sigmacomputing"
  },
  {
+  "ats": "greenhouse",
+  "name": "CarGurus",
+  "area_jobs": 39,
+  "tok": "cargurus"
+ },
+ {
   "ats": "ashby",
   "name": "replit",
-  "area_jobs": 38,
+  "area_jobs": 37,
   "tok": "replit"
  },
  {
@@ -254,7 +254,7 @@
  {
   "ats": "ashby",
   "name": "modal",
-  "area_jobs": 34,
+  "area_jobs": 33,
   "tok": "modal"
  },
  {
@@ -270,12 +270,6 @@
   "tok": "aqr"
  },
  {
-  "ats": "ashby",
-  "name": "decagon",
-  "area_jobs": 32,
-  "tok": "decagon"
- },
- {
   "ats": "lever",
   "name": "ro",
   "area_jobs": 32,
@@ -288,34 +282,10 @@
   "tok": "simplisafe"
  },
  {
-  "ats": "workday",
-  "name": "thermofisher",
-  "area_jobs": 32,
-  "tenant": "thermofisher",
-  "n": 5,
-  "site": "ThermoFisherCareers"
- },
- {
-  "ats": "workday",
-  "name": "ms",
+  "ats": "ashby",
+  "name": "decagon",
   "area_jobs": 31,
-  "tenant": "ms",
-  "n": 5,
-  "site": "External"
- },
- {
-  "ats": "workday",
-  "name": "td",
-  "area_jobs": 31,
-  "tenant": "td",
-  "n": 3,
-  "site": "TD_Bank_Careers"
- },
- {
-  "ats": "greenhouse",
-  "name": "Carta",
-  "area_jobs": 30,
-  "tok": "carta"
+  "tok": "decagon"
  },
  {
   "ats": "ashby",
@@ -324,66 +294,34 @@
   "tok": "linear"
  },
  {
-  "ats": "workday",
-  "name": "fmr",
-  "area_jobs": 29,
-  "tenant": "fmr",
-  "n": 1,
-  "site": "FidelityCareers"
- },
- {
   "ats": "greenhouse",
   "name": "Schonfeld ",
-  "area_jobs": 29,
+  "area_jobs": 30,
   "tok": "schonfeld"
  },
  {
-  "ats": "ashby",
-  "name": "sierra",
-  "area_jobs": 28,
-  "tok": "sierra"
- },
- {
   "ats": "greenhouse",
-  "name": "Attentive",
-  "area_jobs": 27,
-  "tok": "attentive"
- },
- {
-  "ats": "workday",
-  "name": "cvshealth",
-  "area_jobs": 27,
-  "tenant": "cvshealth",
-  "n": 1,
-  "site": "CVS_Health_Careers"
+  "name": "Carta",
+  "area_jobs": 29,
+  "tok": "carta"
  },
  {
   "ats": "greenhouse",
   "name": "SoFi",
-  "area_jobs": 27,
+  "area_jobs": 29,
   "tok": "sofi"
  },
  {
-  "ats": "workday",
-  "name": "massgeneralbrigham",
-  "area_jobs": 26,
-  "tenant": "massgeneralbrigham",
-  "n": 1,
-  "site": "MGBExternal"
- },
- {
-  "ats": "workday",
-  "name": "citi",
-  "area_jobs": 23,
-  "tenant": "citi",
-  "n": 5,
-  "site": "2"
- },
- {
   "ats": "greenhouse",
-  "name": "DV Trading",
-  "area_jobs": 23,
-  "tok": "dvtrading"
+  "name": "Attentive",
+  "area_jobs": 28,
+  "tok": "attentive"
+ },
+ {
+  "ats": "ashby",
+  "name": "sierra",
+  "area_jobs": 27,
+  "tok": "sierra"
  },
  {
   "ats": "greenhouse",
@@ -393,23 +331,27 @@
  },
  {
   "ats": "greenhouse",
-  "name": "ZipRecruiter",
-  "area_jobs": 23,
-  "tok": "ziprecruiter"
- },
- {
-  "ats": "greenhouse",
   "name": "Betterment",
   "area_jobs": 22,
   "tok": "betterment"
  },
  {
-  "ats": "workday",
-  "name": "broadridge",
-  "area_jobs": 21,
-  "tenant": "broadridge",
-  "n": 5,
-  "site": "Careers"
+  "ats": "greenhouse",
+  "name": "DV Trading",
+  "area_jobs": 22,
+  "tok": "dvtrading"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "PathAI",
+  "area_jobs": 22,
+  "tok": "pathai"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "ZipRecruiter",
+  "area_jobs": 22,
+  "tok": "ziprecruiter"
  },
  {
   "ats": "greenhouse",
@@ -418,20 +360,10 @@
   "tok": "clearstreet"
  },
  {
-  "ats": "workday",
-  "name": "db",
-  "area_jobs": 20,
-  "tenant": "db",
-  "n": 3,
-  "site": "DBWebsite"
- },
- {
-  "ats": "workday",
-  "name": "mizuho",
-  "area_jobs": 20,
-  "tenant": "mizuho",
-  "n": 1,
-  "site": "mizuhoamericas"
+  "ats": "greenhouse",
+  "name": "Peloton",
+  "area_jobs": 21,
+  "tok": "peloton"
  },
  {
   "ats": "workday",
@@ -442,82 +374,16 @@
   "site": "vertex_careers"
  },
  {
-  "ats": "workday",
-  "name": "barclays",
-  "area_jobs": 19,
-  "tenant": "barclays",
-  "n": 3,
-  "site": "External_Career_Site_Barclays"
- },
- {
   "ats": "greenhouse",
   "name": "Gemini",
   "area_jobs": 19,
   "tok": "gemini"
  },
  {
-  "ats": "greenhouse",
-  "name": "PathAI",
-  "area_jobs": 19,
-  "tok": "pathai"
- },
- {
-  "ats": "greenhouse",
-  "name": "Peloton",
-  "area_jobs": 19,
-  "tok": "peloton"
- },
- {
   "ats": "ashby",
   "name": "warp",
   "area_jobs": 19,
   "tok": "warp"
- },
- {
-  "ats": "workday",
-  "name": "blackrock",
-  "area_jobs": 18,
-  "tenant": "blackrock",
-  "n": 1,
-  "site": "BlackRock_Professional"
- },
- {
-  "ats": "workday",
-  "name": "guardianlife",
-  "area_jobs": 18,
-  "tenant": "guardianlife",
-  "n": 5,
-  "site": "Guardian-Life-Careers"
- },
- {
-  "ats": "workday",
-  "name": "manulife",
-  "area_jobs": 17,
-  "tenant": "manulife",
-  "n": 3,
-  "site": "MFCJH_Jobs"
- },
- {
-  "ats": "workday",
-  "name": "cibc",
-  "area_jobs": 15,
-  "tenant": "cibc",
-  "n": 3,
-  "site": "search"
- },
- {
-  "ats": "greenhouse",
-  "name": "New Relic",
-  "area_jobs": 15,
-  "tok": "newrelic"
- },
- {
-  "ats": "workday",
-  "name": "pimco",
-  "area_jobs": 15,
-  "tenant": "pimco",
-  "n": 1,
-  "site": "pimco-careers"
  },
  {
   "ats": "greenhouse",
@@ -538,14 +404,6 @@
   "tok": "movableink"
  },
  {
-  "ats": "workday",
-  "name": "nasdaq",
-  "area_jobs": 14,
-  "tenant": "nasdaq",
-  "n": 1,
-  "site": "Global_External_Site"
- },
- {
   "ats": "greenhouse",
   "name": "PDT Partners",
   "area_jobs": 14,
@@ -558,20 +416,10 @@
   "tok": "everquote"
  },
  {
-  "ats": "workday",
-  "name": "lseg",
+  "ats": "greenhouse",
+  "name": "New Relic",
   "area_jobs": 13,
-  "tenant": "lseg",
-  "n": 3,
-  "site": "Careers"
- },
- {
-  "ats": "workday",
-  "name": "spgi",
-  "area_jobs": 13,
-  "tenant": "spgi",
-  "n": 5,
-  "site": "SPGI_Careers"
+  "tok": "newrelic"
  },
  {
   "ats": "greenhouse",
@@ -580,42 +428,10 @@
   "tok": "pagerduty"
  },
  {
-  "ats": "workday",
-  "name": "statestreet",
-  "area_jobs": 12,
-  "tenant": "statestreet",
-  "n": 1,
-  "site": "Global"
- },
- {
   "ats": "greenhouse",
   "name": "Virtu Financial",
   "area_jobs": 12,
   "tok": "virtu"
- },
- {
-  "ats": "workday",
-  "name": "wellington",
-  "area_jobs": 12,
-  "tenant": "wellington",
-  "n": 5,
-  "site": "External"
- },
- {
-  "ats": "workday",
-  "name": "bmo",
-  "area_jobs": 11,
-  "tenant": "bmo",
-  "n": 3,
-  "site": "External"
- },
- {
-  "ats": "workday",
-  "name": "travelers",
-  "area_jobs": 11,
-  "tenant": "travelers",
-  "n": 5,
-  "site": "External"
  },
  {
   "ats": "greenhouse",
@@ -630,60 +446,36 @@
   "tok": "flatironhealth"
  },
  {
-  "ats": "workday",
-  "name": "pfizer",
-  "area_jobs": 10,
-  "tenant": "pfizer",
-  "n": 1,
-  "site": "PfizerCareers"
- },
- {
-  "ats": "greenhouse",
-  "name": "Taboola",
-  "area_jobs": 10,
-  "tok": "taboola"
- },
- {
-  "ats": "workday",
-  "name": "invesco",
-  "area_jobs": 9,
-  "tenant": "invesco",
-  "n": 1,
-  "site": "IVZ"
- },
- {
   "ats": "ashby",
   "name": "posthog",
   "area_jobs": 9,
   "tok": "posthog"
  },
  {
+  "ats": "greenhouse",
+  "name": "Taboola",
+  "area_jobs": 8,
+  "tok": "taboola"
+ },
+ {
   "ats": "workday",
   "name": "verizon",
-  "area_jobs": 9,
+  "area_jobs": 8,
   "tenant": "verizon",
   "n": 12,
   "site": "verizon-careers"
  },
  {
   "ats": "greenhouse",
-  "name": "Yext",
-  "area_jobs": 8,
-  "tok": "yext"
- },
- {
-  "ats": "workday",
-  "name": "aig",
-  "area_jobs": 7,
-  "tenant": "aig",
-  "n": 1,
-  "site": "aig"
- },
- {
-  "ats": "greenhouse",
   "name": "Payoneer",
   "area_jobs": 7,
   "tok": "payoneer"
+ },
+ {
+  "ats": "greenhouse",
+  "name": "Yext",
+  "area_jobs": 7,
+  "tok": "yext"
  },
  {
   "ats": "lever",
@@ -704,25 +496,9 @@
   "tok": "riskified"
  },
  {
-  "ats": "workday",
-  "name": "bristolmyerssquibb",
-  "area_jobs": 5,
-  "tenant": "bristolmyerssquibb",
-  "n": 5,
-  "site": "BMS"
- },
- {
-  "ats": "workday",
-  "name": "tiaa",
-  "area_jobs": 5,
-  "tenant": "tiaa",
-  "n": 1,
-  "site": "Search"
- },
- {
   "ats": "greenhouse",
   "name": "Nasdaq",
-  "area_jobs": 3,
+  "area_jobs": 4,
   "tok": "nasdaq"
  },
  {
