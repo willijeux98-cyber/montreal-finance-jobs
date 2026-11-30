@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Position Book</title>
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Every analyst-level seat in Canadian high finance, read from the firms' own hiring systems, scored and refreshed three times a day.">
+<meta name="description" content="Every analyst-level seat in Canadian high finance, read from the firms' own hiring systems, scored and refreshed every two hours.">
 <meta name="theme-color" content="#FBFBFD">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Position Book">
@@ -827,9 +827,9 @@ function hero(){
     $("#h-yours").textContent = strong ? strong.toLocaleString("en-CA") + " made for you." : "Scored for you.";
     const cities = new Set(open.filter(j => !ANYWHERE.has(j.ct)).map(j => j.ct)).size;
     $("#lede").innerHTML = TN ?
-      "Every systems seat in the <b>New York</b> and <b>Boston</b> areas, plus remote US: systems analyst, business systems, support and software roles, read three times a day from LinkedIn, Built In, eFinancialCareers and " +
+      "Every systems seat in the <b>New York</b> and <b>Boston</b> areas, plus remote US: systems analyst, business systems, support and software roles, read every two hours from LinkedIn, Built In, eFinancialCareers and " +
       "<b>" + Number(META.boards || 0).toLocaleString("en-CA") + " employers&rsquo; own hiring systems</b>, then scored for a Canadian on TN status." :
-      "Every analyst-level seat in Canadian high finance. Private equity, hedge funds, banking, markets and more, read three times a day from " +
+      "Every analyst-level seat in Canadian high finance. Private equity, hedge funds, banking, markets and more, read every two hours from " +
       "<b>" + Number(META.boards || 0).toLocaleString("en-CA") + " firms&rsquo; own hiring systems</b>" + (cities > 1 ? " across " + cities + " cities" : "") + ", then scored against your profile.";
     $("#profile").innerHTML = '<span class="lh">Scored for</span>' + PROFILE.map(p => '<span class="p">' + esc(p) + '</span>').join("");
     heroDone = true;
@@ -846,13 +846,13 @@ function coverage(){
     let t = "Read from LinkedIn (New York metro, Greater Boston and remote US), Built In NYC and Built In Boston, eFinancialCareers, Remotive, RemoteOK and " +
       Number(META.boards || 0).toLocaleString("en-CA") + " employers&rsquo; own Greenhouse, Lever, Ashby and Workday boards. " +
       Object.values(r).reduce((a, b) => a + b, 0).toLocaleString("en-CA") + " postings screened in the last build; " + Number(META.barred || 0).toLocaleString("en-CA") +
-      " dropped for needing US citizenship or a security clearance. Rebuilt three times a day.";
+      " dropped for needing US citizenship or a security clearance. Rebuilt every two hours, 6 am to midnight.";
     if(META.errors && META.errors.length) t += ' <span class="warn">Unreachable in this build: ' + esc(META.errors.slice(0, 8).map(e => e.split(":")[0]).join(", ")) + (META.errors.length > 8 ? " and " + (META.errors.length - 8) + " more" : "") + '.</span>';
     $("#coverage").innerHTML = t; $("#scoring").innerHTML = SCORING; return;
   }
   let h = "Read directly from " + Number(META.boards || 0).toLocaleString("en-CA") + " firms&rsquo; own hiring systems: pensions, banks, dealers, asset managers, hedge funds, and the private-equity, venture and M&amp;A boutiques listed by the CVCA, PMAC and R&eacute;seau Capital" +
     (net.read ? ". Then LinkedIn, eFinancialCareers and the federal Job Bank, Canada-wide, for anything those miss" : "") +
-    ". " + Number(META.scanned || 0).toLocaleString("en-CA") + " postings screened in the last build; rebuilt three times a day: morning, midday and evening.";
+    ". " + Number(META.scanned || 0).toLocaleString("en-CA") + " postings screened in the last build; rebuilt every two hours, 6 am to midnight (Montreal time).";
   if(META.errors && META.errors.length) h += ' <span class="warn">Unreachable in this build: ' + esc(META.errors.slice(0, 12).map(e => e.split(":")[0]).join(", ")) + (META.errors.length > 12 ? " and " + (META.errors.length - 12) + " more" : "") + '. Their roles from the previous build are kept.</span>';
   $("#coverage").innerHTML = h;
   $("#scoring").innerHTML = SCORING;
@@ -943,10 +943,10 @@ function list(){
 }
 function emptyState(){
   const box = (glyph, title, text, btn) => '<div class="empty"><span class="glyph">' + glyph + '</span><b>' + title + '</b><p>' + text + '</p>' + (btn ? '<button class="btn" data-reset>' + btn + '</button>' : "") + '</div>';
-  if(!JOBS.length) return box(I.inbox, "No roles in this build", "The last refresh returned nothing above the bar. It runs again in a few hours.");
+  if(!JOBS.length) return box(I.inbox, "No roles in this build", "The last refresh returned nothing above the bar. It runs again within two hours.");
   if(S.q) return box(I.search, "No roles match &ldquo;" + esc($("#q").value.trim()) + "&rdquo;", "Try a firm name, a seat such as private equity, or a broader word.", "Clear search and filters");
   if(S.quick === "saved") return box(I.mark, "Nothing saved yet", "Use the bookmark on any role to shortlist it before you apply.", "Show all roles");
-  if(S.quick === "new") return box(I.inbox, "No new roles this week", "Nothing new has cleared the bar here in the last seven days. The book is rebuilt three times a day.", "Show all roles");
+  if(S.quick === "new") return box(I.inbox, "No new roles this week", "Nothing new has cleared the bar here in the last seven days. The book is rebuilt every two hours.", "Show all roles");
   return box(I.pin, "Nothing open on these filters", "Try another city or seat, or clear the filters to see the whole book.", "Reset filters");
 }
 function resetAll(){ S.quick = "all"; S.q = ""; S.posted = 0; S.source = "all"; S.conf = 0; S.firm = null; S.seat = "all"; S.city = "all"; S.score = 0; S.tg = "all"; S.pay = -1; S.visa = "all"; $("#q").value = ""; remember(); render(); }

@@ -733,7 +733,7 @@ def main():
         raise SystemExit("no roles at all this run; keeping the previous page")
     edition = "morning" if _NOW.hour < 11 else "midday" if _NOW.hour < 17 else "evening"
     meta = dict(run=TODAY.strftime("%a %d %b %Y"), iso=TODAY.isoformat(), at=_NOW.strftime("%H:%M"), edition=edition,
-                read=read, errors=errors, barred=barred, boards=len(json.load(open(BOARDS, encoding="utf-8"))) if os.path.exists(BOARDS) else 0,
+                slot=os.environ.get("PB_SLOT") or f"{TODAY.isoformat()}-h{_NOW.hour // 2 * 2:02d}", read=read, errors=errors, barred=barred, boards=len(json.load(open(BOARDS, encoding="utf-8"))) if os.path.exists(BOARDS) else 0,
                 firms=len({j["c"] for j in final}), li=STATS, li_read=li_read)
     page = open(TEMPLATE, encoding="utf-8").read()
     payload = json.dumps({"meta": meta, "jobs": final, "alive": sorted(live)}, ensure_ascii=True).replace("<", "\\u003c")
