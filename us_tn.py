@@ -477,9 +477,10 @@ def board_rows(b):
         terms = ["analyst New York", "analyst Boston", "engineer New York", "engineer Boston", "developer", "systems"]
         for q in terms[:2] if QUICK else terms:
             for off in range(0, 60, 20):
-                r = requests.post(api, json={"limit": 20, "offset": off, "searchText": q, "appliedFacets": {}},
-                                  headers=hdr, timeout=40)
-                if r.status_code != 200:
+                try:
+                    r = reqs.wd_call("POST", api, json={"limit": 20, "offset": off, "searchText": q, "appliedFacets": {}},
+                                     headers=hdr, timeout=40)
+                except requests.RequestException:
                     break
                 posts = r.json().get("jobPostings") or []
                 for p in posts:
@@ -734,7 +735,7 @@ def main():
     edition = "morning" if _NOW.hour < 11 else "midday" if _NOW.hour < 17 else "evening"
     meta = dict(run=TODAY.strftime("%a %d %b %Y"), iso=TODAY.isoformat(), at=_NOW.strftime("%H:%M"), edition=edition,
                 slot=os.environ.get("PB_SLOT") or f"{TODAY.isoformat()}-h{_NOW.hour // 2 * 2:02d}", read=read, errors=errors, barred=barred, boards=len(json.load(open(BOARDS, encoding="utf-8"))) if os.path.exists(BOARDS) else 0,
-                firms=len({j["c"] for j in final}), li=STATS, li_read=li_read)
+                firms=len({j["c"] for j in final}), li=STATS, li_read=li_read, wd=dict(reqs.WD_STATS))
     page = open(TEMPLATE, encoding="utf-8").read()
     payload = json.dumps({"meta": meta, "jobs": final, "alive": sorted(live)}, ensure_ascii=True).replace("<", "\\u003c")
     page = page.replace("/*__DATA__*/null", payload).replace("/*__CONF__*/null", '{"mode": "tn"}')

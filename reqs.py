@@ -49,6 +49,40 @@ def _get(url, **kw):
     return r
 
 
+# Workday's US hosts (wd1, wd3, wd5...) sit behind Cloudflare, which since mid-November 2026 answers GitHub's servers
+# with 429 "too many requests" when they ask quickly; the Canadian host (wd10) doesn't. So every call to a Cloudflare
+# host goes through one paced queue (PB_WD_GAP seconds apart, across all threads) and is retried patiently on 429/5xx.
+import threading as _th
+_WD_LOCK, _WD_LAST = _th.Lock(), [0.0]
+WD_GAP = float(__import__("os").environ.get("PB_WD_GAP", "1.2"))
+WD_STATS = {"calls": 0, "throttled": 0, "gave_up": 0}
+
+
+def wd_call(method, url, tries=7, **kw):
+    """requests.get/post for a Workday URL, paced and retried. Returns the response (raise_for_status already done)."""
+    paced = ".wd10." not in url
+    wait = 5
+    for i in range(tries):
+        if paced:
+            with _WD_LOCK:
+                gap = WD_GAP - (time.time() - _WD_LAST[0])
+                if gap > 0:
+                    time.sleep(gap)
+                _WD_LAST[0] = time.time()
+        WD_STATS["calls"] += 1
+        r = requests.request(method, url, **kw)
+        if r.status_code not in (429, 502, 503, 504):
+            r.raise_for_status()
+            return r
+        WD_STATS["throttled"] += 1
+        if i == tries - 1:
+            WD_STATS["gave_up"] += 1
+            r.raise_for_status()
+        ra = r.headers.get("Retry-After", "")
+        time.sleep(min(float(ra) if ra.isdigit() else wait, 60))
+        wait = min(wait * 2, 60)
+
+
 def description(url, api=None):
     """Plain text of the posting, or "" if it can't be read."""
     if api and "greenhouse.io" in api:
@@ -61,8 +95,8 @@ def description(url, api=None):
         if parts and re.fullmatch(r"[a-z]{2}-[A-Z]{2}", parts[0]):
             parts = parts[1:]
         site, rest = parts[0], "/".join(parts[1:])
-        d = requests.get(f"https://{host}/wday/cxs/{tenant}/{site}/{rest}",
-                         headers={**UA, "Accept": "application/json"}, timeout=30).json()
+        d = wd_call("GET", f"https://{host}/wday/cxs/{tenant}/{site}/{rest}",
+                    tries=3, headers={**UA, "Accept": "application/json"}, timeout=30).json()
         return _text((d.get("jobPostingInfo") or {}).get("jobDescription", ""))
     m = re.match(r"/([^/]+)/jobs/(\d+)", path)
     if "greenhouse.io" in host and m:

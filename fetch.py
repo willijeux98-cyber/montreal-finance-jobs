@@ -842,7 +842,8 @@ def main():
                 if n == 0:
                     empty.append(label)
             except Exception as e:
-                errors.append(f"{label}: {type(e).__name__}")
+                code = getattr(getattr(e, "response", None), "status_code", None)
+                errors.append(f"{label}: {type(e).__name__}" + (f" {code}" if code else ""))
                 print(f"  ! {label} failed: {e}", file=sys.stderr)
 
     # Jarislowsky Fraser posts through Scotiabank's board: give those seats their real name
@@ -972,8 +973,9 @@ def main():
     if failed and os.path.exists(OUT):
         try:
             prev = open(OUT, encoding="utf-8").read()
+            # read the page's data object on its own (whatever line follows it in the template)
             i = prev.index("const DATA = ") + len("const DATA = ")
-            old_jobs = json.loads(prev[i:prev.index(";\nconst JOBS")].replace("\\u003c", "<"))["jobs"]
+            old_jobs = json.JSONDecoder().raw_decode(prev[i:])[0]["jobs"]
             have = {j["u"] for j in jobs}
             carried = [dict(j, n=False) for j in old_jobs
                        if (j["c"] in failed or j.get("o") in failed) and j["u"] not in have and j.get("s", 0) >= MIN_SHOW
@@ -988,7 +990,7 @@ def main():
                 slot=os.environ.get("PB_SLOT") or f"{TODAY.isoformat()}-{edition}", edition=edition,
                 boards=len([l for l in direct if l not in failed]), scanned=scanned, errors=errors,
                 empty=len(empty), net=dict(read=netread, kept=netkept, dropped=netdrop, **__import__("net").STATS),
-                firms=len({j["c"] for j in jobs}), min=MIN_SHOW, tracked=len(alive), reqs=dict(REQS_STATS),
+                firms=len({j["c"] for j in jobs}), min=MIN_SHOW, tracked=len(alive), reqs=dict(REQS_STATS), wd=dict(reqs.WD_STATS),
                 profile=PROFILE)
 
     page = open(TEMPLATE, encoding="utf-8").read()

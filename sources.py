@@ -14,6 +14,8 @@ import xml.etree.ElementTree as ET
 
 import requests
 
+import reqs  # wd_call: paced, patient Workday requests
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/126 Safari/537.36",
@@ -78,10 +80,8 @@ def workday(name, cat, hq, tenant, n, site, lang=None):
         hdr["Accept-Language"] = lang
 
     def page(off, text=""):
-        r = requests.post(api, json={"limit": 20, "offset": off, "searchText": text, "appliedFacets": {}},
-                          headers=hdr, timeout=40)
-        r.raise_for_status()
-        return r.json()
+        return reqs.wd_call("POST", api, json={"limit": 20, "offset": off, "searchText": text, "appliedFacets": {}},
+                            headers=hdr, timeout=40).json()
 
     first = page(0)
     total = first.get("total", 0) or 0
