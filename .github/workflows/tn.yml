@@ -1,11 +1,8 @@
 name: NYC & Boston pull (every 2 hours)
 
 on:
-  schedule:
-    # Same two-hour slots as the Canada book (06, 08, ... 22, Montreal time), tried every hour half an hour after
-    # its tries, so a late or skipped GitHub start is caught by the next try.
-    - cron: "47 * * * *"
-  workflow_dispatch:        # "Run workflow" button for an on-demand refresh
+  # Started every two hours (06, 08, ... 22, Montreal time) by clock.yml; GitHub's own timer skipped most runs.
+  workflow_dispatch:        # clock.yml, or the "Run workflow" button for an on-demand refresh
   push:                     # rebuild right away when the engine or the employer list changes
     branches: [main]
     paths: ["us_tn.py", "template.html", "reqs.py", "data/tn_boards.json", ".github/workflows/tn.yml"]

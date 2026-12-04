@@ -1,12 +1,8 @@
 name: Job pull (every 2 hours)
 
 on:
-  schedule:
-    # A build every two hours from 6 am to midnight, Montreal time: slots start at 06, 08, ... 22 (nine a day).
-    # GitHub starts scheduled jobs late and sometimes skips them, so there's a try every hour. Each try works out
-    # its slot and builds only if that slot isn't published yet; the rest stop after a few seconds.
-    - cron: "17 * * * *"
-  workflow_dispatch:        # "Run workflow" button for an on-demand refresh
+  # Started every two hours (06, 08, ... 22, Montreal time) by clock.yml; GitHub's own timer skipped most runs.
+  workflow_dispatch:        # clock.yml, or the "Run workflow" button for an on-demand refresh
   push:                     # rebuild right away when the engine or board list changes
     branches: [main]
     paths: ["fetch.py", "sources.py", "net.py", "reqs.py", "template.html", "data/boards.json", "data/cvca.json", "firms_seed.py", ".github/workflows/daily.yml"]

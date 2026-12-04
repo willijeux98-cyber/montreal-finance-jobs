@@ -1,0 +1,60 @@
+name: Clock (starts both books every 2 hours)
+
+# GitHub's own timer (on: schedule) skips most runs on this repo: in practice about one hourly trigger a day fired.
+# So this job keeps the time itself: it waits for the next two-hour slot (06, 08, ... 22, Montreal time), starts
+# both books, then starts itself again. A run-started-by-a-run is allowed for workflow_dispatch, so the chain keeps
+# going on its own. The hourly schedule below only restarts the chain if it ever stops; the concurrency group keeps
+# it to a single chain (a restart that arrives while one is running just waits and is replaced by the chain's own).
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/clock.yml"]
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: clock
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350          # GitHub's limit is 6 hours; the wait below is capped at 5 h 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Work out the next slot
+        id: next
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import datetime as dt, zoneinfo
+          now = dt.datetime.now(zoneinfo.ZoneInfo("America/Toronto"))
+          t = now.replace(minute=0, second=0, microsecond=0)
+          while True:
+              t += dt.timedelta(hours=1)
+              if t.hour % 2 == 0 and 6 <= t.hour <= 22:
+                  break
+          wait = (t - now).total_seconds()
+          cap = 5 * 3600 + 20 * 60      # the overnight gap is 8 hours: wait in two legs
+          print(f"seconds={int(min(wait, cap)) + 60}")
+          print(f"build={'yes' if wait <= cap else 'no'}")
+          print(f"slot={t:%Y-%m-%d %H:00}")
+          EOF
+          cat "$GITHUB_OUTPUT"
+      - name: Wait
+        run: sleep ${{ steps.next.outputs.seconds }}
+      - name: Start both books
+        if: steps.next.outputs.build == 'yes'
+        run: |
+          echo "Starting the ${{ steps.next.outputs.slot }} builds"
+          gh workflow run daily.yml --ref main
+          gh workflow run tn.yml --ref main
+      - name: Start the next tick
+        run: gh workflow run clock.yml --ref main

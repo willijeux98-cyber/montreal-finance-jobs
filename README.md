@@ -5,8 +5,9 @@ Every analyst-level seat in Canadian high finance, pulled from each firm's own h
 - `fetch.py` pulls, filters and scores postings, then writes `docs/index.html`.
 - `template.html` is the page design (light, one page: hero, city picker, seat filters, the list, the firm map, the pipeline).
 - `data/seen.json` remembers when each posting first appeared, so new ones get flagged.
-- `.github/workflows/daily.yml` runs it every two hours from 6 am to midnight, Montreal time (nine builds a day). It tries every hour, because GitHub starts
-  scheduled jobs late or skips them, and each try builds only if its two-hour slot isn't published yet.
+- `.github/workflows/clock.yml` starts it every two hours from 6 am to midnight, Montreal time (nine builds a day).
+  GitHub's own timer skipped most scheduled runs, so the clock waits for each slot itself, starts both books, then
+  starts itself again; an hourly schedule only restarts the chain if it ever stops.
 
 ## What makes the book
 - **Seats:** private equity and VC, hedge funds, asset and pension investing, investment banking, sales and trading, credit, research, real assets, corporate development and deal advisory, quant and investment risk. Corporate and retail banking, operations, compliance and other support seats are dropped.
@@ -35,7 +36,7 @@ Canadian on TN status (USMCA "Computer Systems Analyst" category).
   sponsors visas, -1 when it says it won't, -1 for junior or manager titles, -1 for 10+ years asked. Postings that
   need US citizenship or a security clearance are dropped.
 - `tn_discover.py` re-checks the employer boards (Mondays, in the weekly discovery job).
-- `.github/workflows/tn.yml` runs it on the same two-hour slots, half an hour after the Canada book's tries.
+- `.github/workflows/tn.yml` builds it, started by the same clock on the same two-hour slots.
 
 ## Run it locally
 ```
