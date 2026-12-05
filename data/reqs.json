@@ -1349,7 +1349,7 @@
 "yd": [],
 "yh": null
 },
-"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4392935009": {
+"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4405669009": {
 "cfa": "progress",
 "cpa": false,
 "d": "2026-12-05",
@@ -2914,27 +2914,26 @@
 ],
 "yh": 6.0
 },
-"https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers/job/Toronto-Canada/Senior-Manager--Valuation_7280": {
-"cfa": "mention",
+"https://omers.wd3.myworkdayjobs.com/OMERS_External/job/Toronto-Ontario/Program-Manager--Program-Management---Delivery_JR-8328": {
+"cfa": "progress",
 "cpa": false,
 "d": "2026-12-05",
 "fpa": 1,
 "fr": false,
-"front": 39,
-"inv": false,
+"front": 2,
+"inv": true,
 "jr": false,
 "mba": false,
-"n": 9136,
+"n": 7746,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "Experience in private investment valuations (minimum 5 years)",
+"q": "5-8+ years of experience in program management, project management, portfolio coordination, or technology delivery leadership.",
 "y": 5.0,
 "yd": [
-"investing",
-"deals"
+"general"
 ],
-"yh": null
+"yh": 8.0
 },
 "https://pictonmahoney.bamboohr.com/careers/394": {
 "cfa": "",
@@ -3548,25 +3547,6 @@
 "jr": false,
 "mba": false,
 "n": 5956,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50865504": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5522,
 "ok": true,
 "ops": 0,
 "opsy": false,
