@@ -1493,7 +1493,7 @@
 "yd": [],
 "yh": null
 },
-"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4405669009": {
+"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4392935009": {
 "cfa": "progress",
 "cpa": false,
 "d": "2026-12-04",
@@ -2795,6 +2795,25 @@
 ],
 "yh": 4.0
 },
+"https://jobs.scotiabank.com/job/Toronto-Bilingual-Associate%2C-Deposits-and-Investments%28Spanish%29%2C-GTB-Toronto-ON-M5H-0B4/608719217/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-04",
+"fpa": 0,
+"fr": true,
+"front": 6,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 6680,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://jobs.scotiabank.com/job/Toronto-Derivatives-Clearing-Officer-ON-M5J2M4/608530017/": {
 "cfa": "",
 "cpa": false,
@@ -3585,6 +3604,25 @@
 "yd": [],
 "yh": null
 },
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50856881": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-04",
+"fpa": 0,
+"fr": true,
+"front": 4,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 6676,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50863877": {
 "cfa": "",
 "cpa": false,
@@ -3782,27 +3820,6 @@
 "deals"
 ],
 "yh": 5
-},
-"https://www.linkedin.com/jobs/view/4396032239/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 14,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6878,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Typically between 1 - 6 years of relevant experience and post-secondary degree in related field of study or an equivalent combination of education and experience.",
-"y": 1.0,
-"yd": [
-"investing"
-],
-"yh": 6.0
 },
 "https://www.linkedin.com/jobs/view/4410861031/": {
 "cfa": "progress",
@@ -4037,27 +4054,6 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4479765194/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 1,
-"fr": false,
-"front": 9,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5768,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum of 3 years of relevant experience in industry and/or finance.",
-"y": 3.0,
-"yd": [
-"general"
-],
-"yh": null
-},
 "https://www.linkedin.com/jobs/view/4481363270/": {
 "cfa": "",
 "cpa": false,
@@ -4077,48 +4073,6 @@
 "yd": [
 "investing",
 "deals"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4481640097/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 19,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 3696,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 2 years of direct experience in an M&A transaction advisory is required.",
-"y": 2.0,
-"yd": [
-"deals"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4482816740/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 21,
-"inv": true,
-"jr": true,
-"mba": false,
-"n": 8375,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1+ years of relevant experience (software engineering in finance)",
-"y": 1.0,
-"yd": [
-"general"
 ],
 "yh": null
 },
@@ -4273,27 +4227,6 @@
 ],
 "yh": 3.0
 },
-"https://www.linkedin.com/jobs/view/4492307963/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 1,
-"fr": false,
-"front": 23,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 8271,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "De 2 à 4 ans d’expérience en analyse de crédit.",
-"y": 2.0,
-"yd": [
-"investing"
-],
-"yh": 4.0
-},
 "https://www.linkedin.com/jobs/view/4492624021/": {
 "cfa": "progress",
 "cpa": false,
@@ -4399,27 +4332,6 @@
 "investing"
 ],
 "yh": 5.0
-},
-"https://www.linkedin.com/jobs/view/4493793651/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 19,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 3493,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "This Associate role is for someone with 4+ years of relevant M&A experience.",
-"y": 4.0,
-"yd": [
-"deals"
-],
-"yh": null
 },
 "https://www.linkedin.com/jobs/view/4494600981/": {
 "cfa": "",
@@ -4589,70 +4501,6 @@
 "deals"
 ],
 "yh": null
-},
-"https://www.linkedin.com/jobs/view/4496684054/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 8,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 4741,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1-2 years working in a real estate or financial analysis role",
-"y": 1.0,
-"yd": [
-"general"
-],
-"yh": 2.0
-},
-"https://www.linkedin.com/jobs/view/4497565806/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 2,
-"fr": false,
-"front": 24,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6520,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 5-7 years of experience in private credit, portfolio management, commercial banking, mortgage lending, fixed income, credit risk, corporate finance, or a related field.",
-"y": 5.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 7.0
-},
-"https://www.linkedin.com/jobs/view/4497676227/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 16,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 4188,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "0 to 3 years of relevant experience; co-op, internship, valuation, corporate finance or commercial real estate exposure is valued",
-"y": 0.0,
-"yd": [
-"general"
-],
-"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4498587610/": {
 "cfa": "progress",
