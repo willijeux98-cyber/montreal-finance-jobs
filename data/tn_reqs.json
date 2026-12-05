@@ -7017,6 +7017,15 @@
 "spon": false,
 "yrs": 10
 },
+"https://www.builtinboston.com/job/senior-engineer/12376048": {
+"bar": true,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 2
+},
 "https://www.builtinboston.com/job/senior-full-stack-developer/10392848": {
 "bar": false,
 "d": "2026-12-04",
@@ -7380,18 +7389,6 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.builtinboston.com/job/software-developer-enterprise-microservices-and-api-systems/12910670": {
-"bar": true,
-"d": "2026-12-05",
-"nospon": false,
-"ok": true,
-"pay": [
-72877,
-98599
-],
-"spon": false,
-"yrs": 2
-},
 "https://www.builtinboston.com/job/software-developer-test-back-office-systems/12607366": {
 "bar": false,
 "d": "2026-12-01",
@@ -7442,6 +7439,15 @@
 ],
 "spon": false,
 "yrs": null
+},
+"https://www.builtinboston.com/job/software-engineer-ii-autonomy-behaviors-r5202/12277616": {
+"bar": true,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 2
 },
 "https://www.builtinboston.com/job/software-engineer-ii-autonomy-software/12805209": {
 "bar": true,
@@ -13578,18 +13584,6 @@
 "spon": false,
 "yrs": 12
 },
-"https://www.efinancialcareers.com/jobs-United_States-MA-Boston-IT_Business_Analyst_Client_Portal_Data__Visualizations.id24979381": {
-"bar": false,
-"d": "2026-12-05",
-"nospon": false,
-"ok": true,
-"pay": [
-90000,
-100000
-],
-"spon": false,
-"yrs": 5
-},
 "https://www.efinancialcareers.com/jobs-United_States-MA-Boston-Lead_Software_Engineer.id24951067": {
 "bar": false,
 "d": "2026-11-28",
@@ -18201,6 +18195,27 @@
 "spon": false,
 "yrs": null
 },
+"https://www.linkedin.com/jobs/view/4351021203/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": [
+91900,
+119500
+],
+"spon": false,
+"yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4402651710/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 7
+},
 "https://www.linkedin.com/jobs/view/4405698038/": {
 "bar": false,
 "d": "2026-12-05",
@@ -18260,6 +18275,15 @@
 ],
 "spon": false,
 "yrs": 2
+},
+"https://www.linkedin.com/jobs/view/4449071469/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 5
 },
 "https://www.linkedin.com/jobs/view/4453118060/": {
 "bar": false,
@@ -18399,6 +18423,18 @@
 "spon": false,
 "yrs": 3
 },
+"https://www.linkedin.com/jobs/view/4473934866/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": [
+90000,
+120000
+],
+"spon": false,
+"yrs": 2
+},
 "https://www.linkedin.com/jobs/view/4474339205/": {
 "bar": false,
 "d": "2026-12-05",
@@ -18410,6 +18446,18 @@
 ],
 "spon": false,
 "yrs": 6
+},
+"https://www.linkedin.com/jobs/view/4476063847/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": [
+90000,
+120000
+],
+"spon": false,
+"yrs": 5
 },
 "https://www.linkedin.com/jobs/view/4479214071/": {
 "bar": false,
@@ -18522,6 +18570,18 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.linkedin.com/jobs/view/4483602326/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": [
+95000,
+125000
+],
+"spon": false,
+"yrs": 3
+},
 "https://www.linkedin.com/jobs/view/4483737470/": {
 "bar": false,
 "d": "2026-12-05",
@@ -18602,6 +18662,15 @@
 ],
 "spon": false,
 "yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4485837580/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 8
 },
 "https://www.linkedin.com/jobs/view/4486458555/": {
 "bar": false,
@@ -18833,6 +18902,18 @@
 "pay": null,
 "spon": false,
 "yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4493466379/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": [
+102800,
+164500
+],
+"spon": false,
+"yrs": null
 },
 "https://www.linkedin.com/jobs/view/4493924756/": {
 "bar": false,
@@ -19118,6 +19199,15 @@
 "pay": null,
 "spon": false,
 "yrs": 4
+},
+"https://www.linkedin.com/jobs/view/4498199959/": {
+"bar": false,
+"d": "2026-12-05",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
 },
 "https://www.linkedin.com/jobs/view/4498201844/": {
 "bar": false,
