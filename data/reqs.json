@@ -188,110 +188,6 @@
 ],
 "yh": 7.0
 },
-"https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Hong-Kong/Associate--Family-Investors_R2053341": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-05",
-"fpa": 0,
-"fr": false,
-"front": 6,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 8623,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "4+ years of relevant experience in fundraising support, investor relations, business development, or client service within alternative asset management, private banking, or investment advisory.",
-"y": 4.0,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Toronto-Ontario/Director--Capital-Markets_R2053863": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-05",
-"fpa": 0,
-"fr": false,
-"front": 2,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 3863,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 5+ years of experience in Finance (including accounting treasury, corporate finance and/or capital markets)",
-"y": 5.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Toronto-Ontario/Director-Vice-President---Derivatives_R2053828": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-05",
-"fpa": 0,
-"fr": false,
-"front": 8,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5572,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 8-10 years of experience in sales and trading, structuring or buy side management of foreign exchange, rates, inflation and other derivatives",
-"y": 8.0,
-"yd": [
-"investing"
-],
-"yh": 10.0
-},
-"https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Toronto-Ontario/Manager--Risk---Insurance_R2053708": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-05",
-"fpa": 0,
-"fr": false,
-"front": 9,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5789,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Bachelor’s degree with 4–5 years of relevant experience in risk management, compliance, insurance, or brokerage.",
-"y": 4.0,
-"yd": [
-"investing"
-],
-"yh": 5.0
-},
-"https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Manager--Statistical-Modelling---Advanced-Analytics_JR166116": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-05",
-"fpa": 2,
-"fr": false,
-"front": 1,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6350,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://careers-capreit.icims.com/jobs/15131/intern%2c-investments-%28summer-2027%29/job": {
 "cfa": "",
 "cpa": false,
@@ -1771,6 +1667,25 @@
 ],
 "yh": 3
 },
+"https://cibc.wd3.myworkdayjobs.com/campus/job/Calgary-AB/Global-Investment-Banking--Student-Analyst_2623655": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": true,
+"front": 6,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 7579,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/London/Senior-Associate--Listed-Real-Estate---Equities-Analyst_JR00702": {
 "cfa": "",
 "cpa": false,
@@ -2162,6 +2077,27 @@
 "yd": [],
 "yh": null
 },
+"https://fieracapital.wd3.myworkdayjobs.com/Career/job/Toronto/Associate-Director--Corporate-Debt_JR-10943": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": true,
+"front": 6,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 8113,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "3 to 5 years of work experience with an alternatives investment manager (preferably in fixed income/credit), equity/credit research, a 3rd-party investment advisory/consultant or an LP",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": 5.0
+},
 "https://forumam.com/careers/associate-corporate-development": {
 "cfa": "progress",
 "cpa": false,
@@ -2309,6 +2245,48 @@
 ],
 "yh": 5.0
 },
+"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Investment-Risk-Research-and-Analytics_R26-128-1": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": false,
+"front": 2,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 5730,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "1-3 years of experience working in investment risk analysis, reporting, and technology.",
+"y": 1.0,
+"yd": [
+"investing"
+],
+"yh": 3.0
+},
+"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Portfolio-Manager--Public-Credit_R26-184-1": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": false,
+"front": 20,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 8339,
+"ok": true,
+"ops": 1,
+"opsy": false,
+"q": "Minimum 5+ years of experience in asset management, with a focus on public credit investing and manager selection and oversight.",
+"y": 5.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
 "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Client-Portfolio-Strategy-and-Governance_R26-140-1": {
 "cfa": "charter",
 "cpa": false,
@@ -2374,6 +2352,92 @@
 "deals"
 ],
 "yh": null
+},
+"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Calgary/Senior-Analyst--Canada-Growth-Fund-Investment-Management--Calgary-_R4997": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 1,
+"fr": true,
+"front": 17,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 6831,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Two (2) to three (3) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in investment banking, consulting, valuation, corporate development, project finance, or inve…",
+"y": 2,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 3
+},
+"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Calgary/Senior-Manager--Canada-Growth-Fund-Investment-Management_R4973-1": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 2,
+"fr": true,
+"front": 11,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 6893,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Being a well-rounded investor, with a minimum of seven (7) years of relevant experience within conventional energy, renewable energy, clean-tech investing, infrastructure and/or investment banking/corporate finance/tr…",
+"y": 7,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Analyst--Alternative-Investments_R4937": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": true,
+"front": 21,
+"inv": true,
+"jr": true,
+"mba": false,
+"n": 6344,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "For experienced professionals : up to two (3) years of experience in alternative investments, asset management, investment banking, private markets, capital markets, or another analytically rigorous investment environ…",
+"y": 0,
+"yd": [
+"investing"
+],
+"yh": 2
+},
+"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Associ--Gestion-d-actifs-Fonds-de-croissance-du-Canada---Associate--Canada-Growth-Fund-Investment-Management_R4582": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 1,
+"fr": true,
+"front": 16,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 7038,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Two (2) to five (5) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in consulting or investment banking services, financing, investing or corporate development",
+"y": 2,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 5
 },
 "https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/Analyste--Intelligence-d-affaires--Placements-privs--Montral-_R3702": {
 "cfa": "",
@@ -3063,6 +3127,49 @@
 ],
 "yh": 6.0
 },
+"https://omers.wd3.myworkdayjobs.com/OMERS_External/job/Toronto-Ontario/Manager--Valuations_JR-8576": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 4,
+"fr": false,
+"front": 15,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 7137,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Valuation & Financial Expertise: 4+ years of valuation experience, including strong expertise in valuation methodologies for private investments and complex assets.",
+"y": 4.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": null
+},
+"https://omers.wd3.myworkdayjobs.com/OMERS_External/job/Toronto-Ontario/Program-Manager--Program-Management---Delivery_JR-8328": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 1,
+"fr": false,
+"front": 2,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 7746,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "5-8+ years of experience in program management, project management, portfolio coordination, or technology delivery leadership.",
+"y": 5.0,
+"yd": [
+"general"
+],
+"yh": 8.0
+},
 "https://pictonmahoney.bamboohr.com/careers/394": {
 "cfa": "",
 "cpa": false,
@@ -3588,6 +3695,25 @@
 "yd": [],
 "yh": null
 },
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50856881": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": true,
+"front": 4,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 6676,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50863877": {
 "cfa": "",
 "cpa": false,
@@ -3742,71 +3868,6 @@
 "yd": [],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4282288519/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-11-20",
-"fpa": 0,
-"fr": false,
-"front": 13,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5777,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1 to 10 years' relevant work experience.",
-"y": 1.0,
-"yd": [
-"general"
-],
-"yh": 10.0
-},
-"https://www.linkedin.com/jobs/view/4305100745/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 1,
-"fr": true,
-"front": 32,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7188,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum of two (2) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in consulting, investment banking, financing, investing or corporate development",
-"y": 2,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4375623556/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-11-24",
-"fpa": 1,
-"fr": true,
-"front": 16,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7008,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Two (2) to five (5) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in consulting or investment banking services, financing, investing or corporate development",
-"y": 2,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 5
-},
 "https://www.linkedin.com/jobs/view/4410861031/": {
 "cfa": "progress",
 "cpa": false,
@@ -3825,71 +3886,6 @@
 "y": null,
 "yd": [],
 "yh": null
-},
-"https://www.linkedin.com/jobs/view/4439360031/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 17,
-"inv": true,
-"jr": false,
-"mba": true,
-"n": 4663,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Bachelor’s degree and a minimum of 3 years of investment banking, corporate finance and/or M&A experience with a top-tier investment bank OR a Master of Business Administration degree concentrating in Finance with rel…",
-"y": 3.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4445249501/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": true,
-"front": 15,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5921,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum of three (3) to five (5) years of experience in private investments, investment banking, consulting, corporate finance, equity research or in a natural resources company",
-"y": 3,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 5
-},
-"https://www.linkedin.com/jobs/view/4446911451/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-11-29",
-"fpa": 0,
-"fr": false,
-"front": 19,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 6508,
-"ok": true,
-"ops": 1,
-"opsy": false,
-"q": "1-3 years of experience in the analysis of fixed income instruments such as public bonds, private debt placements, and commercial mortgages as well as alternative funds, gained in commercial, corporate, or investment …",
-"y": 1.0,
-"yd": [
-"investing"
-],
-"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4451028055/": {
 "cfa": "",
@@ -3911,113 +3907,6 @@
 "investing"
 ],
 "yh": null
-},
-"https://www.linkedin.com/jobs/view/4452277365/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-11-24",
-"fpa": 0,
-"fr": true,
-"front": 13,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 7957,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Pour les professionnels expérimentés : jusqu’à trois (3) années d’expérience en placements alternatifs, en gestion d’actifs, en banque d’investissement, dans les marchés privés, les marchés des capitaux ou dans un aut…",
-"y": 3,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4455322398/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-11-24",
-"fpa": 0,
-"fr": true,
-"front": 21,
-"inv": true,
-"jr": true,
-"mba": false,
-"n": 6313,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "For experienced professionals: up to two (3) years of experience in alternative investments, asset management, investment banking, private markets, capital markets, or another analytically rigorous investment environment",
-"y": 0,
-"yd": [
-"investing"
-],
-"yh": 2
-},
-"https://www.linkedin.com/jobs/view/4466354481/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 68,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 13946,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "2+ ans d’expérience en marchés des capitaux, capital-investissement, capital de risque, investissement de type « acheter et conserver » ou fusions et acquisitions.",
-"y": 2.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4478436963/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-11-20",
-"fpa": 0,
-"fr": false,
-"front": 8,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5960,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "2+ years experience in investment research or related positions",
-"y": 2.0,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4487858765/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 47,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7927,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1 à 3+ ans d’expérience en banque d’investissement, capital-investissement, développement corporatif, services transactionnels ou M&A",
-"y": 1.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4488832884/": {
 "cfa": "",
@@ -4105,28 +3994,6 @@
 ],
 "yh": 2
 },
-"https://www.linkedin.com/jobs/view/4490960213/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": false,
-"front": 38,
-"inv": true,
-"jr": true,
-"mba": false,
-"n": 6881,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Ideally 1–3 years of relevant experience in fixed income, credit trading, investment management, capital markets or a related buy-side or sell-side role.",
-"y": 1.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
-},
 "https://www.linkedin.com/jobs/view/4492624021/": {
 "cfa": "progress",
 "cpa": false,
@@ -4169,27 +4036,6 @@
 "investing"
 ],
 "yh": 2.0
-},
-"https://www.linkedin.com/jobs/view/4493102186/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-11-29",
-"fpa": 0,
-"fr": true,
-"front": 1,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4740,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "3+ years of previous analytical or related experience required.",
-"y": 3.0,
-"yd": [
-"general"
-],
-"yh": null
 },
 "https://www.linkedin.com/jobs/view/4493467629/": {
 "cfa": "progress",
@@ -4274,27 +4120,6 @@
 "yd": [
 "investing",
 "deals"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4498587610/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 1,
-"fr": false,
-"front": 13,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 2828,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Between 3 and 7 years of experience in one or more of the following areas is required:",
-"y": 7.0,
-"yd": [
-"general"
 ],
 "yh": null
 },
