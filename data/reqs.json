@@ -2205,6 +2205,27 @@
 ],
 "yh": 5.0
 },
+"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Investment-Risk-Research-and-Analytics_R26-128-1": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-06",
+"fpa": 0,
+"fr": false,
+"front": 2,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 5730,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "1-3 years of experience working in investment risk analysis, reporting, and technology.",
+"y": 1.0,
+"yd": [
+"investing"
+],
+"yh": 3.0
+},
 "https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Client-Portfolio-Strategy-and-Governance_R26-140-1": {
 "cfa": "charter",
 "cpa": false,
@@ -2248,133 +2269,6 @@
 "deals"
 ],
 "yh": 10.0
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Calgary/Senior-Analyst--Canada-Growth-Fund-Investment-Management--Calgary-_R4997": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 1,
-"fr": true,
-"front": 17,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 6831,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Two (2) to three (3) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in investment banking, consulting, valuation, corporate development, project finance, or inve…",
-"y": 2,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Analyst-Senior-Analyst--Governance---Sustainability--Global-Alpha_R4993": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": true,
-"front": 11,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 8142,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Demonstrated expertise through two (2) to four (4) years of relevant sustainability-related experience preferred, preferably with a strong foundation in corporate governance, although graduates with a strong backgroun…",
-"y": 2,
-"yd": [
-"general"
-],
-"yh": 4
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Associate--Infrastructure-Investments_R4523": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 1,
-"fr": true,
-"front": 32,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7219,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum of two (2) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in consulting, investment banking, financing, investing or corporate development",
-"y": 2,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Associate--Natural-Resources-Investments_R4874": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": true,
-"front": 15,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5956,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum of three (3) to five (5) years of experience in private investments, investment banking, consulting, corporate finance, equity research or in a natural resources company",
-"y": 3,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 5
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Manager--Credit-Investments_R4902": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": true,
-"front": 33,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7857,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Approximately seven (7) + years of relevant experience in direct lending, private credit, leveraged finance, investment banking, private equity or a related investment environment",
-"y": 7,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Manager--Emerging-Markets-Financials--Equity-Research-_R5041": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": true,
-"front": 11,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 7867,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
 },
 "https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/Analyste--Intelligence-d-affaires--Placements-privs--Montral-_R3702": {
 "cfa": "",
@@ -3063,49 +2957,6 @@
 "investing"
 ],
 "yh": 6.0
-},
-"https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers/job/Toronto-Canada/Investment-Analyst--Dynamic-Asset-Allocation--Total-Fund-Management_7302": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 1,
-"fr": false,
-"front": 18,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 7414,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "At least one year of relevant experience in investment management, financial markets, economic research, quantitative analysis or a related field; relevant internships or co-op experience may be considered.",
-"y": 1,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers/job/Toronto-Canada/Managing-Director--Financial-Services--Private-Capital_7004": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": false,
-"front": 30,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7789,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "~15+ years of meaningful work experience with a substantial track record of private equity deal leadership.",
-"y": 15.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
 },
 "https://pictonmahoney.bamboohr.com/careers/394": {
 "cfa": "",
