@@ -1623,27 +1623,6 @@
 ],
 "yh": null
 },
-"https://ci.wd3.myworkdayjobs.com/CI_FINANCIAL_EXTERNAL_CAREER-SITE/job/CDA-ON--Head-Office---15-York/Investment-Analyst_JR6115": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 1,
-"fr": false,
-"front": 8,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5095,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 2 -5 years of investment market expertise .",
-"y": 2.0,
-"yd": [
-"investing"
-],
-"yh": 5.0
-},
 "https://cib-bic.ca/en/jobs/?gh_jid=5495353008": {
 "cfa": "progress",
 "cpa": false,
@@ -2226,6 +2205,50 @@
 ],
 "yh": 5.0
 },
+"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Client-Portfolio-Strategy-and-Governance_R26-140-1": {
+"cfa": "charter",
+"cpa": false,
+"d": "2026-12-06",
+"fpa": 0,
+"fr": false,
+"front": 18,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 8770,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "7–10+ years of relevant experience in investment management, portfolio strategy, consulting/advisory, or related fields; experience supporting senior decision forums is an asset.",
+"y": 7.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 10.0
+},
+"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Investment-Insights_R26-131-1": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-06",
+"fpa": 0,
+"fr": false,
+"front": 13,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 8729,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "8 to 10 years of experience in institutional asset management, investment consulting, portfolio strategy, capital markets, or a related investment field.",
+"y": 8.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 10.0
+},
 "https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Calgary/Senior-Analyst--Canada-Growth-Fund-Investment-Management--Calgary-_R4997": {
 "cfa": "progress",
 "cpa": false,
@@ -2312,6 +2335,27 @@
 "deals"
 ],
 "yh": 5
+},
+"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Manager--Credit-Investments_R4902": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-06",
+"fpa": 0,
+"fr": true,
+"front": 33,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 7857,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Approximately seven (7) + years of relevant experience in direct lending, private credit, leveraged finance, investment banking, private equity or a related investment environment",
+"y": 7,
+"yd": [
+"investing"
+],
+"yh": null
 },
 "https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Manager--Emerging-Markets-Financials--Equity-Research-_R5041": {
 "cfa": "progress",
@@ -3580,25 +3624,6 @@
 "jr": false,
 "mba": false,
 "n": 6800,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50856881": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": true,
-"front": 4,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6676,
 "ok": true,
 "ops": 0,
 "opsy": false,
