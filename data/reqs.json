@@ -1349,7 +1349,7 @@
 "yd": [],
 "yh": null
 },
-"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4392935009": {
+"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4405669009": {
 "cfa": "progress",
 "cpa": false,
 "d": "2026-12-05",
@@ -3439,6 +3439,25 @@
 "yd": [],
 "yh": null
 },
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50856881": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": true,
+"front": 4,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 6676,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50863877": {
 "cfa": "",
 "cpa": false,
@@ -3555,6 +3574,28 @@
 "yd": [],
 "yh": null
 },
+"https://www.linkedin.com/jobs/view/4305100745/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 1,
+"fr": true,
+"front": 32,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 7188,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum of two (2) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in consulting, investment banking, financing, investing or corporate development",
+"y": 2,
+"yd": [
+"investing",
+"deals"
+],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4451028055/": {
 "cfa": "",
 "cpa": false,
@@ -3571,6 +3612,90 @@
 "opsy": false,
 "q": "A minimum of 4 years relevant work experience in direct real estate or healthcare investing, including principal investing, fund management, investment banking / investment sales, or lending.",
 "y": 4.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4452277365/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": true,
+"front": 13,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 7957,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Pour les professionnels expérimentés : jusqu’à trois (3) années d’expérience en placements alternatifs, en gestion d’actifs, en banque d’investissement, dans les marchés privés, les marchés des capitaux ou dans un aut…",
+"y": 3,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4455322398/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": true,
+"front": 21,
+"inv": true,
+"jr": true,
+"mba": false,
+"n": 6313,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "For experienced professionals: up to two (3) years of experience in alternative investments, asset management, investment banking, private markets, capital markets, or another analytically rigorous investment environment",
+"y": 0,
+"yd": [
+"investing"
+],
+"yh": 2
+},
+"https://www.linkedin.com/jobs/view/4481792492/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 1,
+"fr": false,
+"front": 14,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 5942,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 1 year experience, preferably in investment banking, private equity, or principal investing",
+"y": 1.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4483762617/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 1,
+"fr": false,
+"front": 18,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 7364,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "At least one year of relevant experience in investment management, financial markets, economic research, quantitative analysis or a related field; relevant internships or co-op experience may be considered.",
+"y": 1,
 "yd": [
 "investing"
 ],
@@ -3684,6 +3809,27 @@
 ],
 "yh": 12.0
 },
+"https://www.linkedin.com/jobs/view/4493102186/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": true,
+"front": 1,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4740,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "3+ years of previous analytical or related experience required.",
+"y": 3.0,
+"yd": [
+"general"
+],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4494600981/": {
 "cfa": "",
 "cpa": false,
@@ -3726,6 +3872,28 @@
 "investing"
 ],
 "yh": 2.0
+},
+"https://www.linkedin.com/jobs/view/4495977573/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-05",
+"fpa": 0,
+"fr": false,
+"front": 16,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 3446,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "At least two years of relevant work experience (investment banking or similar private market M&A transaction experience)",
+"y": 2,
+"yd": [
+"investing",
+"deals"
+],
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4496243435/": {
 "cfa": "progress",
