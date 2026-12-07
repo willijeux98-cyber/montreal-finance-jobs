@@ -1330,6 +1330,44 @@
 ],
 "yh": null
 },
+"https://careers.kpmg.ca/professionals/jobs/40395": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": true,
+"front": 10,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 5434,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://careers.kpmg.ca/professionals/jobs/40400": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": true,
+"front": 3,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5143,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://careersen-mackenzieinvestments.icims.com/jobs/5819/multi---asset-trading-associate/job": {
 "cfa": "",
 "cpa": false,
@@ -1685,6 +1723,27 @@
 "y": null,
 "yd": [],
 "yh": null
+},
+"https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/New-York/Senior-Associate--Real-Estate_JR00985": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 19,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5364,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "5–7 years of relevant work experience.",
+"y": 5.0,
+"yd": [
+"general"
+],
+"yh": 7.0
 },
 "https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/Toronto/Associate--Structured-Credit-Asset-Management_JR00848": {
 "cfa": "progress",
@@ -2222,50 +2281,6 @@
 "q": "",
 "y": null,
 "yd": [],
-"yh": null
-},
-"https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/Conseiller-expert--Financement-grandes-entreprises--Structure--analyse-et-gestion-de-portefeuille--Montral-_R3551": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-11-21",
-"fpa": 0,
-"fr": true,
-"front": 16,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 7331,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Plus de six (6) ans d’expérience bancaire en financement transactionnel aux entreprises d’envergure (FGE).",
-"y": 6,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/Conseiller-principal--Financement-grandes-entreprises--Structure--analyse-et-gestion-de-portefeuille--Montral-_R3663": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-11-21",
-"fpa": 0,
-"fr": true,
-"front": 18,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6611,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Plus de cinq (5) ans d’expérience bancaire en financement transactionnel aux entreprises d’envergure (FGE).",
-"y": 5,
-"yd": [
-"investing",
-"deals"
-],
 "yh": null
 },
 "https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/Conseiller-principal--Partenaire-d-affaires-en-gestion-des-risques--Montral-_R3672": {
@@ -3497,6 +3512,25 @@
 "investing"
 ],
 "yh": 7.0
+},
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50877004": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 6979,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
 },
 "https://www.leithwheeler.com/careers/#gestionnaire-de-portefeuille-actions": {
 "cfa": "",
