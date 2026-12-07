@@ -188,49 +188,6 @@
 ],
 "yh": 7.0
 },
-"https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Toronto-Ontario/Director--Capital-Markets_R2053863": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": false,
-"front": 2,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 3863,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 5+ years of experience in Finance (including accounting treasury, corporate finance and/or capital markets)",
-"y": 5.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://brookfield.wd5.myworkdayjobs.com/brookfield/job/Toronto-Ontario/Director-Vice-President---Derivatives_R2053828": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": false,
-"front": 8,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5572,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 8-10 years of experience in sales and trading, structuring or buy side management of foreign exchange, rates, inflation and other derivatives",
-"y": 8.0,
-"yd": [
-"investing"
-],
-"yh": 10.0
-},
 "https://careers-capreit.icims.com/jobs/15131/intern%2c-investments-%28summer-2027%29/job": {
 "cfa": "",
 "cpa": false,
@@ -2248,6 +2205,25 @@
 ],
 "yh": 5.0
 },
+"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Portfolio-Manager--Total-Portfolio-Management_R26-164-1": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 7,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4422,
+"ok": true,
+"ops": 2,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/Analyste--Intelligence-d-affaires--Placements-privs--Montral-_R3702": {
 "cfa": "",
 "cpa": false,
@@ -3518,25 +3494,6 @@
 "yd": [],
 "yh": null
 },
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50865464": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-04",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5800,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50867968": {
 "cfa": "",
 "cpa": false,
@@ -3767,28 +3724,6 @@
 "investing"
 ],
 "yh": 2
-},
-"https://www.linkedin.com/jobs/view/4481363270/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": false,
-"front": 16,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5328,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 4 years of M&A experience, working in private equity, investment banking, transaction advisory, corporate development or a software-specific industry.",
-"y": 4.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
 },
 "https://www.linkedin.com/jobs/view/4487858765/": {
 "cfa": "mention",
