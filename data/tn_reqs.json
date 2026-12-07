@@ -5532,7 +5532,7 @@
 "spon": false,
 "yrs": 5
 },
-"https://oscarhealth.com/careers/jobs?gh_jid=7572045": {
+"https://oscarhealth.com/careers/jobs?gh_jid=7573018": {
 "bar": false,
 "d": "2026-12-06",
 "nospon": false,
@@ -5543,6 +5543,18 @@
 ],
 "spon": false,
 "yrs": 6
+},
+"https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636": {
+"bar": false,
+"d": "2026-12-06",
+"nospon": false,
+"ok": true,
+"pay": [
+70000,
+130000
+],
+"spon": false,
+"yrs": 5
 },
 "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559": {
 "bar": false,
@@ -5591,18 +5603,6 @@
 ],
 "spon": false,
 "yrs": 6
-},
-"https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495": {
-"bar": true,
-"d": "2026-12-06",
-"nospon": false,
-"ok": true,
-"pay": [
-188275,
-270375
-],
-"spon": false,
-"yrs": 12
 },
 "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165": {
 "bar": false,
@@ -10059,18 +10059,6 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.builtinnyc.com/job/salesforce-business-analyst/12724494": {
-"bar": false,
-"d": "2026-12-06",
-"nospon": false,
-"ok": true,
-"pay": [
-130000,
-150000
-],
-"spon": false,
-"yrs": 3
-},
 "https://www.builtinnyc.com/job/salesforce-business-systems-analyst/11341520": {
 "bar": false,
 "d": "2026-11-28",
@@ -13329,18 +13317,6 @@
 "spon": false,
 "yrs": 3
 },
-"https://www.compass.com/careers?gh_jid=8168073": {
-"bar": false,
-"d": "2026-12-06",
-"nospon": false,
-"ok": true,
-"pay": [
-228000,
-240000
-],
-"spon": false,
-"yrs": 3
-},
 "https://www.compass.com/careers?gh_jid=8171614": {
 "bar": false,
 "d": "2026-12-06",
@@ -13352,6 +13328,18 @@
 ],
 "spon": false,
 "yrs": 2
+},
+"https://www.compass.com/careers?gh_jid=8189557": {
+"bar": false,
+"d": "2026-12-06",
+"nospon": false,
+"ok": true,
+"pay": [
+228000,
+240000
+],
+"spon": false,
+"yrs": 3
 },
 "https://www.compass.com/careers?gh_jid=8226299": {
 "bar": false,
@@ -18372,18 +18360,6 @@
 "spon": false,
 "yrs": 7
 },
-"https://www.linkedin.com/jobs/view/4471553288/": {
-"bar": false,
-"d": "2026-12-06",
-"nospon": false,
-"ok": true,
-"pay": [
-105000,
-140000
-],
-"spon": false,
-"yrs": 5
-},
 "https://www.linkedin.com/jobs/view/4472067140/": {
 "bar": false,
 "d": "2026-12-06",
@@ -18792,6 +18768,18 @@
 "spon": false,
 "yrs": null
 },
+"https://www.linkedin.com/jobs/view/4496141677/": {
+"bar": false,
+"d": "2026-12-06",
+"nospon": false,
+"ok": true,
+"pay": [
+88000,
+147000
+],
+"spon": false,
+"yrs": 5
+},
 "https://www.linkedin.com/jobs/view/4496370752/": {
 "bar": false,
 "d": "2026-12-03",
@@ -18812,6 +18800,18 @@
 ],
 "spon": false,
 "yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4497067480/": {
+"bar": false,
+"d": "2026-12-06",
+"nospon": true,
+"ok": true,
+"pay": [
+75000,
+90000
+],
+"spon": false,
+"yrs": 2
 },
 "https://www.linkedin.com/jobs/view/4497315728/": {
 "bar": false,
@@ -18848,6 +18848,15 @@
 ],
 "spon": false,
 "yrs": 4
+},
+"https://www.linkedin.com/jobs/view/4498049328/": {
+"bar": false,
+"d": "2026-12-06",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 2
 },
 "https://www.linkedin.com/jobs/view/4498174700/": {
 "bar": false,
@@ -18987,18 +18996,6 @@
 "spon": false,
 "yrs": 3
 },
-"https://www.mongodb.com/careers/job/?gh_jid=7870848": {
-"bar": false,
-"d": "2026-12-06",
-"nospon": false,
-"ok": true,
-"pay": [
-101000,
-273000
-],
-"spon": false,
-"yrs": null
-},
 "https://www.mongodb.com/careers/job/?gh_jid=7870876": {
 "bar": false,
 "d": "2026-12-06",
@@ -19058,6 +19055,18 @@
 ],
 "spon": false,
 "yrs": 5
+},
+"https://www.mongodb.com/careers/job/?gh_jid=8300359": {
+"bar": false,
+"d": "2026-12-06",
+"nospon": false,
+"ok": true,
+"pay": [
+101000,
+273000
+],
+"spon": false,
+"yrs": 20
 },
 "https://www.mongodb.com/careers/job/?gh_jid=8311246": {
 "bar": false,
