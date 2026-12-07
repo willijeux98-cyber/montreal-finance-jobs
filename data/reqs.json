@@ -2205,25 +2205,6 @@
 ],
 "yh": 5.0
 },
-"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Portfolio-Manager--Total-Portfolio-Management_R26-164-1": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": false,
-"front": 7,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4422,
-"ok": true,
-"ops": 2,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/Analyste--Intelligence-d-affaires--Placements-privs--Montral-_R3702": {
 "cfa": "",
 "cpa": false,
@@ -3437,25 +3418,6 @@
 "yd": [],
 "yh": null
 },
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50856881": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 0,
-"fr": true,
-"front": 4,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6676,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50863877": {
 "cfa": "",
 "cpa": false,
@@ -3618,6 +3580,46 @@
 ],
 "yh": 5
 },
+"https://www.linkedin.com/jobs/view/4414918496/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 20,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 7110,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4418416890/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 3,
+"fr": true,
+"front": 8,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5574,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "One (1) to four (4) years of relevant experience",
+"y": 1,
+"yd": [
+"general"
+],
+"yh": 4
+},
 "https://www.linkedin.com/jobs/view/4445249501/": {
 "cfa": "progress",
 "cpa": false,
@@ -3658,28 +3660,6 @@
 "y": 4.0,
 "yd": [
 "investing"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4452022830/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-06",
-"fpa": 1,
-"fr": false,
-"front": 17,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 6323,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 2 years of relevant work experience, preferably in investment banking, principal investing, or mergers & acquisitions advisory",
-"y": 2.0,
-"yd": [
-"investing",
-"deals"
 ],
 "yh": null
 },
@@ -3724,6 +3704,27 @@
 "investing"
 ],
 "yh": 2
+},
+"https://www.linkedin.com/jobs/view/4481792492/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 1,
+"fr": false,
+"front": 14,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 5942,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 1 year experience, preferably in investment banking, private equity, or principal investing",
+"y": 1.0,
+"yd": [
+"investing"
+],
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4487858765/": {
 "cfa": "mention",
@@ -3811,6 +3812,28 @@
 "investing"
 ],
 "yh": null
+},
+"https://www.linkedin.com/jobs/view/4490960213/": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 38,
+"inv": true,
+"jr": true,
+"mba": false,
+"n": 6881,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Ideally 1–3 years of relevant experience in fixed income, credit trading, investment management, capital markets or a related buy-side or sell-side role.",
+"y": 1.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4492624021/": {
 "cfa": "progress",
