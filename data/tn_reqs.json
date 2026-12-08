@@ -5430,6 +5430,30 @@
 "spon": false,
 "yrs": 5
 },
+"https://jobs.lever.co/spotify/65d6caca-6d7c-4049-8256-a128e0e7249e": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+151942,
+189927
+],
+"spon": false,
+"yrs": null
+},
+"https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+132948,
+189927
+],
+"spon": false,
+"yrs": null
+},
 "https://jobs.lever.co/spotify/ced2c220-6b5c-4e74-8e06-37d50985097c": {
 "bar": false,
 "d": "2026-12-07",
@@ -6126,6 +6150,15 @@
 "spon": false,
 "yrs": 2
 },
+"https://www.builtinboston.com/job/business-systems-analyst/12946032": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": true,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
+},
 "https://www.builtinboston.com/job/business-systems-analyst/8144713": {
 "bar": false,
 "d": "2026-11-28",
@@ -6509,15 +6542,6 @@
 "pay": null,
 "spon": false,
 "yrs": null
-},
-"https://www.builtinboston.com/job/p6-business-systems-analyst/11087614": {
-"bar": false,
-"d": "2026-12-07",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 3
 },
 "https://www.builtinboston.com/job/payroll-business-systems-analyst/11257417": {
 "bar": false,
@@ -6951,18 +6975,6 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.builtinboston.com/job/senior-full-stack-developer/12628222": {
-"bar": false,
-"d": "2026-12-07",
-"nospon": false,
-"ok": true,
-"pay": [
-105000,
-165000
-],
-"spon": false,
-"yrs": 8
-},
 "https://www.builtinboston.com/job/senior-full-stack-platform-engineer/12308528": {
 "bar": true,
 "d": "2026-11-30",
@@ -7065,6 +7077,18 @@
 "spon": false,
 "yrs": 7
 },
+"https://www.builtinboston.com/job/senior-site-reliability-engineer/12326024": {
+"bar": true,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+168993,
+211241
+],
+"spon": false,
+"yrs": 6
+},
 "https://www.builtinboston.com/job/senior-site-reliability-engineer/12462054": {
 "bar": false,
 "d": "2026-12-07",
@@ -7118,18 +7142,6 @@
 "pay": [
 150000,
 215000
-],
-"spon": false,
-"yrs": 5
-},
-"https://www.builtinboston.com/job/senior-software-engineer-certificates-management/12804994": {
-"bar": false,
-"d": "2026-12-07",
-"nospon": false,
-"ok": true,
-"pay": [
-186065,
-218900
 ],
 "spon": false,
 "yrs": 5
@@ -7338,15 +7350,6 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.builtinboston.com/job/software-developer-test-back-office-systems/12607366": {
-"bar": false,
-"d": "2026-12-01",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": null
-},
 "https://www.builtinboston.com/job/software-engineer-181498/12905861": {
 "bar": false,
 "d": "2026-12-04",
@@ -7415,6 +7418,18 @@
 "pay": null,
 "spon": false,
 "yrs": 3
+},
+"https://www.builtinboston.com/job/software-engineer-ii/12945871": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+85000,
+120000
+],
+"spon": false,
+"yrs": null
 },
 "https://www.builtinboston.com/job/software-engineer-infrastructure/12165789": {
 "bar": false,
@@ -7644,24 +7659,6 @@
 "spon": false,
 "yrs": 8
 },
-"https://www.builtinboston.com/job/sr-software-engineer-i-evaluation-services-scala/12845624": {
-"bar": false,
-"d": "2026-12-04",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 5
-},
-"https://www.builtinboston.com/job/sr-software-engineer-ii-fcm/12845625": {
-"bar": false,
-"d": "2026-12-04",
-"nospon": true,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 8
-},
 "https://www.builtinboston.com/job/sr-solutions-engineer/12426093": {
 "bar": false,
 "d": "2026-12-04",
@@ -7755,18 +7752,6 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.builtinboston.com/job/staff-site-reliability-engineer/11882876": {
-"bar": false,
-"d": "2026-12-03",
-"nospon": true,
-"ok": true,
-"pay": [
-109000,
-156000
-],
-"spon": false,
-"yrs": 6
-},
 "https://www.builtinboston.com/job/staff-site-reliability-engineer/11975692": {
 "bar": false,
 "d": "2026-12-03",
@@ -7809,9 +7794,9 @@
 "spon": false,
 "yrs": null
 },
-"https://www.builtinboston.com/job/staff-software-engineer-backend-finhub-financial-compliance-control/12828714": {
+"https://www.builtinboston.com/job/staff-software-engineer-backend-finhub-transfers/12805032": {
 "bar": false,
-"d": "2026-12-04",
+"d": "2026-12-07",
 "nospon": false,
 "ok": true,
 "pay": [
@@ -8124,9 +8109,9 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.builtinnyc.com/job/application-support-engineer/12618174": {
+"https://www.builtinnyc.com/job/application-support-engineer/12947141": {
 "bar": false,
-"d": "2026-12-01",
+"d": "2026-12-07",
 "nospon": false,
 "ok": true,
 "pay": null,
@@ -8159,18 +8144,6 @@
 "pay": null,
 "spon": false,
 "yrs": 2
-},
-"https://www.builtinnyc.com/job/application-systems-analyst-ii/11403963": {
-"bar": false,
-"d": "2026-11-28",
-"nospon": false,
-"ok": true,
-"pay": [
-74500,
-104000
-],
-"spon": false,
-"yrs": 3
 },
 "https://www.builtinnyc.com/job/application-systems-analyst-iii/11407058": {
 "bar": false,
@@ -8257,15 +8230,6 @@
 "yrs": 3
 },
 "https://www.builtinnyc.com/job/azure-api-developer/12764065": {
-"bar": false,
-"d": "2026-12-03",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 3
-},
-"https://www.builtinnyc.com/job/azure-infrastructure-engineer/11732167": {
 "bar": false,
 "d": "2026-12-03",
 "nospon": false,
@@ -10020,6 +9984,18 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.builtinnyc.com/job/salesforce-business-analyst/12724527": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+130000,
+150000
+],
+"spon": false,
+"yrs": 3
+},
 "https://www.builtinnyc.com/job/salesforce-business-systems-analyst/11341520": {
 "bar": false,
 "d": "2026-11-28",
@@ -10392,6 +10368,18 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.builtinnyc.com/job/senior-full-stack-developer/12628222": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+105000,
+165000
+],
+"spon": false,
+"yrs": 8
+},
 "https://www.builtinnyc.com/job/senior-full-stack-engineer/12725969": {
 "bar": false,
 "d": "2026-12-01",
@@ -10704,18 +10692,6 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.builtinnyc.com/job/senior-site-reliability-engineer/12326024": {
-"bar": true,
-"d": "2026-12-01",
-"nospon": false,
-"ok": true,
-"pay": [
-168993,
-211241
-],
-"spon": false,
-"yrs": 6
-},
 "https://www.builtinnyc.com/job/senior-site-reliability-engineer/12541717": {
 "bar": false,
 "d": "2026-11-29",
@@ -10811,6 +10787,18 @@
 "pay": [
 186065,
 186065
+],
+"spon": false,
+"yrs": 5
+},
+"https://www.builtinnyc.com/job/senior-software-engineer-certificates-management/12804994": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+186065,
+218900
 ],
 "spon": false,
 "yrs": 5
@@ -10934,18 +10922,6 @@
 ],
 "spon": false,
 "yrs": 6
-},
-"https://www.builtinnyc.com/job/senior-software-engineer/12755435": {
-"bar": false,
-"d": "2026-12-03",
-"nospon": false,
-"ok": true,
-"pay": [
-86000,
-145000
-],
-"spon": false,
-"yrs": 5
 },
 "https://www.builtinnyc.com/job/senior-software-engineer/12784973": {
 "bar": false,
@@ -11138,15 +11114,6 @@
 ],
 "spon": false,
 "yrs": 2
-},
-"https://www.builtinnyc.com/job/senior-staff-software-engineer/12315325": {
-"bar": false,
-"d": "2026-12-07",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 10
 },
 "https://www.builtinnyc.com/job/senior-technical-analyst/12271750": {
 "bar": true,
@@ -11385,15 +11352,6 @@
 "spon": false,
 "yrs": 4
 },
-"https://www.builtinnyc.com/job/site-reliability-engineer/12618699": {
-"bar": false,
-"d": "2026-12-01",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 5
-},
 "https://www.builtinnyc.com/job/site-reliability-engineer/12769532": {
 "bar": false,
 "d": "2026-12-03",
@@ -11426,6 +11384,15 @@
 ],
 "spon": false,
 "yrs": 4
+},
+"https://www.builtinnyc.com/job/site-reliability-engineer/12947640": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 5
 },
 "https://www.builtinnyc.com/job/site-reliability-engineer/8971894": {
 "bar": false,
@@ -12594,18 +12561,6 @@
 "spon": false,
 "yrs": 8
 },
-"https://www.builtinnyc.com/job/staff-software-engineer-backend-finhub-transfers/12805032": {
-"bar": false,
-"d": "2026-12-04",
-"nospon": false,
-"ok": true,
-"pay": [
-218025,
-256500
-],
-"spon": false,
-"yrs": 8
-},
 "https://www.builtinnyc.com/job/staff-software-engineer-cx/12315371": {
 "bar": false,
 "d": "2026-12-04",
@@ -12765,6 +12720,15 @@
 "spon": false,
 "yrs": 8
 },
+"https://www.builtinnyc.com/job/system-analyst-full-stack-developer-operation-management-systems/12947496": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 2
+},
 "https://www.builtinnyc.com/job/systems-analyst-hr-and-payroll/11603819": {
 "bar": false,
 "d": "2026-11-28",
@@ -12839,15 +12803,6 @@
 "pay": null,
 "spon": false,
 "yrs": 5
-},
-"https://www.builtinnyc.com/job/systems-integration-and-business-analyst/12685924": {
-"bar": false,
-"d": "2026-12-06",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": null
 },
 "https://www.builtinnyc.com/job/t-ads-senior-software-engineer-platform/12452785": {
 "bar": false,
@@ -13299,6 +13254,18 @@
 "spon": false,
 "yrs": 3
 },
+"https://www.compass.com/careers?gh_jid=8168073": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+228000,
+240000
+],
+"spon": false,
+"yrs": 3
+},
 "https://www.compass.com/careers?gh_jid=8171614": {
 "bar": false,
 "d": "2026-12-07",
@@ -13311,17 +13278,17 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.compass.com/careers?gh_jid=8189557": {
+"https://www.compass.com/careers?gh_jid=8226299": {
 "bar": false,
 "d": "2026-12-07",
 "nospon": false,
 "ok": true,
 "pay": [
-228000,
-240000
+126000,
+141000
 ],
 "spon": false,
-"yrs": 3
+"yrs": 2
 },
 "https://www.compass.com/careers?gh_jid=8249576": {
 "bar": false,
@@ -13334,18 +13301,6 @@
 ],
 "spon": false,
 "yrs": 3
-},
-"https://www.compass.com/careers?gh_jid=8285072": {
-"bar": false,
-"d": "2026-12-07",
-"nospon": false,
-"ok": true,
-"pay": [
-126000,
-141000
-],
-"spon": false,
-"yrs": 2
 },
 "https://www.compass.com/careers?gh_jid=8458656": {
 "bar": false,
@@ -13532,6 +13487,18 @@
 ],
 "spon": false,
 "yrs": 12
+},
+"https://www.efinancialcareers.com/jobs-United_States-MA-Boston-IT_Business_Analyst_Client_Portal_Data__Visualizations.id24979381": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+90000,
+100000
+],
+"spon": false,
+"yrs": 5
 },
 "https://www.efinancialcareers.com/jobs-United_States-MA-Boston-Lead_Software_Engineer.id24951067": {
 "bar": false,
@@ -17901,15 +17868,6 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.hudsonrivertrading.com/careers/job/?gh_jid=8214550": {
-"bar": false,
-"d": "2026-12-07",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 3
-},
 "https://www.hudsonrivertrading.com/careers/job/?gh_jid=96224": {
 "bar": false,
 "d": "2026-12-07",
@@ -18198,6 +18156,24 @@
 "spon": false,
 "yrs": 2
 },
+"https://www.linkedin.com/jobs/view/4438594432/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
+},
+"https://www.linkedin.com/jobs/view/4444759060/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 6
+},
 "https://www.linkedin.com/jobs/view/4463604018/": {
 "bar": false,
 "d": "2026-11-29",
@@ -18270,6 +18246,15 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.linkedin.com/jobs/view/4479088584/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 2
+},
 "https://www.linkedin.com/jobs/view/4479214071/": {
 "bar": false,
 "d": "2026-11-30",
@@ -18294,17 +18279,14 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.linkedin.com/jobs/view/4481951470/": {
+"https://www.linkedin.com/jobs/view/4482038280/": {
 "bar": false,
 "d": "2026-12-07",
 "nospon": false,
 "ok": true,
-"pay": [
-115000,
-160000
-],
+"pay": null,
 "spon": false,
-"yrs": 5
+"yrs": 3
 },
 "https://www.linkedin.com/jobs/view/4484509822/": {
 "bar": false,
@@ -18405,6 +18387,18 @@
 "spon": false,
 "yrs": 6
 },
+"https://www.linkedin.com/jobs/view/4489831066/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+121000,
+161500
+],
+"spon": false,
+"yrs": 2
+},
 "https://www.linkedin.com/jobs/view/4491090390/": {
 "bar": false,
 "d": "2026-12-05",
@@ -18414,17 +18408,29 @@
 "spon": false,
 "yrs": 3
 },
-"https://www.linkedin.com/jobs/view/4491748389/": {
-"bar": true,
+"https://www.linkedin.com/jobs/view/4491324412/": {
+"bar": false,
 "d": "2026-12-07",
 "nospon": false,
 "ok": true,
 "pay": [
-117000,
-155050
+68213,
+110000
 ],
 "spon": false,
-"yrs": 7
+"yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4491948568/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+68213,
+187716
+],
+"spon": false,
+"yrs": 2
 },
 "https://www.linkedin.com/jobs/view/4492142997/": {
 "bar": false,
@@ -18459,14 +18465,14 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.linkedin.com/jobs/view/4494440762/": {
+"https://www.linkedin.com/jobs/view/4492716389/": {
 "bar": false,
-"d": "2026-11-28",
-"nospon": true,
+"d": "2026-12-07",
+"nospon": false,
 "ok": true,
 "pay": null,
 "spon": false,
-"yrs": null
+"yrs": 8
 },
 "https://www.linkedin.com/jobs/view/4495128586/": {
 "bar": false,
@@ -18489,18 +18495,6 @@
 "spon": false,
 "yrs": null
 },
-"https://www.linkedin.com/jobs/view/4495749415/": {
-"bar": false,
-"d": "2026-12-04",
-"nospon": false,
-"ok": true,
-"pay": [
-151590,
-239200
-],
-"spon": false,
-"yrs": null
-},
 "https://www.linkedin.com/jobs/view/4495989480/": {
 "bar": false,
 "d": "2026-12-07",
@@ -18509,6 +18503,27 @@
 "pay": null,
 "spon": false,
 "yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4496141677/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+88000,
+147000
+],
+"spon": false,
+"yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4496144445/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 3
 },
 "https://www.linkedin.com/jobs/view/4496370752/": {
 "bar": false,
@@ -18531,6 +18546,15 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.linkedin.com/jobs/view/4496531089/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
+},
 "https://www.linkedin.com/jobs/view/4497067480/": {
 "bar": false,
 "d": "2026-12-07",
@@ -18543,15 +18567,12 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.linkedin.com/jobs/view/4497315728/": {
+"https://www.linkedin.com/jobs/view/4497550135/": {
 "bar": false,
 "d": "2026-12-07",
 "nospon": false,
 "ok": true,
-"pay": [
-125500,
-207250
-],
+"pay": null,
 "spon": false,
 "yrs": 5
 },
@@ -18566,6 +18587,36 @@
 ],
 "spon": false,
 "yrs": 6
+},
+"https://www.linkedin.com/jobs/view/4497595366/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": [
+100000,
+140000
+],
+"spon": false,
+"yrs": 1
+},
+"https://www.linkedin.com/jobs/view/4497704710/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
+},
+"https://www.linkedin.com/jobs/view/4497713211/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
 },
 "https://www.linkedin.com/jobs/view/4497830673/": {
 "bar": false,
@@ -18605,6 +18656,24 @@
 "pay": null,
 "spon": false,
 "yrs": null
+},
+"https://www.linkedin.com/jobs/view/4498201844/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 1
+},
+"https://www.linkedin.com/jobs/view/4498805829/": {
+"bar": false,
+"d": "2026-12-07",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 5
 },
 "https://www.linkedin.com/jobs/view/4498818227/": {
 "bar": false,
