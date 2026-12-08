@@ -38,6 +38,18 @@ Canadian on TN status (USMCA "Computer Systems Analyst" category).
 - `tn_discover.py` re-checks the employer boards (Mondays, in the weekly discovery job).
 - `.github/workflows/tn.yml` builds it, started by the same clock on the same two-hour slots.
 
+## Workday boards come from the owner's PC
+Since mid-November 2026 Cloudflare in front of Workday's US hosts (wd1, wd3, wd5...) refuses GitHub's servers, which
+cut RBC, TD, BMO, CIBC, Manulife, Sun Life, PSP, OMERS, Ontario Teachers, Brookfield, Blackstone, BlackRock and others
+out of both books. A home connection is answered normally, so:
+- `wd_local.py` runs on the PC every two hours (Windows scheduled task "Position Book - Workday", 05:40 to 23:40) from
+  its own clone (`C:\Users\Willi\PositionBook-Workday`, marked by a `.wd-clone` file). It pulls every blocked Workday
+  board for both books plus the posting texts the last builds asked for (`data/wd_wanted_*.json`), and pushes
+  `data/wd_cache.json`. Its log is `logs/wd_local.log` in that clone.
+- On GitHub, `sources.py` / `us_tn.py` / `reqs.py` read those boards from `data/wd_cache.json` (fetches older than five
+  days count as missing; the Canada book then keeps the board's last rows). Workday's Canadian host (wd10: CDPQ, CPP
+  Investments...) still answers GitHub and is read live.
+
 ## Run it locally
 ```
 pip install -r requirements.txt
