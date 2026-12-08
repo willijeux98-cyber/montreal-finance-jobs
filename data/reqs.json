@@ -1408,7 +1408,7 @@
 "yd": [],
 "yh": null
 },
-"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4392935009": {
+"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4405669009": {
 "cfa": "progress",
 "cpa": false,
 "d": "2026-12-07",
@@ -2138,6 +2138,50 @@
 "yd": [],
 "yh": null
 },
+"https://forumam.com/careers/associate-corporate-development": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 18,
+"inv": true,
+"jr": true,
+"mba": false,
+"n": 9710,
+"ok": true,
+"ops": 1,
+"opsy": false,
+"q": "1-2 years of experience in a transactional environment, including investment banking, venture capital, project development and/or corporate development.",
+"y": 1.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 2.0
+},
+"https://forumam.com/careers/associate-investments-and-asset-management": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 4,
+"fr": false,
+"front": 26,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 11526,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "2-4 years of experience in real estate acquisitions, investments or development, or in investment banking, valuation, lending or private equity with real estate exposure.",
+"y": 2.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 4.0
+},
 "https://frontrow.ventures/en/join-us/#venture-analyst": {
 "cfa": "",
 "cpa": false,
@@ -2278,236 +2322,6 @@
 "deals"
 ],
 "yh": 5.0
-},
-"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Associate-Investment-Risk-Research-and-Analytics_R26-128-1": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": false,
-"front": 2,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 5730,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1-3 years of experience working in investment risk analysis, reporting, and technology.",
-"y": 1.0,
-"yd": [
-"investing"
-],
-"yh": 3.0
-},
-"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Portfolio-Manager--Total-Portfolio-Management_R26-164-1": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": false,
-"front": 7,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4422,
-"ok": true,
-"ops": 2,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://imcoinvest.wd3.myworkdayjobs.com/IMCO/job/Toronto---16-York-St/Principal--Investment-Insights_R26-131-1": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": false,
-"front": 13,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 8729,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "8 to 10 years of experience in institutional asset management, investment consulting, portfolio strategy, capital markets, or a related investment field.",
-"y": 8.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 10.0
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Calgary/Senior-Manager--Canada-Growth-Fund-Investment-Management_R4973-1": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 2,
-"fr": true,
-"front": 11,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 6893,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Being a well-rounded investor, with a minimum of seven (7) years of relevant experience within conventional energy, renewable energy, clean-tech investing, infrastructure and/or investment banking/corporate finance/tr…",
-"y": 7,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Analyst-Senior-Analyst--Governance---Sustainability--Global-Alpha_R4993": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": true,
-"front": 11,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 8142,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Demonstrated expertise through two (2) to four (4) years of relevant sustainability-related experience preferred, preferably with a strong foundation in corporate governance, although graduates with a strong backgroun…",
-"y": 2,
-"yd": [
-"general"
-],
-"yh": 4
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Analyst-Senior-Analyst--Real-Estate-Investments_R4752": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 3,
-"fr": true,
-"front": 8,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5602,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "One (1) to four (4) years of relevant experience",
-"y": 1,
-"yd": [
-"general"
-],
-"yh": 4
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Associate--Infrastructure-Investments_R4523": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 1,
-"fr": true,
-"front": 32,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7219,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum of two (2) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in consulting, investment banking, financing, investing or corporate development",
-"y": 2,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Manager--Credit-Investments_R4902": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": true,
-"front": 33,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7857,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Approximately seven (7) + years of relevant experience in direct lending, private credit, leveraged finance, investment banking, private equity or a related investment environment",
-"y": 7,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Senior-Analyst---Associate--Global-Alpha--Fundamental-Research-Platform_R4873": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": true,
-"front": 8,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6043,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Senior-Analyst--Canada-Growth-Fund-Investment-Management_R4942-1": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 1,
-"fr": true,
-"front": 11,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7416,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "One (1) to four (4) years of relevant experience within the mining industry with a focus on mining investing and/or investment banking/corporate finance/transaction services",
-"y": 1,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 4
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Senior-Analyst--Public-Markets-Solutions_R5005": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": true,
-"front": 1,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5769,
-"ok": true,
-"ops": 5,
-"opsy": false,
-"q": "Minimum of 3 years of relevant experience in business or systems analysis supporting investment applications and solutions",
-"y": 3.0,
-"yd": [
-"investing"
-],
-"yh": null
 },
 "https://investquebec.wd10.myworkdayjobs.com/ext/job/Montral/Analyste--Intelligence-d-affaires--Placements-privs--Montral-_R3702": {
 "cfa": "",
@@ -3583,6 +3397,46 @@
 ],
 "yh": 5.0
 },
+"https://www.bloomburton.com/career/analyst-investment-banking-2026/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 18,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 4714,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Undergraduate degree in business, finance, life sciences, or other related field; recent graduates and candidates with up to two years of relevant experience are encouraged to apply",
+"y": 0,
+"yd": [
+"general"
+],
+"yh": 2
+},
+"https://www.bloomburton.com/career/associate-equity-research/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 12,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 3774,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://www.bnpparibas.ca/en/jobs/credit-portfolio-manager-project-finance/": {
 "cfa": "progress",
 "cpa": false,
@@ -3643,6 +3497,27 @@
 "investing"
 ],
 "yh": 5.0
+},
+"https://www.hillsdaleinv.com/about/careers/us-portfolio-manager": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 13,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5753,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "10+ years of experience in quantitative investing, with demonstrated leadership in equity research (U.S. experience strongly preferred).",
+"y": 10.0,
+"yd": [
+"investing"
+],
+"yh": null
 },
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50285739": {
 "cfa": "",
@@ -3956,6 +3831,49 @@
 "yd": [],
 "yh": null
 },
+"https://www.linkedin.com/jobs/view/4375623556/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 1,
+"fr": true,
+"front": 16,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 7008,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Two (2) to five (5) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in consulting or investment banking services, financing, investing or corporate development",
+"y": 2,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 5
+},
+"https://www.linkedin.com/jobs/view/4418416890/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 3,
+"fr": true,
+"front": 8,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5574,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "One (1) to four (4) years of relevant experience",
+"y": 1,
+"yd": [
+"general"
+],
+"yh": 4
+},
 "https://www.linkedin.com/jobs/view/4451028055/": {
 "cfa": "",
 "cpa": false,
@@ -3977,47 +3895,45 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4487858765/": {
-"cfa": "mention",
+"https://www.linkedin.com/jobs/view/4452277365/": {
+"cfa": "progress",
 "cpa": false,
-"d": "2026-12-06",
+"d": "2026-12-07",
 "fpa": 0,
-"fr": false,
-"front": 47,
-"inv": true,
-"jr": false,
+"fr": true,
+"front": 13,
+"inv": false,
+"jr": true,
 "mba": false,
-"n": 7927,
+"n": 7957,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "1 à 3+ ans d’expérience en banque d’investissement, capital-investissement, développement corporatif, services transactionnels ou M&A",
+"q": "Pour les professionnels expérimentés : jusqu’à trois (3) années d’expérience en placements alternatifs, en gestion d’actifs, en banque d’investissement, dans les marchés privés, les marchés des capitaux ou dans un aut…",
+"y": 3,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4481792492/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 1,
+"fr": false,
+"front": 14,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 5942,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 1 year experience, preferably in investment banking, private equity, or principal investing",
 "y": 1.0,
 "yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
-},
-"https://www.linkedin.com/jobs/view/4488832884/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-11-09",
-"fpa": 0,
-"fr": false,
-"front": 19,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 3396,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "2+ years experience within investment banking, private equity, infrastructure investing, TMT or another relevant transaction-oriented environment.",
-"y": 2.0,
-"yd": [
-"investing",
-"deals"
+"investing"
 ],
 "yh": null
 },
@@ -4064,28 +3980,6 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4490960213/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": false,
-"front": 38,
-"inv": true,
-"jr": true,
-"mba": false,
-"n": 6881,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Ideally 1–3 years of relevant experience in fixed income, credit trading, investment management, capital markets or a related buy-side or sell-side role.",
-"y": 1.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
-},
 "https://www.linkedin.com/jobs/view/4492624021/": {
 "cfa": "progress",
 "cpa": false,
@@ -4107,6 +4001,48 @@
 "deals"
 ],
 "yh": 12.0
+},
+"https://www.linkedin.com/jobs/view/4493102186/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": true,
+"front": 1,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4740,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "3+ years of previous analytical or related experience required.",
+"y": 3.0,
+"yd": [
+"general"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4494428809/": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": false,
+"front": 10,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4880,
+"ok": true,
+"ops": 1,
+"opsy": false,
+"q": "Minimum of 3 years working experience in the investment and/or financial services industry, either in a similar role or within the BMO Private Wealth or Investment Management divisions.",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4494600981/": {
 "cfa": "",
