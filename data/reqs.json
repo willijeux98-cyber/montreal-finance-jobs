@@ -1408,10 +1408,10 @@
 "yd": [],
 "yh": null
 },
-"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4405669009": {
+"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4392935009": {
 "cfa": "progress",
 "cpa": false,
-"d": "2026-12-06",
+"d": "2026-12-07",
 "fpa": 1,
 "fr": false,
 "front": 5,
@@ -2137,50 +2137,6 @@
 "y": null,
 "yd": [],
 "yh": null
-},
-"https://forumam.com/careers/associate-corporate-development": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-11-29",
-"fpa": 0,
-"fr": false,
-"front": 18,
-"inv": true,
-"jr": true,
-"mba": false,
-"n": 9710,
-"ok": true,
-"ops": 1,
-"opsy": false,
-"q": "1-2 years of experience in a transactional environment, including investment banking, venture capital, project development and/or corporate development.",
-"y": 1.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 2.0
-},
-"https://forumam.com/careers/associate-investments-and-asset-management": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-11-29",
-"fpa": 4,
-"fr": false,
-"front": 26,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 11526,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "2-4 years of experience in real estate acquisitions, investments or development, or in investment banking, valuation, lending or private equity with real estate exposure.",
-"y": 2.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 4.0
 },
 "https://frontrow.ventures/en/join-us/#venture-analyst": {
 "cfa": "",
@@ -3319,25 +3275,6 @@
 ],
 "yh": 6.0
 },
-"https://pictonmahoney.bamboohr.com/careers/394": {
-"cfa": "",
-"cpa": false,
-"d": "2026-11-19",
-"fpa": 0,
-"fr": false,
-"front": 4,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 6831,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://pictonmahoney.bamboohr.com/careers/395": {
 "cfa": "",
 "cpa": false,
@@ -3646,46 +3583,6 @@
 ],
 "yh": 5.0
 },
-"https://www.bloomburton.com/career/analyst-investment-banking-2026/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-11-29",
-"fpa": 0,
-"fr": false,
-"front": 18,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 4714,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Undergraduate degree in business, finance, life sciences, or other related field; recent graduates and candidates with up to two years of relevant experience are encouraged to apply",
-"y": 0,
-"yd": [
-"general"
-],
-"yh": 2
-},
-"https://www.bloomburton.com/career/associate-equity-research/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-11-29",
-"fpa": 0,
-"fr": false,
-"front": 12,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 3774,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://www.bnpparibas.ca/en/jobs/credit-portfolio-manager-project-finance/": {
 "cfa": "progress",
 "cpa": false,
@@ -3726,26 +3623,26 @@
 "yd": [],
 "yh": null
 },
-"https://www.hillsdaleinv.com/about/careers/us-portfolio-manager": {
-"cfa": "mention",
+"https://www.bnpparibas.ca/en/jobs/portfolio-management-origination-active-management-associate/": {
+"cfa": "",
 "cpa": false,
-"d": "2026-11-29",
+"d": "2026-12-07",
 "fpa": 0,
 "fr": false,
 "front": 13,
 "inv": false,
 "jr": false,
 "mba": false,
-"n": 5834,
+"n": 8201,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "10+ years of experience in quantitative investing, with demonstrated leadership in equity research (U.S. experience strongly preferred).",
-"y": 10.0,
+"q": "Minimum 3-5 years of experience in credit within a large international bank or financial services firm.",
+"y": 3.0,
 "yd": [
 "investing"
 ],
-"yh": null
+"yh": 5.0
 },
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50285739": {
 "cfa": "",
@@ -3865,6 +3762,25 @@
 "yd": [],
 "yh": null
 },
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50856895": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2575,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50863877": {
 "cfa": "",
 "cpa": false,
@@ -3924,25 +3840,6 @@
 ],
 "yh": 7.0
 },
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50877004": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6979,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50877579": {
 "cfa": "",
 "cpa": false,
@@ -3975,6 +3872,44 @@
 "jr": false,
 "mba": false,
 "n": 2844,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50879378": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2909,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50879404": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-07",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2853,
 "ok": true,
 "ops": 0,
 "opsy": false,
