@@ -72,8 +72,14 @@ def _wd_days(txt):
 CA_SEARCH = ("Canada", "Toronto", "Montreal", "Montréal", "Vancouver", "Calgary")
 
 
+def wd_key(book, name, tenant, n, site, lang=None):
+    return "|".join([book, name, tenant, str(n), site, lang or ""])
+
+
 def workday(name, cat, hq, tenant, n, site, lang=None):
     base = f"https://{tenant}.wd{n}.myworkdayjobs.com"
+    if reqs.WD_USE_CACHE and reqs.wd_blocked(base):
+        return reqs.wd_cached_rows(wd_key("ca", name, tenant, n, site, lang), TODAY)
     api = f"{base}/wday/cxs/{tenant}/{site}/jobs"
     hdr = {**UA, "Content-Type": "application/json", "Accept": "application/json"}
     if lang:

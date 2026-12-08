@@ -916,6 +916,7 @@ def main():
     # read what each serious candidate actually asks for, and re-rank on it
     cands = [j for j in kept if j["s"] >= MIN_SHOW - 2]
     found = read_reqs(cands)
+    reqs.wd_save_wanted(os.path.join(ROOT, "data", "wd_wanted_ca.json"))
     dropped_support = 0
     final = []
     for j in kept:

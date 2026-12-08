@@ -437,6 +437,10 @@ def _pretty(tok):
     return {"ro": "Ro", "drw": "DRW", "imc": "IMC"}.get(tok, tok[:1].upper() + tok[1:])
 
 
+def wd_key(b):
+    return "|".join(["tn", b["name"], b["tenant"], str(b["n"]), b["site"], ""])
+
+
 def board_rows(b):
     """One employer board -> rows (titles already filtered to the tracks, so we only keep what matters)."""
     kind, out = b["ats"], []
@@ -471,6 +475,8 @@ def board_rows(b):
                             text=(j.get("descriptionPlain") or "") + " " + comp, pay=pay_of(comp)))
     elif kind == "workday":
         base = f"https://{b['tenant']}.wd{b['n']}.myworkdayjobs.com"
+        if reqs.WD_USE_CACHE and reqs.wd_blocked(base):
+            return reqs.wd_cached_rows(wd_key(b), TODAY)[0]
         api = f"{base}/wday/cxs/{b['tenant']}/{b['site']}/jobs"
         hdr = {**UA, "Content-Type": "application/json", "Accept": "application/json"}
         seen = set()
@@ -679,6 +685,7 @@ def main():
     cache["_v"] = READ_VERSION
     os.makedirs(os.path.dirname(READ_PATH), exist_ok=True)
     json.dump(cache, open(READ_PATH, "w", encoding="utf-8"), indent=0, sort_keys=True)
+    reqs.wd_save_wanted(os.path.join(ROOT, "data", "wd_wanted_tn.json"))
 
     # score
     final, barred = [], 0

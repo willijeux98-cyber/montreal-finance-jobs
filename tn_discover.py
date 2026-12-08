@@ -127,10 +127,21 @@ def main():
 
     tasks = ([("greenhouse", gh, t) for t in dict.fromkeys(GREENHOUSE)] + [("lever", lv, t) for t in dict.fromkeys(LEVER)]
              + [("ashby", ab, t) for t in dict.fromkeys(ASHBY)] + [("workday", wd, w) for w in WORKDAY])
+    # On GitHub, Workday's US hosts refuse every probe (Cloudflare), so they can't be re-checked from there: keep the
+    # ones already on the list as they are (the PC fetches their roles, see wd_local.py).
+    kept_wd = []
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        try:
+            kept_wd = [r for r in json.load(open(OUT, encoding="utf-8")) if r["ats"] == "workday" and str(r["n"]) != "10"]
+        except Exception:
+            kept_wd = []
+        tasks = [t for t in tasks if not (t[0] == "workday" and str(t[2][1]) != "10")]
     with cf.ThreadPoolExecutor(12) as ex:
         for row in ex.map(lambda a: run(*a), tasks):
             if row:
                 found.append(row)
+    have = {(r["tenant"], r["site"]) for r in found if r["ats"] == "workday"}
+    found += [r for r in kept_wd if (r["tenant"], r["site"]) not in have]
     found.sort(key=lambda r: (-r["area_jobs"], r["name"].lower()))
     try:
         before = len(json.load(open(OUT, encoding="utf-8")))

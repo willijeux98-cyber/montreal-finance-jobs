@@ -83,6 +83,54 @@ def wd_call(method, url, tries=7, **kw):
         wait = min(wait * 2, 60)
 
 
+# Since mid-November 2026 Workday's US hosts refuse GitHub's servers outright (Cloudflare 429 on ~92% of calls), so on
+# GitHub the books read those boards from data/wd_cache.json, which wd_local.py fills from the owner's PC every two
+# hours. Postings whose text the PC hasn't fetched yet are listed in data/wd_wanted_*.json for its next run.
+_OS = __import__("os")
+ROOT = _OS.path.dirname(_OS.path.abspath(__file__))
+WD_CACHE_PATH = _OS.path.join(ROOT, "data", "wd_cache.json")
+WD_USE_CACHE = _OS.environ.get("GITHUB_ACTIONS") == "true" and _OS.environ.get("PB_WD_LIVE") != "1"
+WD_MAX_AGE = 5          # days: an older PC fetch is treated as missing (the build then keeps the board's last rows)
+WD_WANTED = set()
+_wd_cache = None
+
+
+def wd_blocked(url):
+    """True for a Workday host GitHub can't reach (every host but the Canadian wd10)."""
+    return "myworkdayjobs.com" in url and ".wd10." not in url
+
+
+def wd_cache():
+    global _wd_cache
+    if _wd_cache is None:
+        try:
+            _wd_cache = json.load(open(WD_CACHE_PATH, encoding="utf-8"))
+        except Exception:
+            _wd_cache = {}
+    return _wd_cache
+
+
+def wd_cached_rows(key, today):
+    """The PC's rows for one board, with ages moved on by the days since it fetched them."""
+    import datetime as _dt
+    e = (wd_cache().get("lists") or {}).get(key)
+    if not e:
+        raise RuntimeError(f"no PC fetch for {key}")
+    days = (today - _dt.date.fromisoformat(e["d"])).days
+    if days > WD_MAX_AGE:
+        raise RuntimeError(f"PC fetch for {key} is {days} days old")
+    rows = [dict({k: v for k, v in r.items() if k != "pd"},
+                 age=(today - _dt.date.fromisoformat(r["pd"])).days if r.get("pd") else None) for r in e["rows"]]
+    return rows, e.get("total", len(rows))
+
+
+def wd_save_wanted(path):
+    try:
+        json.dump(sorted(WD_WANTED), open(path, "w", encoding="utf-8"), indent=0)
+    except Exception as e:
+        print("could not save the Workday wanted list:", e)
+
+
 def description(url, api=None):
     """Plain text of the posting, or "" if it can't be read."""
     if api and "greenhouse.io" in api:
@@ -90,6 +138,12 @@ def description(url, api=None):
     p = urlparse(url)
     host, path = p.netloc.lower(), p.path
     if host.endswith("myworkdayjobs.com"):
+        if WD_USE_CACHE and wd_blocked(url):
+            text = (wd_cache().get("desc") or {}).get(url)
+            if text is None:
+                WD_WANTED.add(url)
+                raise RuntimeError("Workday posting not fetched by the PC yet")
+            return text
         tenant = host.split(".")[0]
         parts = [x for x in path.split("/") if x]
         if parts and re.fullmatch(r"[a-z]{2}-[A-Z]{2}", parts[0]):
