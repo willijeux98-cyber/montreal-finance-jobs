@@ -126,28 +126,6 @@
 ],
 "yh": 15.0
 },
-"https://bdc.wd10.myworkdayjobs.com/BDC_Careers/job/Vancouver/SENIOR-ANALYST--THRIVE-VENTURE-FUND---Vancouver_R-8500": {
-"cfa": "",
-"cpa": false,
-"d": "2026-11-23",
-"fpa": 4,
-"fr": false,
-"front": 13,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 6486,
-"ok": true,
-"ops": 1,
-"opsy": false,
-"q": "Two years+ of work experience in venture capital, private equity, investment banking, management consulting with technology companies.",
-"y": 2,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
 "https://boards.greenhouse.io/point72/jobs/7045936002?gh_jid=7045936002": {
 "cfa": "",
 "cpa": false,
@@ -1408,10 +1386,10 @@
 "yd": [],
 "yh": null
 },
-"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4405669009": {
+"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4392935009": {
 "cfa": "progress",
 "cpa": false,
-"d": "2026-12-07",
+"d": "2026-12-08",
 "fpa": 1,
 "fr": false,
 "front": 5,
@@ -3637,25 +3615,6 @@
 "yd": [],
 "yh": null
 },
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50856895": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 2575,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50863877": {
 "cfa": "",
 "cpa": false,
@@ -4023,27 +3982,6 @@
 ],
 "yh": 12.0
 },
-"https://www.linkedin.com/jobs/view/4494428809/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": false,
-"front": 10,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4880,
-"ok": true,
-"ops": 1,
-"opsy": false,
-"q": "Minimum of 3 years working experience in the investment and/or financial services industry, either in a similar role or within the BMO Private Wealth or Investment Management divisions.",
-"y": 3.0,
-"yd": [
-"investing"
-],
-"yh": null
-},
 "https://www.linkedin.com/jobs/view/4494600981/": {
 "cfa": "",
 "cpa": false,
@@ -4247,6 +4185,25 @@
 "yd": [
 "investing"
 ],
+"yh": null
+},
+"https://www.tallgrass.vc/venture-analyst-intern": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-08",
+"fpa": 0,
+"fr": false,
+"front": 7,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2954,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
 "yh": null
 }
 }
