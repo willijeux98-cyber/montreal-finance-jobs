@@ -144,6 +144,8 @@ def main():
     if not os.path.exists(os.path.join(ROOT, ".wd-clone")):
         sys.exit("wd_local.py only runs in its own clone (a folder with a .wd-clone file); it resets that folder to main.")
     t0 = time.time()
+    git("config", "user.name", "position-book-pc")                        # this clone only: commits and rebases
+    git("config", "user.email", "position-book-bot@users.noreply.github.com")
     git("fetch", "-q", "origin")
     git("reset", "-q", "--hard", "origin/main")
     cache, boards, texts = fetch_all()
@@ -156,8 +158,7 @@ def main():
     if not git("status", "--porcelain", "data/wd_cache.json").strip():
         log("no change: " + msg)
         return
-    git("-c", "user.name=position-book-pc", "-c", "user.email=position-book-bot@users.noreply.github.com",
-        "commit", "-q", "-m", f"Workday boards from the PC: {msg} [skip ci]")
+    git("commit", "-q", "-m", f"Workday boards from the PC: {msg} [skip ci]")
     for i in range(3):
         try:
             git("pull", "-q", "--rebase", "-X", "theirs", "origin", "main")
