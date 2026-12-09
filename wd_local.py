@@ -29,6 +29,14 @@ LOG = os.path.join(ROOT, "logs", "wd_local.log")
 CACHE = os.path.join(ROOT, "data", "wd_cache.json")
 MAX_TEXTS = 600                          # posting texts fetched per run (the rest wait for the next run)
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0
+RUN_LIMIT = 25 * 60                      # a run normally takes 5-13 minutes
+# Right after the PC wakes, the network can be half up and a request can hang forever (a DNS lookup has no
+# timeout). One hung run blocked every later run on 9 Dec 2026, so: every socket gets a timeout, git never waits
+# for a login prompt, and a watchdog ends the run if it goes past RUN_LIMIT.
+import socket
+import threading
+socket.setdefaulttimeout(60)
+GIT_ENV = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}
 
 
 def log(msg):
@@ -43,7 +51,8 @@ def log(msg):
 
 
 def git(*args):
-    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, creationflags=NO_WINDOW)
+    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, creationflags=NO_WINDOW,
+                       env=GIT_ENV, timeout=180)
     if r.returncode:
         raise RuntimeError(f"git {' '.join(args)} failed: {r.stderr.strip()[:300]}")
     return r.stdout
@@ -175,7 +184,15 @@ def main():
             time.sleep(15)
 
 
+def watchdog():
+    log(f"FAILED: still running after {RUN_LIMIT // 60} minutes; stopped so the next run can start")
+    os._exit(3)
+
+
 if __name__ == "__main__":
+    t = threading.Timer(RUN_LIMIT, watchdog)
+    t.daemon = True
+    t.start()
     try:
         main()
     except SystemExit:

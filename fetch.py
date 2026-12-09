@@ -21,6 +21,8 @@ import requests
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SEEN_PATH = os.path.join(ROOT, "data", "seen.json")
+NET_ROWS_PATH = os.path.join(ROOT, "data", "net_rows.json")   # job-site rows and the day each was last seen live
+NET_KEEP_DAYS = 4
 TEMPLATE = os.path.join(ROOT, "template.html")
 OUT = os.path.join(ROOT, "docs", "index.html")
 
@@ -1033,6 +1035,38 @@ def main():
             alive = sorted(set(alive) | {j["u"] for j in carried})
         except Exception as e:
             print("could not carry over yesterday's rows:", e)
+    # LinkedIn answers only part of each sweep (most requests are rate-limited), so a live posting can be missing from
+    # one build and back in the next. Every job-site row is remembered in data/net_rows.json with the day it was last
+    # seen, and kept on the page for NET_KEEP_DAYS after that instead of flickering off; gone longer = treated as closed.
+    try:
+        net_rows = json.load(open(NET_ROWS_PATH, encoding="utf-8"))
+    except Exception:
+        net_rows = {}
+    for j in jobs:
+        if j.get("o"):
+            net_rows[j["u"]] = dict(d=TODAY.isoformat(), row=j)
+    have_u = {j["u"] for j in jobs}
+    have_k = {(norm_co(j["c"]), re.sub(r"[^a-z0-9]+", " ", fold(j["t"])).strip()) for j in jobs}
+    read_direct = {norm_co(l) for _, _, l in SOURCES if not l.endswith(" sweep")}   # firms whose own board we read
+    kept_net = []
+    for u, e in net_rows.items():
+        j = e.get("row") or {}
+        if u in have_u or j.get("s", 0) < MIN_SHOW or not j.get("ct"):
+            continue
+        if norm_co(j["c"]) in read_direct or title_out(j) or not analyst_level(j):
+            continue   # the firm's own board is the truth for its seats; and the row must still pass today's filters
+        if (TODAY - dt.date.fromisoformat(e["d"])).days > NET_KEEP_DAYS:
+            continue
+        k = (norm_co(j["c"]), re.sub(r"[^a-z0-9]+", " ", fold(j["t"])).strip())
+        if k in have_k:
+            continue
+        have_k.add(k)
+        kept_net.append(dict(j, n=False))
+    jobs += kept_net
+    alive = sorted(set(alive) | {j["u"] for j in kept_net})
+    print(f"job-site rows kept from earlier builds (seen in the last {NET_KEEP_DAYS} days): {len(kept_net)}")
+    net_rows = {u: e for u, e in net_rows.items() if (TODAY - dt.date.fromisoformat(e["d"])).days <= NET_KEEP_DAYS}
+    json.dump(net_rows, open(NET_ROWS_PATH, "w", encoding="utf-8"), ensure_ascii=False, sort_keys=True)
     direct = [l for _, _, l in SOURCES if not l.endswith(" sweep")]
     edition = "morning" if _NOW.hour < 11 else "midday" if _NOW.hour < 17 else "evening"
     meta = dict(run=TODAY.strftime("%a %d %b %Y"), iso=TODAY.isoformat(), at=_NOW.strftime("%H:%M"),
