@@ -70,7 +70,14 @@ def wd_call(method, url, tries=7, **kw):
                     time.sleep(gap)
                 _WD_LAST[0] = time.time()
         WD_STATS["calls"] += 1
-        r = requests.request(method, url, **kw)
+        try:
+            r = requests.request(method, url, **kw)
+        except (requests.ConnectionError, requests.Timeout):
+            if i == tries - 1:
+                raise
+            time.sleep(wait)
+            wait = min(wait * 2, 60)
+            continue
         if r.status_code not in (429, 502, 503, 504):
             r.raise_for_status()
             return r

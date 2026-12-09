@@ -78,6 +78,8 @@ FOREIGN = re.compile(r"united states|\bUSA\b|\bU\.S\.|new york|boston|chicago|ho
                      r"cleveland|detroit|baltimore|washington,? d\.?c|mclean|richmond, va", re.I)
 US_STATE = re.compile(r",\s*(AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|"
                       r"ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b")
+STREET_AFTER = re.compile(r"\s*(street|st\b\.?|avenue|ave\b\.?|boulevard|blvd|road|rd\b\.?|drive|dr\b\.?|place\b)", re.I)
+STREET_BEFORE = re.compile(r"\b(north|south|east|west|[NSEW]\.?)\s+$", re.I)
 MULTI = re.compile(r"^\s*\d+\s+(locations|lieux|possible locations|lieux possibles)", re.I)
 REMOTE = re.compile(r"remote|t[ée]l[ée]travail|[àa] distance|work from home", re.I)
 
@@ -728,11 +730,15 @@ def guess_cat(company):
 # ---------------------------------------------------------------- where in Canada?
 def city_of(text):
     """First Canadian city a location string names -> (city, province) or None."""
-    best = None
+    best, text = None, text or ""
     for name, prov, rx in CITY_RX:
-        m = rx.search(text or "")
-        if m and (best is None or m.start() < best[0]):
-            best = (m.start(), name, prov)
+        for m in rx.finditer(text):
+            after, before = text[m.end():m.end() + 14], text[max(0, m.start() - 7):m.start()]
+            if STREET_AFTER.match(after) or STREET_BEFORE.search(before) or US_STATE.match(after):
+                continue   # "190 South LaSalle Street" (Chicago), "Vancouver, WA": a street or a US namesake
+            if best is None or m.start() < best[0]:
+                best = (m.start(), name, prov)
+            break
     return best and best[1:]
 
 

@@ -613,6 +613,12 @@ MANUAL = [
     ("oracle", ["https://icbpjb.fa.ocs.oraclecloud.com", "LazardProfessionalCareers"], "Lazard", "advisory"),
     ("oracle", ["https://jpmc.fa.oraclecloud.com", "CX_1001", ["Toronto", "Montreal", "Calgary", "Vancouver"]],
      "J.P. Morgan", "ib"),
+    # added 8 Dec 2026: global banks and alternatives with Canadian seats (Workday US hosts: fetched by the PC, wd_local.py)
+    ("workday", ["ms", 5, "External"], "Morgan Stanley", "ib"),
+    ("workday", ["barclays", 3, "External_Career_Site_Barclays"], "Barclays", "ib"),
+    ("workday", ["db", 3, "DBWebsite"], "Deutsche Bank", "ib"),
+    ("workday", ["aresmgmt", 1, "External"], "Ares Management", "pe_vc"),
+    ("workday", ["athene", 5, "Apollo_Careers"], "Apollo", "pe_vc"),
     ("ultipro", ["BEN5000BENTK", "066c0f8e-eef6-4dac-8b14-99dbb5fbc4ab", "recruiting.ultipro.ca"], "BentallGreenOak", "re"),
     ("ultipro", ["BEN5000BENTK", "6f7f3dc0-d599-4e78-9ee5-fa1703eb67ac", "recruiting.ultipro.ca"], "BentallGreenOak", "re"),
     ("ultipro", ["cad5000cfcl", "89aff150-d66c-444e-b2df-be190dad9e87", "recruiting.ultipro.ca"], "Cadillac Fairview", "re"),
