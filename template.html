@@ -602,15 +602,15 @@ const GROUPS = TN ? [
 const LABEL = {10:"Top match", 9:"Strong match", 8:"Good match", 7:"Worth a shot", 6:"Long shot"};
 const SEATS = TN ? [["csa", "Systems analyst"], ["bsa", "Business & solutions analyst"], ["ops", "Support & reliability"], ["swe", "Software engineering"]] :
   [["pe", "Private equity & VC"], ["hf", "Hedge funds"], ["am", "Asset management"], ["ib", "Investment banking"], ["st", "Sales & trading"],
-  ["credit", "Credit"], ["research", "Research"], ["real", "Real assets"], ["deals", "Corp dev & advisory"], ["quant", "Quant & risk"]];
+  ["credit", "Credit"], ["research", "Research"], ["real", "Real assets"], ["deals", "Corp dev & advisory"], ["quant", "Quant & risk"], ["fin", "Tech finance"]];
 const SEAT_NAME = Object.fromEntries(SEATS);
 const FIRM_TYPE = TN ? {fin:"Financial services", tech:"Technology", health:"Healthcare & life sciences", services:"Consulting & IT services", other:"Other employer"} :
   {pension:"Pension & institutional investor", pe_vc:"Private markets", am:"Asset manager", hedge:"Hedge fund & trading", re:"Real estate investor",
-  insurer:"Insurer", ib:"Bank & dealer", markets:"Markets & research", advisory:"Deal advisory", corpdev:"Corporate M&A", open:"Other firm"};
+  insurer:"Insurer", ib:"Bank & dealer", markets:"Markets & research", advisory:"Deal advisory", corpdev:"Corporate M&A", open:"Other firm", tech:"Top tech firm"};
 const DISTRICTS = TN ? [{name:"FINANCE", cats:["fin"]}, {name:"TECHNOLOGY", cats:["tech"]}, {name:"HEALTHCARE", cats:["health"]}, {name:"SERVICES & OTHER", cats:["services", "other"]}] :
-  [{name:"BUY SIDE", cats:["pension", "pe_vc", "hedge", "am", "re", "insurer", "open"]}, {name:"SELL SIDE", cats:["ib", "markets"]}, {name:"ADVISORY & CORPORATE", cats:["advisory", "corpdev"]}];
+  [{name:"BUY SIDE", cats:["pension", "pe_vc", "hedge", "am", "re", "insurer", "open"]}, {name:"SELL SIDE", cats:["ib", "markets"]}, {name:"ADVISORY & CORPORATE", cats:["advisory", "corpdev"]}, {name:"TECH", cats:["tech"]}];
 const TYPE_GROUPS = TN ? null : [["buy", "Buy side", ["pension", "pe_vc", "hedge", "am", "re", "insurer"]], ["sell", "Banks & markets", ["ib", "markets"]],
-  ["adv", "Advisory & corporate", ["advisory", "corpdev"]], ["other", "Other firms", ["open"]]];
+  ["adv", "Advisory & corporate", ["advisory", "corpdev"]], ["other", "Other firms", ["open"]], ["tech", "Top tech", ["tech"]]];
 const PROFILE = TN ? ["Canadian citizen, TN status", "Computer Systems Analyst", "About five years in", "C#/.NET, AWS, SQL", "CFA Level II"] :
   ["CFA Level I passed", "Level II candidate", "About two years in", "M&A exposure", "English and French"];
 const YEARS_HAVE = TN ? 5 : 2;

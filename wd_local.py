@@ -82,7 +82,7 @@ def fetch_all():
             t, l = r.get("t") or "", r.get("l") or ""
             return bool(t) and not us_tn.EXCLUDE.search(t) and us_tn.track_of(t)[0] and us_tn.area_of(l) is not None
         j = dict(r, t0=r.get("t") or "", t=fetch.clean_title(r.get("t") or ""))
-        return bool(j["t"]) and not fetch.excluded(j["t"]) and fetch.keep_location(j)
+        return bool(j["t"]) and not fetch.title_out(j) and fetch.keep_location(j)
 
     def one(job):
         key, fn = job

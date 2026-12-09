@@ -272,7 +272,7 @@ SEED = [
     ("Franco-Nevada", "franco-nevada.com", "corpdev", "Toronto"),
     ("Barrick", "barrick.com", "corpdev", "Toronto"),
     ("Agnico Eagle", "agnicoeagle.com", "corpdev", "Toronto"),
-    ("Shopify", "shopify.com", "corpdev", "Ottawa"),
+    ("Shopify", "shopify.com", "tech", "Ottawa"),
     ("OpenText", "opentext.com", "corpdev", "Waterloo Region"),
     ("Descartes", "descartes.com", "corpdev", "Waterloo Region"),
     ("Telus", "telus.com", "corpdev", "Vancouver"),

@@ -269,7 +269,7 @@ STUDENT = re.compile(r"intern|stage|stagiaire|co-?op|student|étudiant|summer|é
 TEMP = re.compile(r"temporary|temporaire|contract|contrat|\d+\s*(months|mois)", re.I)
 
 CAT_BASE = {"pension": 6, "pe_vc": 6, "hedge": 6, "am": 5, "ib": 5, "markets": 5, "insurer": 4,
-            "advisory": 5, "corpdev": 5, "re": 5, "open": 4}
+            "advisory": 5, "corpdev": 5, "re": 5, "open": 4, "tech": 5}
 CAT_WORDS = {
     "pension": "a pension or institutional investor",
     "pe_vc": "a private-markets investor",
@@ -282,6 +282,7 @@ CAT_WORDS = {
     "corpdev": "a company's M&A team",
     "re": "a real estate investor or developer",
     "open": "a firm outside the usual list",
+    "tech": "a top tech firm's finance team",
 }
 ANGLE = {
     "fund investing": "Lead with CFA Level I, fund mechanics (GP/LP, NAV, DPI/TVPI, the J-curve) and the large-merger diligence.",
@@ -309,6 +310,8 @@ ANGLE = {
     "strategy": "Strategy work at a finance shop: the same muscles as your current role. Use it as the way in.",
     "analytics": "Your current skill set at a finance shop. A foot in the door, not an investment seat.",
     "treasury": "Corporate treasury. Finance-heavy, not deal work.",
+    "strategic finance": "Strategic finance at a top tech firm: pricing, forecasting and deal models for the business. Lead with the merger modelling, your Python and SQL and CFA Level I.",
+    "treasury & IR": "Treasury, capital markets or investor relations at a top tech firm. Lead with CFA Level I, capital markets and the modelling.",
     None: "A foot in the door at a finance shop. Not an investment seat.",
 }
 
@@ -343,6 +346,39 @@ BS_SEATS = [
      r"[ée]tablissement de portefeuille|fundamental|fondamental", "portfolio management"),
     (r"market intelligence|veille (des )?march[ée]s?", "research"),
 ]
+
+
+# Top tech firms (cat "tech"): only their finance seats count. Bookkeeping, tax, payroll, billing, procurement, finance
+# systems and engineering stay out.
+TECH_SEATS = [
+    (r"corporate development|d[ée]veloppement corporatif|corp\.? ?dev|\bM&A\b|mergers|deal strategy|strategic investments|"
+     r"corporate venture|ventures? (investing|investments|capital)", "corporate development"),
+    (r"treasury|tr[ée]sorerie|capital markets|investor relations|relations (avec les )?investisseurs", "treasury & IR"),
+    (r"strategic finance|finance (&|and) strategy|business finance|corporate finance|\bFP&A\b|financial planning|"
+     r"planification financi|finance (analyst|associate|rotational|leadership)|financial analyst|analyste financi|"
+     r"(product|growth|gtm|go-to-market|revenue|monetization|pricing|investment) finance|finance business partner", "strategic finance"),
+]
+TECH_OUT = re.compile(r"account(ing|ant)|comptab|controller|contr[ôo]leu|\btax\b|fiscal|payroll|paie|billing|factur|"
+                      r"accounts? (payable|receivable)|procure|purchas|collections?|recouvrement|audit|fraud|credit risk|"
+                      r"finance (systems|engineering|technology|operations)|financial (systems|operations)|engineer|developer|"
+                      r"software|data scien|designer|consultant|product manager|counsel|recruit|sales|account executive|payments? operations|order to cash|\bQTC\b|\bSOX\b", re.I)
+
+
+def tech_seat(title):
+    """The finance seat a top tech firm's title names, or None."""
+    if TECH_OUT.search(title):
+        return None
+    for pat, name in TECH_SEATS:
+        if re.search(pat, title, re.I):
+            return name
+    return None
+
+
+def title_out(j):
+    """Drop the title before scoring? (a tech firm's FP&A and investor-relations seats are kept, unlike elsewhere)"""
+    if j.get("cat") == "tech":
+        return not tech_seat(j["t"])
+    return excluded(j["t"])
 
 
 def classify(title, cat=None):
@@ -419,6 +455,11 @@ def score(job):
     t = job["t"]
     cat = job["cat"]
     kind, sig = classify(t, cat)
+    if cat == "tech":
+        sig = tech_seat(t)
+        if not sig:
+            return None
+        kind = "strong"
     job["_trk"] = kind != "none"   # tracked for "still posted" even when it isn't shown
     if cat == "ib" and re.search(r"investment associate|associ\w* en (investissement|placements)", t, re.I):
         return None  # wealth-desk assistant seat at a bank
@@ -507,7 +548,7 @@ REQS_STATS = dict(read=0, cached=0, failed=0, linkedin_limited=0, linkedin_defer
 LI_READ_BUDGET = 60 if os.environ.get("PB_QUICK") == "1" else 600
 
 
-TOP = {"advisory": 9, "corpdev": 9, "re": 9, "open": 9, "insurer": 9, "markets": 9}
+TOP = {"advisory": 9, "corpdev": 9, "re": 9, "open": 9, "insurer": 9, "markets": 9, "tech": 9}
 
 
 def have_years(domains):
@@ -535,7 +576,7 @@ def apply_reqs(j, rq):
     j["r"] = None
     if not rq or not rq.get("ok"):
         return True
-    if reqs.back_office(rq) and not (j.get("sig") in ("quant", "investment risk") and not rq.get("opsy")):
+    if reqs.back_office(rq) and j["cat"] != "tech" and not (j.get("sig") in ("quant", "investment risk") and not rq.get("opsy")):
         return False
     have = have_years(rq.get("yd"))
     gap = None
@@ -785,9 +826,10 @@ SEAT = {"private equity": "pe", "venture / growth": "pe", "fund investing": "pe"
         "deal advisory": "deals", "valuation": "deals", "due diligence": "deals", "corporate development": "deals",
         "private credit": "credit", "research": "research", "trading": "st", "markets": "st", "capital markets": "st",
         "portfolio management": "am", "infrastructure investing": "real", "real estate investing": "real",
-        "natural resources investing": "real", "quant": "quant", "investment risk": "quant"}
+        "natural resources investing": "real", "quant": "quant", "investment risk": "quant",
+        "strategic finance": "fin", "treasury & IR": "fin"}
 BY_FIRM = {"pe_vc": "pe", "pension": "am", "am": "am", "insurer": "am", "hedge": "hf", "re": "real", "ib": "ib",
-           "markets": "st", "advisory": "deals", "corpdev": "deals", "open": "am"}
+           "markets": "st", "advisory": "deals", "corpdev": "deals", "open": "am", "tech": "fin"}
 HEDGE_WORDS = re.compile(r"hedge fund|long/short|multi[- ]strateg|multi[- ]manager|\bpod\b", re.I)
 
 
@@ -898,7 +940,7 @@ def main():
         j["t0"] = j["t"] or ""            # the title as posted: the city reader still needs "Analyst - Toronto"
         j["t"] = clean_title(j["t"] or "")
         j["l"] = re.sub(r"\s+", " ", j["l"] or "").strip()
-        if not j["t"] or excluded(j["t"]):
+        if not j["t"] or title_out(j):
             continue
         if not keep_location(j):
             continue

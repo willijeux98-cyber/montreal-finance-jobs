@@ -594,7 +594,30 @@ FETCHERS = {
     "careers": lambda n, c, h, k: careers_page(n, c, h, k),
     "oracle": lambda n, c, h, k: oracle(n, c, h, *k),
     "icims": lambda n, c, h, k: icims(n, c, h, k),
+    "amazon": lambda n, c, h, k: amazon(n, c, h, k),
 }
+
+def amazon(name, cat, hq, category):
+    """amazon.jobs: the site's own JSON search, Canadian postings in one job category."""
+    import datetime as _dt
+    out, off, hits = [], 0, 0
+    while True:
+        d = _get("https://www.amazon.jobs/en/search.json",
+                 params={"normalized_country_code[]": "CAN", "category[]": category, "result_limit": 100,
+                         "offset": off, "sort": "recent"}).json()
+        hits = d.get("hits", 0) or 0
+        jobs = d.get("jobs") or []
+        for j in jobs:
+            try:
+                age = (TODAY - _dt.datetime.strptime(j.get("posted_date", ""), "%B %d, %Y").date()).days
+            except ValueError:
+                age = None
+            out.append(_p(name, cat, j.get("title"), j.get("normalized_location") or j.get("location"),
+                          "https://www.amazon.jobs" + (j.get("job_path") or ""), age, hq))
+        off += 100
+        if not jobs or off >= min(hits, 600):
+            return out, hits
+
 
 # Boards that discovery can't find on its own (verified by hand). kind, key, name, cat
 MANUAL = [
@@ -619,6 +642,61 @@ MANUAL = [
     ("workday", ["db", 3, "DBWebsite"], "Deutsche Bank", "ib"),
     ("workday", ["aresmgmt", 1, "External"], "Ares Management", "pe_vc"),
     ("workday", ["athene", 5, "Apollo_Careers"], "Apollo", "pe_vc"),
+    # added 8 Dec 2026: top tech firms. Only their finance seats count (strategic finance, FP&A, corp dev, treasury, IR)
+    ("greenhouse", "stripe", "Stripe", "tech"),
+    ("greenhouse", "anthropic", "Anthropic", "tech"),
+    ("greenhouse", "databricks", "Databricks", "tech"),
+    ("greenhouse", "coinbase", "Coinbase", "tech"),
+    ("greenhouse", "brex", "Brex", "tech"),
+    ("greenhouse", "robinhood", "Robinhood", "tech"),
+    ("greenhouse", "airbnb", "Airbnb", "tech"),
+    ("greenhouse", "pinterest", "Pinterest", "tech"),
+    ("greenhouse", "reddit", "Reddit", "tech"),
+    ("greenhouse", "dropbox", "Dropbox", "tech"),
+    ("greenhouse", "datadog", "Datadog", "tech"),
+    ("greenhouse", "mongodb", "MongoDB", "tech"),
+    ("greenhouse", "toast", "Toast", "tech"),
+    ("greenhouse", "okta", "Okta", "tech"),
+    ("greenhouse", "doordashusa", "DoorDash", "tech"),
+    ("greenhouse", "lyft", "Lyft", "tech"),
+    ("greenhouse", "instacart", "Instacart", "tech"),
+    ("greenhouse", "affirm", "Affirm", "tech"),
+    ("greenhouse", "mercury", "Mercury", "tech"),
+    ("greenhouse", "carta", "Carta", "tech"),
+    ("greenhouse", "spacex", "SpaceX", "tech"),
+    ("greenhouse", "scaleai", "Scale AI", "tech"),
+    ("greenhouse", "samsara", "Samsara", "tech"),
+    ("greenhouse", "gitlab", "GitLab", "tech"),
+    ("greenhouse", "twilio", "Twilio", "tech"),
+    ("greenhouse", "asana", "Asana", "tech"),
+    ("greenhouse", "discord", "Discord", "tech"),
+    ("greenhouse", "waymo", "Waymo", "tech"),
+    ("greenhouse", "adyen", "Adyen", "tech"),
+    ("greenhouse", "chime", "Chime", "tech"),
+    ("greenhouse", "gusto", "Gusto", "tech"),
+    ("greenhouse", "figma", "Figma", "tech"),
+    ("greenhouse", "faire", "Faire", "tech"),
+    ("greenhouse", "questrade", "Questrade", "tech"),
+    ("ashby", "openai", "OpenAI", "tech"),
+    ("ashby", "cohere", "Cohere", "tech"),
+    ("ashby", "ramp", "Ramp", "tech"),
+    ("ashby", "snowflake", "Snowflake", "tech"),
+    ("ashby", "wealthsimple", "Wealthsimple", "tech"),
+    ("ashby", "1password", "1Password", "tech"),
+    ("ashby", "plaid", "Plaid", "tech"),
+    ("ashby", "perplexity", "Perplexity", "tech"),
+    ("ashby", "elevenlabs", "ElevenLabs", "tech"),
+    ("ashby", "harvey", "Harvey", "tech"),
+    ("ashby", "sierra", "Sierra", "tech"),
+    ("ashby", "notion", "Notion", "tech"),
+    ("ashby", "decagon", "Decagon", "tech"),
+    ("lever", "palantir", "Palantir", "tech"),
+    ("lever", "spotify", "Spotify", "tech"),
+    ("workday", ["nvidia", 5, "NVIDIAExternalCareerSite"], "NVIDIA", "tech"),
+    ("workday", ["salesforce", 12, "External_Career_Site"], "Salesforce", "tech"),
+    ("workday", ["mastercard", 1, "CorporateCareers"], "Mastercard", "tech"),
+    ("workday", ["paypal", 1, "jobs"], "PayPal", "tech"),
+    ("amazon", "finance-accounting", "Amazon", "tech"),
     ("ultipro", ["BEN5000BENTK", "066c0f8e-eef6-4dac-8b14-99dbb5fbc4ab", "recruiting.ultipro.ca"], "BentallGreenOak", "re"),
     ("ultipro", ["BEN5000BENTK", "6f7f3dc0-d599-4e78-9ee5-fa1703eb67ac", "recruiting.ultipro.ca"], "BentallGreenOak", "re"),
     ("ultipro", ["cad5000cfcl", "89aff150-d66c-444e-b2df-be190dad9e87", "recruiting.ultipro.ca"], "Cadillac Fairview", "re"),
