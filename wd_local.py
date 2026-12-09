@@ -29,7 +29,7 @@ LOG = os.path.join(ROOT, "logs", "wd_local.log")
 CACHE = os.path.join(ROOT, "data", "wd_cache.json")
 MAX_TEXTS = 600                          # posting texts fetched per run (the rest wait for the next run)
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0
-RUN_LIMIT = 25 * 60                      # a run normally takes 5-13 minutes
+RUN_LIMIT = 45 * 60                      # a run normally takes 8-22 minutes
 # Right after the PC wakes, the network can be half up and a request can hang forever (a DNS lookup has no
 # timeout). One hung run blocked every later run on 9 Dec 2026, so: every socket gets a timeout, git never waits
 # for a login prompt, and a watchdog ends the run if it goes past RUN_LIMIT.
