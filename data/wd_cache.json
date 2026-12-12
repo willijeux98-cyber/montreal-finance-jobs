@@ -1,4 +1,4 @@
-{"at": "2026-12-11T23:30", "failed": [], "stats": {"calls": 1582, "throttled": 0, "gave_up": 0},
+{"at": "2026-12-11T23:48", "failed": [], "stats": {"calls": 1574, "throttled": 0, "gave_up": 0},
 "lists": {
 "ca|AGF|agf|3|AGF_Careers|": {"d": "2026-12-11", "rows": [{"c": "AGF", "cat": "am", "hint": false, "hq": true, "l": "Toronto, ON", "pd": "2026-11-23", "t": "Investment Operations, Data Support Analyst (18-month contract)", "u": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Intermediate-Data-Support-Analyst_R11334-4"}, {"c": "AGF", "cat": "am", "hint": false, "hq": true, "l": "Toronto, ON", "pd": "2026-11-10", "t": "Manager, Organizational Capability - People & Culture", "u": "https://agf.wd3.myworkdayjobs.com/AGF_Careers/job/Toronto-ON/Manager--Organizational-Capability---People---Culture_R11329-3"}], "total": 8},
 "ca|Apollo|athene|5|Apollo_Careers|": {"d": "2026-12-11", "rows": [], "total": 53},
