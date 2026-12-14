@@ -6491,27 +6491,6 @@
 "yd": [],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4282288519/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-11",
-"fpa": 0,
-"fr": false,
-"front": 13,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5777,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1 to 10 years' relevant work experience.",
-"y": 1.0,
-"yd": [
-"general"
-],
-"yh": 10.0
-},
 "https://www.linkedin.com/jobs/view/4410861031/": {
 "cfa": "progress",
 "cpa": false,
@@ -6594,27 +6573,6 @@
 "investing"
 ],
 "yh": null
-},
-"https://www.linkedin.com/jobs/view/4452290328/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-12",
-"fpa": 0,
-"fr": false,
-"front": 5,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 4880,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1-3 years of work experience in relevant fields such as:",
-"y": 1.0,
-"yd": [
-"general"
-],
-"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4466354481/": {
 "cfa": "",
@@ -6763,6 +6721,27 @@
 ],
 "yh": null
 },
+"https://www.linkedin.com/jobs/view/4490208157/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-13",
+"fpa": 0,
+"fr": false,
+"front": 22,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 4590,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "We are seeking an Associate with 3 to 5 years of investment banking, project finance or infrastructure investing experience to be the core quantitative resource on our investment team.",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": 5.0
+},
 "https://www.linkedin.com/jobs/view/4490960213/": {
 "cfa": "mention",
 "cpa": false,
@@ -6806,6 +6785,28 @@
 ],
 "yh": null
 },
+"https://www.linkedin.com/jobs/view/4492592862/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-13",
+"fpa": 1,
+"fr": true,
+"front": 19,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5851,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum of 7 years of professional experience in real estate acquisitions, land development, infrastructure delivery or a related field.",
+"y": 7.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4492989457/": {
 "cfa": "progress",
 "cpa": false,
@@ -6826,27 +6827,6 @@
 "investing"
 ],
 "yh": 2.0
-},
-"https://www.linkedin.com/jobs/view/4493285834/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-13",
-"fpa": 0,
-"fr": true,
-"front": 26,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6196,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "2 years to 4 years of credit analysis experience",
-"y": 4.0,
-"yd": [
-"investing"
-],
-"yh": null
 },
 "https://www.linkedin.com/jobs/view/4493430190/": {
 "cfa": "mention",
@@ -6891,28 +6871,6 @@
 ],
 "yh": 5.0
 },
-"https://www.linkedin.com/jobs/view/4493999196/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-12",
-"fpa": 0,
-"fr": true,
-"front": 11,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4505,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "2-5 years of relevant real estate investment experience at a pension fund, endowment, foundation, consulting firm, fund of funds, or investment manager or equivalent",
-"y": 2.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 5.0
-},
 "https://www.linkedin.com/jobs/view/4494600981/": {
 "cfa": "",
 "cpa": false,
@@ -6934,27 +6892,6 @@
 "deals"
 ],
 "yh": 4.0
-},
-"https://www.linkedin.com/jobs/view/4494657568/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-13",
-"fpa": 0,
-"fr": true,
-"front": 7,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 8751,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 10-12 years of progressive experience in climate finance, infrastructure finance, development finance, investment banking, private capital mobilisation, blended finance, or related fields.",
-"y": 10.0,
-"yd": [
-"investing"
-],
-"yh": 12.0
 },
 "https://www.linkedin.com/jobs/view/4494660841/": {
 "cfa": "",
@@ -7143,45 +7080,26 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4496766921/": {
+"https://www.linkedin.com/jobs/view/4497676227/": {
 "cfa": "",
 "cpa": false,
 "d": "2026-12-13",
 "fpa": 0,
 "fr": false,
-"front": 2,
+"front": 16,
 "inv": false,
-"jr": false,
+"jr": true,
 "mba": false,
-"n": 2438,
+"n": 4188,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4497814697/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-13",
-"fpa": 0,
-"fr": false,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 2815,
-"ok": true,
-"ops": 2,
-"opsy": false,
-"q": "4+ years’ experience working in the Finance sector.",
-"y": 4.0,
+"q": "0 to 3 years of relevant experience; co-op, internship, valuation, corporate finance or commercial real estate exposure is valued",
+"y": 0.0,
 "yd": [
 "general"
 ],
-"yh": null
+"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4497830391/": {
 "cfa": "",
@@ -7227,26 +7145,26 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4499758429/": {
+"https://www.linkedin.com/jobs/view/4499362604/": {
 "cfa": "progress",
 "cpa": false,
 "d": "2026-12-13",
-"fpa": 3,
+"fpa": 4,
 "fr": false,
-"front": 20,
+"front": 3,
 "inv": false,
 "jr": false,
 "mba": false,
-"n": 7109,
+"n": 2276,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "15+ years of progressive experience in commercial real estate finance, construction lending, development finance, credit or related capital markets.",
-"y": 15.0,
+"q": "2–8 years of financial modelling experience, preferably within real estate",
+"y": 2.0,
 "yd": [
-"investing"
+"general"
 ],
-"yh": null
+"yh": 8.0
 },
 "https://www.linkedin.com/jobs/view/4500418399/": {
 "cfa": "progress",
