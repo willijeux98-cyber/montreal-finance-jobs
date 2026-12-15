@@ -6582,6 +6582,15 @@
 "spon": false,
 "yrs": 8
 },
+"https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 5
+},
 "https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822": {
 "bar": false,
 "d": "2026-12-15",
@@ -8289,18 +8298,6 @@
 "spon": false,
 "yrs": 4
 },
-"https://www.builtinboston.com/job/senior-dev-ops-platform-engineer/12475705": {
-"bar": true,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-106900,
-147000
-],
-"spon": false,
-"yrs": 5
-},
 "https://www.builtinboston.com/job/senior-developer-support-engineer-object-storage/12857978": {
 "bar": false,
 "d": "2026-12-09",
@@ -8844,6 +8841,15 @@
 "spon": false,
 "yrs": 2
 },
+"https://www.builtinboston.com/job/software-engineer-ii-sdk-language-runtime/13164705": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
+},
 "https://www.builtinboston.com/job/software-engineer-ii/12945871": {
 "bar": false,
 "d": "2026-12-07",
@@ -9057,18 +9063,6 @@
 "spon": false,
 "yrs": null
 },
-"https://www.builtinboston.com/job/solutions-engineer-federal-department-homeland-security/12679545": {
-"bar": true,
-"d": "2026-12-09",
-"nospon": false,
-"ok": true,
-"pay": [
-150000,
-225000
-],
-"spon": false,
-"yrs": 5
-},
 "https://www.builtinboston.com/job/solutions-engineer-federal-department-state-canada-and-latin-america/12679601": {
 "bar": true,
 "d": "2026-12-09",
@@ -9194,18 +9188,6 @@
 "pay": null,
 "spon": false,
 "yrs": null
-},
-"https://www.builtinboston.com/job/sr-software-engineer-data-platform/12944458": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-135000,
-160000
-],
-"spon": false,
-"yrs": 5
 },
 "https://www.builtinboston.com/job/sr-software-engineer-martech-remote/13195431": {
 "bar": false,
@@ -9347,6 +9329,18 @@
 "pay": [
 157000,
 295000
+],
+"spon": false,
+"yrs": 8
+},
+"https://www.builtinboston.com/job/strategic-solutions-engineer-east/12955015": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+230000,
+300000
 ],
 "spon": false,
 "yrs": 8
@@ -9495,6 +9489,15 @@
 "spon": false,
 "yrs": 3
 },
+"https://www.builtinnyc.com/job/ai-platform-engineer-architect-vp/11192084": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 8
+},
 "https://www.builtinnyc.com/job/ai-solutions-developer/12042037": {
 "bar": false,
 "d": "2026-11-28",
@@ -9545,6 +9548,18 @@
 ],
 "spon": false,
 "yrs": 2
+},
+"https://www.builtinnyc.com/job/application-developer-part-time/13421887": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+83200,
+93600
+],
+"spon": false,
+"yrs": null
 },
 "https://www.builtinnyc.com/job/application-support-analyst-capital-markets-vn3246/12206152": {
 "bar": false,
@@ -10196,6 +10211,15 @@
 "pay": null,
 "spon": false,
 "yrs": 3
+},
+"https://www.builtinnyc.com/job/data-platform-engineer/13070443": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
 },
 "https://www.builtinnyc.com/job/data-systems-analyst/11081096": {
 "bar": false,
@@ -11262,6 +11286,18 @@
 "spon": false,
 "yrs": null
 },
+"https://www.builtinnyc.com/job/platform-engineer/13050339": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": true,
+"ok": true,
+"pay": [
+150000,
+225000
+],
+"spon": false,
+"yrs": 5
+},
 "https://www.builtinnyc.com/job/platform-engineer/13065281": {
 "bar": true,
 "d": "2026-12-09",
@@ -11886,6 +11922,18 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.builtinnyc.com/job/senior-database-platform-engineer/13338994": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+130000,
+160000
+],
+"spon": false,
+"yrs": 3
+},
 "https://www.builtinnyc.com/job/senior-databricks-ai-platform-engineer/12769585": {
 "bar": false,
 "d": "2026-12-03",
@@ -11894,6 +11942,18 @@
 "pay": null,
 "spon": false,
 "yrs": null
+},
+"https://www.builtinnyc.com/job/senior-dev-ops-platform-engineer/12475705": {
+"bar": true,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+106900,
+147000
+],
+"spon": false,
+"yrs": 5
 },
 "https://www.builtinnyc.com/job/senior-developer-net-c-penguin-random-house-open-remote/13025759": {
 "bar": false,
@@ -12186,6 +12246,15 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.builtinnyc.com/job/senior-servicenow-platform-engineer/13065603": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
+},
 "https://www.builtinnyc.com/job/senior-site-reliability-engineer-security/13333485": {
 "bar": false,
 "d": "2026-12-14",
@@ -12386,6 +12455,15 @@
 ],
 "spon": false,
 "yrs": 5
+},
+"https://www.builtinnyc.com/job/senior-solutions-engineer-est-or-cst-time-zone/13426386": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": null
 },
 "https://www.builtinnyc.com/job/senior-solutions-engineer-higher-ed-government/12755134": {
 "bar": false,
@@ -12918,15 +12996,6 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.builtinnyc.com/job/software-engineer-design-systems/12315358": {
-"bar": false,
-"d": "2026-12-14",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 5
-},
 "https://www.builtinnyc.com/job/software-engineer-full-stack-multiple-levels/12486535": {
 "bar": false,
 "d": "2026-12-04",
@@ -12959,15 +13028,6 @@
 "pay": null,
 "spon": false,
 "yrs": 2
-},
-"https://www.builtinnyc.com/job/software-engineer-ii-sdk-language-runtime/13164705": {
-"bar": false,
-"d": "2026-12-10",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": null
 },
 "https://www.builtinnyc.com/job/software-engineer-ii/13146758": {
 "bar": false,
@@ -13076,15 +13136,6 @@
 ],
 "spon": false,
 "yrs": 2
-},
-"https://www.builtinnyc.com/job/software-engineer-safety-experience/12315332": {
-"bar": false,
-"d": "2026-12-04",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 4
 },
 "https://www.builtinnyc.com/job/software-engineer-seller-growth/12315335": {
 "bar": false,
@@ -13560,6 +13611,18 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.builtinnyc.com/job/sr-software-engineer-data-platform/12944458": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+135000,
+160000
+],
+"spon": false,
+"yrs": 5
+},
 "https://www.builtinnyc.com/job/sr-solutions-engineer/13053896": {
 "bar": false,
 "d": "2026-12-09",
@@ -13901,18 +13964,6 @@
 "pay": [
 146000,
 182000
-],
-"spon": false,
-"yrs": 8
-},
-"https://www.builtinnyc.com/job/strategic-solutions-engineer-east/12955015": {
-"bar": false,
-"d": "2026-12-09",
-"nospon": false,
-"ok": true,
-"pay": [
-230000,
-300000
 ],
 "spon": false,
 "yrs": 8
@@ -14397,18 +14448,6 @@
 "spon": false,
 "yrs": 3
 },
-"https://www.compass.com/careers?gh_jid=8226299": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-126000,
-141000
-],
-"spon": false,
-"yrs": 2
-},
 "https://www.compass.com/careers?gh_jid=8226313": {
 "bar": false,
 "d": "2026-12-15",
@@ -14432,6 +14471,18 @@
 ],
 "spon": false,
 "yrs": 3
+},
+"https://www.compass.com/careers?gh_jid=8285072": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+126000,
+141000
+],
+"spon": false,
+"yrs": 2
 },
 "https://www.efinancialcareers.com/jobs-United_States-CT-Stamford-Associate_Developer.id24878462": {
 "bar": false,
@@ -14595,15 +14646,6 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.efinancialcareers.com/jobs-United_States-MA-Boston-Senior_Power_Platform_Integration_Engineer.id25034257": {
-"bar": false,
-"d": "2026-12-03",
-"nospon": true,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": null
-},
 "https://www.efinancialcareers.com/jobs-United_States-MA-Boston-Senior_Python_Developer_-_Systematic_Applied_AI.id25028035": {
 "bar": false,
 "d": "2026-11-28",
@@ -14690,6 +14732,18 @@
 "pay": null,
 "spon": false,
 "yrs": null
+},
+"https://www.efinancialcareers.com/jobs-United_States-MA-Quincy-Alpha_Data_Services_Business_Analyst.id25028246": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+80000,
+140000
+],
+"spon": false,
+"yrs": 5
 },
 "https://www.efinancialcareers.com/jobs-United_States-MA-Quincy-Alpha_Data_Services_Senior_Business_Analyst_-_IBOR_ABOR_-_VP.id24888350": {
 "bar": false,
@@ -16569,6 +16623,15 @@
 "spon": false,
 "yrs": 6
 },
+"https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Business_Analyst.id24989419": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": true,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 8
+},
 "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Business_Analyst_-_Vice_President.id25028176": {
 "bar": false,
 "d": "2026-11-28",
@@ -16752,7 +16815,7 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Python_Developer_-_Quant_Models_AI_Automation_-_Vice_President.id25082815": {
+"https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Python_Developer_-_Quant_Models_AI_Automation_-_Vice_President.id25082814": {
 "bar": false,
 "d": "2026-12-15",
 "nospon": false,
@@ -17360,18 +17423,6 @@
 "pay": null,
 "spon": false,
 "yrs": null
-},
-"https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Web_UI_Developer_React_New_York.id25013147": {
-"bar": false,
-"d": "2026-11-28",
-"nospon": false,
-"ok": true,
-"pay": [
-160000,
-185000
-],
-"spon": false,
-"yrs": 5
 },
 "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-ServiceNow_HR_Business_Analyst.id24797698": {
 "bar": false,
@@ -18786,6 +18837,18 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.klaviyo.com/careers/jobs/7695230003?gh_jid=7695230003": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+148000,
+222000
+],
+"spon": false,
+"yrs": 7
+},
 "https://www.klaviyo.com/careers/jobs/7696724003?gh_jid=7696724003": {
 "bar": false,
 "d": "2026-12-15",
@@ -18809,18 +18872,6 @@
 ],
 "spon": false,
 "yrs": 6
-},
-"https://www.klaviyo.com/careers/jobs/7780009003?gh_jid=7780009003": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-148000,
-222000
-],
-"spon": false,
-"yrs": 7
 },
 "https://www.klaviyo.com/careers/jobs/7783904003?gh_jid=7783904003": {
 "bar": false,
@@ -19035,15 +19086,6 @@
 "spon": false,
 "yrs": 10
 },
-"https://www.linkedin.com/jobs/view/4433516263/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": null
-},
 "https://www.linkedin.com/jobs/view/4438350915/": {
 "bar": false,
 "d": "2026-12-12",
@@ -19085,18 +19127,6 @@
 "pay": null,
 "spon": false,
 "yrs": 2
-},
-"https://www.linkedin.com/jobs/view/4453707570/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-90000,
-110000
-],
-"spon": false,
-"yrs": 6
 },
 "https://www.linkedin.com/jobs/view/4463526140/": {
 "bar": false,
@@ -19266,18 +19296,6 @@
 "spon": false,
 "yrs": 4
 },
-"https://www.linkedin.com/jobs/view/4480064077/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-120000,
-130000
-],
-"spon": false,
-"yrs": 3
-},
 "https://www.linkedin.com/jobs/view/4480193060/": {
 "bar": false,
 "d": "2026-12-15",
@@ -19289,6 +19307,15 @@
 ],
 "spon": false,
 "yrs": 2
+},
+"https://www.linkedin.com/jobs/view/4480297810/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 5
 },
 "https://www.linkedin.com/jobs/view/4480380836/": {
 "bar": false,
@@ -19338,30 +19365,6 @@
 "spon": false,
 "yrs": 5
 },
-"https://www.linkedin.com/jobs/view/4482518447/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": true,
-"ok": true,
-"pay": [
-190000,
-200000
-],
-"spon": false,
-"yrs": 5
-},
-"https://www.linkedin.com/jobs/view/4482552494/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-100000,
-125000
-],
-"spon": false,
-"yrs": 4
-},
 "https://www.linkedin.com/jobs/view/4483165114/": {
 "bar": false,
 "d": "2026-12-12",
@@ -19370,18 +19373,6 @@
 "pay": null,
 "spon": false,
 "yrs": 5
-},
-"https://www.linkedin.com/jobs/view/4483824808/": {
-"bar": false,
-"d": "2026-12-12",
-"nospon": false,
-"ok": true,
-"pay": [
-135000,
-150000
-],
-"spon": false,
-"yrs": 8
 },
 "https://www.linkedin.com/jobs/view/4484174305/": {
 "bar": false,
@@ -19394,6 +19385,15 @@
 ],
 "spon": false,
 "yrs": 3
+},
+"https://www.linkedin.com/jobs/view/4484365965/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 5
 },
 "https://www.linkedin.com/jobs/view/4484509822/": {
 "bar": false,
@@ -19446,6 +19446,18 @@
 "spon": false,
 "yrs": 6
 },
+"https://www.linkedin.com/jobs/view/4486881876/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+135000,
+148000
+],
+"spon": false,
+"yrs": null
+},
 "https://www.linkedin.com/jobs/view/4486897194/": {
 "bar": false,
 "d": "2026-12-14",
@@ -19493,6 +19505,18 @@
 ],
 "spon": false,
 "yrs": 2
+},
+"https://www.linkedin.com/jobs/view/4487840893/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+120000,
+130000
+],
+"spon": false,
+"yrs": 3
 },
 "https://www.linkedin.com/jobs/view/4488989702/": {
 "bar": false,
@@ -19584,6 +19608,18 @@
 "spon": false,
 "yrs": null
 },
+"https://www.linkedin.com/jobs/view/4491766033/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+125000,
+140000
+],
+"spon": false,
+"yrs": 6
+},
 "https://www.linkedin.com/jobs/view/4491948568/": {
 "bar": false,
 "d": "2026-12-14",
@@ -19629,17 +19665,17 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.linkedin.com/jobs/view/4492978362/": {
+"https://www.linkedin.com/jobs/view/4492717655/": {
 "bar": false,
 "d": "2026-12-15",
 "nospon": false,
 "ok": true,
 "pay": [
-80000,
-140000
+130000,
+150000
 ],
 "spon": false,
-"yrs": 5
+"yrs": 2
 },
 "https://www.linkedin.com/jobs/view/4493211042/": {
 "bar": false,
@@ -19673,18 +19709,6 @@
 ],
 "spon": false,
 "yrs": 3
-},
-"https://www.linkedin.com/jobs/view/4494060863/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-101150,
-134867
-],
-"spon": false,
-"yrs": 5
 },
 "https://www.linkedin.com/jobs/view/4494661324/": {
 "bar": false,
@@ -19725,6 +19749,27 @@
 "spon": false,
 "yrs": null
 },
+"https://www.linkedin.com/jobs/view/4495414615/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4495415201/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+90900,
+101800
+],
+"spon": false,
+"yrs": 4
+},
 "https://www.linkedin.com/jobs/view/4495991949/": {
 "bar": false,
 "d": "2026-12-15",
@@ -19745,6 +19790,15 @@
 ],
 "spon": false,
 "yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4496144445/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 3
 },
 "https://www.linkedin.com/jobs/view/4496370752/": {
 "bar": false,
@@ -19785,6 +19839,27 @@
 "nospon": false,
 "ok": true,
 "pay": null,
+"spon": false,
+"yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4497235553/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4497241751/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+90000,
+115000
+],
 "spon": false,
 "yrs": 5
 },
@@ -19956,18 +20031,6 @@
 "spon": false,
 "yrs": null
 },
-"https://www.linkedin.com/jobs/view/4499025057/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-125000,
-145000
-],
-"spon": false,
-"yrs": 3
-},
 "https://www.linkedin.com/jobs/view/4499077616/": {
 "bar": false,
 "d": "2026-12-09",
@@ -20040,24 +20103,6 @@
 "spon": false,
 "yrs": null
 },
-"https://www.linkedin.com/jobs/view/4499639272/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 3
-},
-"https://www.linkedin.com/jobs/view/4499752378/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 3
-},
 "https://www.linkedin.com/jobs/view/4499775545/": {
 "bar": false,
 "d": "2026-12-14",
@@ -20066,18 +20111,6 @@
 "pay": null,
 "spon": false,
 "yrs": null
-},
-"https://www.linkedin.com/jobs/view/4499807780/": {
-"bar": false,
-"d": "2026-12-14",
-"nospon": false,
-"ok": true,
-"pay": [
-75451,
-113177
-],
-"spon": false,
-"yrs": 2
 },
 "https://www.linkedin.com/jobs/view/4499887826/": {
 "bar": false,
@@ -20094,27 +20127,6 @@
 "nospon": false,
 "ok": true,
 "pay": null,
-"spon": false,
-"yrs": 5
-},
-"https://www.linkedin.com/jobs/view/4500163113/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 10
-},
-"https://www.linkedin.com/jobs/view/4500170850/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-117949,
-138000
-],
 "spon": false,
 "yrs": 5
 },
@@ -20139,14 +20151,17 @@
 "spon": false,
 "yrs": null
 },
-"https://www.linkedin.com/jobs/view/4500326029/": {
+"https://www.linkedin.com/jobs/view/4500381239/": {
 "bar": false,
 "d": "2026-12-15",
 "nospon": false,
 "ok": true,
-"pay": null,
+"pay": [
+120000,
+145000
+],
 "spon": false,
-"yrs": null
+"yrs": 2
 },
 "https://www.linkedin.com/jobs/view/4501283643/": {
 "bar": false,
@@ -20175,30 +20190,6 @@
 "spon": false,
 "yrs": null
 },
-"https://www.linkedin.com/jobs/view/4501597042/": {
-"bar": true,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-46400,
-85100
-],
-"spon": false,
-"yrs": null
-},
-"https://www.linkedin.com/jobs/view/4502207591/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-87200,
-124500
-],
-"spon": false,
-"yrs": 8
-},
 "https://www.linkedin.com/jobs/view/4502251197/": {
 "bar": false,
 "d": "2026-12-14",
@@ -20207,6 +20198,18 @@
 "pay": null,
 "spon": false,
 "yrs": 6
+},
+"https://www.linkedin.com/jobs/view/4502295955/": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+100000,
+130000
+],
+"spon": false,
+"yrs": 5
 },
 "https://www.linkedin.com/jobs/view/4502629951/": {
 "bar": true,
@@ -20325,6 +20328,18 @@
 "spon": false,
 "yrs": 5
 },
+"https://www.mongodb.com/careers/job/?gh_jid=8089859": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+85000,
+190000
+],
+"spon": false,
+"yrs": 3
+},
 "https://www.mongodb.com/careers/job/?gh_jid=8140617": {
 "bar": false,
 "d": "2026-12-15",
@@ -20384,18 +20399,6 @@
 ],
 "spon": false,
 "yrs": null
-},
-"https://www.mongodb.com/careers/job/?gh_jid=8351199": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-106000,
-190000
-],
-"spon": false,
-"yrs": 3
 },
 "https://www.mongodb.com/careers/job/?gh_jid=8352433": {
 "bar": false,
@@ -20513,6 +20516,18 @@
 ],
 "spon": false,
 "yrs": 2
+},
+"https://www.okta.com/company/careers/job-listing/?gh_jid=6948361": {
+"bar": false,
+"d": "2026-12-15",
+"nospon": false,
+"ok": true,
+"pay": [
+204000,
+280500
+],
+"spon": false,
+"yrs": 8
 },
 "https://www.okta.com/company/careers/job-listing/?gh_jid=7617976": {
 "bar": false,
