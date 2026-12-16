@@ -4144,25 +4144,6 @@
 "yd": [],
 "yh": null
 },
-"https://jobs.scotiabank.com/job/Calgary-Scotia-Jarislowsky-Fraser-Portfolio-Manager-Calgary-BC-V6B4N7/607752117/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-01",
-"fpa": 0,
-"fr": true,
-"front": 12,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 11451,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://jobs.scotiabank.com/job/Montreal-Conseiller%28%C3%A8re%29-principal%28e%29%2C-Gestion-de-programmes-Croissance-Qu%C3%A9bec-QC-H3A-3L6/607619917/": {
 "cfa": "",
 "cpa": false,
@@ -6644,6 +6625,65 @@
 "yd": [],
 "yh": null
 },
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50933219": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 3009,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50933271": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2951,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50933272": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4407,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "At least two years classroom teaching experience3.",
+"y": 2,
+"yd": [
+"general"
+],
+"yh": null
+},
 "https://www.leithwheeler.com/careers#gestionnaire-de-portefeuille-actions": {
 "cfa": "",
 "cpa": false,
@@ -6826,6 +6866,27 @@
 "yd": [
 "investing",
 "deals"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4446185850/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 2,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 3102,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "A minimum of 3 years in an Investor Services role in a Hedge Fund Administrator",
+"y": 3.0,
+"yd": [
+"investing"
 ],
 "yh": null
 },
@@ -7062,6 +7123,27 @@
 ],
 "yh": null
 },
+"https://www.linkedin.com/jobs/view/4472945727/": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 4,
+"fr": false,
+"front": 23,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 12338,
+"ok": true,
+"ops": 1,
+"opsy": false,
+"q": "Minimum de 5 ans d’expérience pertinente et directe en financement de projets ou en financement structuré, acquise au sein d’une banque, d’un cabinet-conseil ou du côté des promoteurs/sponsors (fonds d’investissement,…",
+"y": 5.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4478436963/": {
 "cfa": "mention",
 "cpa": false,
@@ -7189,6 +7271,48 @@
 ],
 "yh": null
 },
+"https://www.linkedin.com/jobs/view/4484970998/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": true,
+"front": 15,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 4734,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "One to three years of relevant experience in corporate finance, corporate development, transaction advisory, valuation or consulting; relevant internship experience will be considered",
+"y": 1,
+"yd": [
+"deals"
+],
+"yh": 3
+},
+"https://www.linkedin.com/jobs/view/4486056771/": {
+"cfa": "mention",
+"cpa": true,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 9,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5131,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "A senior commercial finance professional with 3–10 years’ experience in a major discipline related to the activities of Crete Capital: commercial banking/lending, commercial real estate finance and/or merchant banking.",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": 10.0
+},
 "https://www.linkedin.com/jobs/view/4487858765/": {
 "cfa": "mention",
 "cpa": false,
@@ -7296,6 +7420,27 @@
 ],
 "yh": 3.0
 },
+"https://www.linkedin.com/jobs/view/4490987211/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 2,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 3133,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "0-2 years of experience in a relatedrole within the financial servicesor investment industry is an asset",
+"y": 0.0,
+"yd": [
+"investing"
+],
+"yh": 2.0
+},
 "https://www.linkedin.com/jobs/view/4491391905/": {
 "cfa": "",
 "cpa": false,
@@ -7336,6 +7481,25 @@
 ],
 "yh": 3.0
 },
+"https://www.linkedin.com/jobs/view/4491769613/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": true,
+"front": 5,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 9234,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4492084468/": {
 "cfa": "",
 "cpa": false,
@@ -7357,6 +7521,27 @@
 "deals"
 ],
 "yh": 5.0
+},
+"https://www.linkedin.com/jobs/view/4492176170/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 3,
+"fr": false,
+"front": 8,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 7469,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum of 5 years of experience in construction & development financing",
+"y": 5.0,
+"yd": [
+"investing"
+],
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4492192985/": {
 "cfa": "progress",
@@ -7399,6 +7584,27 @@
 "investing"
 ],
 "yh": 4.0
+},
+"https://www.linkedin.com/jobs/view/4492574997/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 1,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 1663,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum of 3-5 years of experience in the commercial banking industry",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": 5.0
 },
 "https://www.linkedin.com/jobs/view/4492667724/": {
 "cfa": "progress",
@@ -7464,27 +7670,6 @@
 ],
 "yh": 10.0
 },
-"https://www.linkedin.com/jobs/view/4493467629/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 0,
-"fr": false,
-"front": 5,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 9059,
-"ok": true,
-"ops": 1,
-"opsy": false,
-"q": "3-5 years of experience in investment research, wealth management, asset management, or a related investment field.",
-"y": 3.0,
-"yd": [
-"investing"
-],
-"yh": 5.0
-},
 "https://www.linkedin.com/jobs/view/4493999196/": {
 "cfa": "progress",
 "cpa": false,
@@ -7506,6 +7691,27 @@
 "deals"
 ],
 "yh": 5.0
+},
+"https://www.linkedin.com/jobs/view/4494065468/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 2,
+"fr": false,
+"front": 4,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 5181,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "10-15 years of experience in real estate asset management, investments, or a related role for the multi-residential or student housing asset classes",
+"y": 10.0,
+"yd": [
+"investing"
+],
+"yh": 15.0
 },
 "https://www.linkedin.com/jobs/view/4494095003/": {
 "cfa": "",
@@ -7529,6 +7735,27 @@
 ],
 "yh": 6.0
 },
+"https://www.linkedin.com/jobs/view/4494206771/": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 7,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 6583,
+"ok": true,
+"ops": 3,
+"opsy": false,
+"q": "This role requires a seasoned professional with 3+ years of relevant work experience to conduct a thorough assessment of non-investment operational risks within investment managers' businesses and deliver key insights…",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4494283529/": {
 "cfa": "progress",
 "cpa": false,
@@ -7545,6 +7772,27 @@
 "opsy": false,
 "q": "At least five years of progressive experience in capital planning, financial or lifecycle analysis, infrastructure asset management, investment decision support or a related function in an asset-intensive organization.",
 "y": 5,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4494306447/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": true,
+"front": 4,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2896,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "3+ years experience in a capital markets, investments, or business development role",
+"y": 3.0,
 "yd": [
 "investing"
 ],
@@ -7594,6 +7842,27 @@
 ],
 "yh": 4.0
 },
+"https://www.linkedin.com/jobs/view/4494657568/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": true,
+"front": 7,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 8751,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 10-12 years of progressive experience in climate finance, infrastructure finance, development finance, investment banking, private capital mobilisation, blended finance, or related fields.",
+"y": 10.0,
+"yd": [
+"investing"
+],
+"yh": 12.0
+},
 "https://www.linkedin.com/jobs/view/4494657950/": {
 "cfa": "",
 "cpa": false,
@@ -7609,6 +7878,28 @@
 "ops": 0,
 "opsy": false,
 "q": "Minimum de 12 années d'expérience dans l'origination, la structuration et l'exécution de transactions au sein d'une IFD, d'une BMD, d'une institution bancaire, d'une compagnie d'assurance, d'une société de gestion d'a…",
+"y": 12.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4494660841/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 15,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 9979,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 12 years of experience originating, structuring, and executing transactions in a DFI/MDB, banking, insurance, asset management, or institutional investment environment, including experience mobilizing private …",
 "y": 12.0,
 "yd": [
 "investing",
@@ -7804,6 +8095,49 @@
 ],
 "yh": null
 },
+"https://www.linkedin.com/jobs/view/4495980473/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 3,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 9069,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "7+ years of experience in portfolio management, commercial finance, asset-based lending, factoring, commercial banking, credit risk, or related financial services experience.",
+"y": 7.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4496239435/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 16,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 5183,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "2 to 3 years of experience in deal origination, software sales/business development or investment related roles",
+"y": 2.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 3.0
+},
 "https://www.linkedin.com/jobs/view/4497189524/": {
 "cfa": "",
 "cpa": false,
@@ -7889,6 +8223,27 @@
 "investing"
 ],
 "yh": null
+},
+"https://www.linkedin.com/jobs/view/4498763923/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 1,
+"fr": false,
+"front": 1,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 7248,
+"ok": true,
+"ops": 2,
+"opsy": false,
+"q": "You have 12 - 15 years of private equity hybrid experience working at a fund administrator or fund manager.",
+"y": 12.0,
+"yd": [
+"investing"
+],
+"yh": 15.0
 },
 "https://www.linkedin.com/jobs/view/4499003450/": {
 "cfa": "",
@@ -7976,6 +8331,27 @@
 "deals"
 ],
 "yh": null
+},
+"https://www.linkedin.com/jobs/view/4499755479/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 10,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 6107,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "10–15 years of investment experience, with a demonstrated track record managing complex, multi-asset portfolios and external manager management.",
+"y": 10.0,
+"yd": [
+"investing"
+],
+"yh": 15.0
 },
 "https://www.linkedin.com/jobs/view/4499758429/": {
 "cfa": "progress",
@@ -8106,6 +8482,27 @@
 ],
 "yh": null
 },
+"https://www.linkedin.com/jobs/view/4501388841/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 0,
+"fr": false,
+"front": 6,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4854,
+"ok": true,
+"ops": 1,
+"opsy": false,
+"q": "7+ years of experience in a Commercial / Corporate Banking environment and/or similar, focused on Diversified, Project Finance or Energy industries.",
+"y": 7.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4501493999/": {
 "cfa": "",
 "cpa": false,
@@ -8125,6 +8522,25 @@
 "yd": [
 "investing"
 ],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4501850578/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-15",
+"fpa": 4,
+"fr": false,
+"front": 20,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5948,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
 "yh": null
 },
 "https://www.linkedin.com/jobs/view/4501947346/": {
