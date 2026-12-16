@@ -2123,10 +2123,10 @@
 "yd": [],
 "yh": null
 },
-"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4533192009": {
+"https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4533180009": {
 "cfa": "mention",
 "cpa": false,
-"d": "2026-12-10",
+"d": "2026-12-16",
 "fpa": 1,
 "fr": true,
 "front": 3,
@@ -6442,124 +6442,6 @@
 ],
 "yh": null
 },
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50608219": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5607,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Experience: 1 year to less than 2 years.",
-"y": 1.0,
-"yd": [
-"general"
-],
-"yh": null
-},
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50890383": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 1,
-"fr": true,
-"front": 3,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6935,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50915072": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 0,
-"fr": true,
-"front": 1,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5709,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50933219": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-15",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 3009,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50933271": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-15",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 2951,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50933272": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-15",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4407,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "At least two years classroom teaching experience3.",
-"y": 2,
-"yd": [
-"general"
-],
-"yh": null
-},
 "https://www.leithwheeler.com/careers#gestionnaire-de-portefeuille-actions": {
 "cfa": "",
 "cpa": false,
@@ -6638,27 +6520,6 @@
 "deals"
 ],
 "yh": null
-},
-"https://www.linkedin.com/jobs/view/4446911451/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 0,
-"fr": false,
-"front": 19,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 6508,
-"ok": true,
-"ops": 1,
-"opsy": false,
-"q": "1-3 years of experience in the analysis of fixed income instruments such as public bonds, private debt placements, and commercial mortgages as well as alternative funds, gained in commercial, corporate, or investment …",
-"y": 1.0,
-"yd": [
-"investing"
-],
-"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4451028055/": {
 "cfa": "",
@@ -6764,28 +6625,6 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4481363270/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 16,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5328,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 4 years of M&A experience, working in private equity, investment banking, transaction advisory, corporate development or a software-specific industry.",
-"y": 4.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
 "https://www.linkedin.com/jobs/view/4487858765/": {
 "cfa": "mention",
 "cpa": false,
@@ -6827,47 +6666,6 @@
 "yd": [
 "investing"
 ],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4490960213/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 0,
-"fr": false,
-"front": 38,
-"inv": true,
-"jr": true,
-"mba": false,
-"n": 6881,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Ideally 1–3 years of relevant experience in fixed income, credit trading, investment management, capital markets or a related buy-side or sell-side role.",
-"y": 1.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
-},
-"https://www.linkedin.com/jobs/view/4491391905/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 1,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5877,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
 "yh": null
 },
 "https://www.linkedin.com/jobs/view/4492176170/": {
@@ -6932,28 +6730,6 @@
 "investing"
 ],
 "yh": null
-},
-"https://www.linkedin.com/jobs/view/4493430190/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": true,
-"front": 15,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5523,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "5-10 years of experience in investment analysis, portfolio management, or investment research, ideally within wealth management, asset management, a family office, or an institutional investment setting.",
-"y": 5.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 10.0
 },
 "https://www.linkedin.com/jobs/view/4493999196/": {
 "cfa": "progress",
@@ -7122,27 +6898,26 @@
 "yd": [],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4496239435/": {
+"https://www.linkedin.com/jobs/view/4497814697/": {
 "cfa": "",
 "cpa": false,
 "d": "2026-12-16",
 "fpa": 0,
 "fr": false,
-"front": 16,
-"inv": true,
+"front": 0,
+"inv": false,
 "jr": false,
 "mba": false,
-"n": 5183,
+"n": 2815,
 "ok": true,
-"ops": 0,
+"ops": 2,
 "opsy": false,
-"q": "2 to 3 years of experience in deal origination, software sales/business development or investment related roles",
-"y": 2.0,
+"q": "4+ years’ experience working in the Finance sector.",
+"y": 4.0,
 "yd": [
-"investing",
-"deals"
+"general"
 ],
-"yh": 3.0
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4497830391/": {
 "cfa": "",
@@ -7162,48 +6937,6 @@
 "y": 5.0,
 "yd": [
 "ops",
-"investing"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4499755479/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 10,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 6107,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "10–15 years of investment experience, with a demonstrated track record managing complex, multi-asset portfolios and external manager management.",
-"y": 10.0,
-"yd": [
-"investing"
-],
-"yh": 15.0
-},
-"https://www.linkedin.com/jobs/view/4499758429/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 3,
-"fr": false,
-"front": 20,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 7109,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "15+ years of progressive experience in commercial real estate finance, construction lending, development finance, credit or related capital markets.",
-"y": 15.0,
-"yd": [
 "investing"
 ],
 "yh": null
@@ -7294,47 +7027,6 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4501850578/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-15",
-"fpa": 4,
-"fr": false,
-"front": 20,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5948,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4502215138/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 9,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4806,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "3 years of related experience in financial analysis, investment analysis, management consulting, banking, technology commercialization or working with technology-based small and medium-sized enterprises.",
-"y": 3.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
 "https://www.linkedin.com/jobs/view/4502778759/": {
 "cfa": "",
 "cpa": false,
@@ -7352,28 +7044,6 @@
 "q": "",
 "y": null,
 "yd": [],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4503029536/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 20,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5884,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "A minimum of 2 years of experience in investment banking, mergers and acquisitions, or transaction advisory is required",
-"y": 2.0,
-"yd": [
-"investing",
-"deals"
-],
 "yh": null
 },
 "https://www.originmerchant.com/wp-content/uploads/2026/10/Origin-Merchant-Partners-2027-Summer-Analyst-Montreal.pdf": {
