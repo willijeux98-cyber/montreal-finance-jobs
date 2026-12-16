@@ -1,17 +1,5 @@
 {
 "_v": 2,
-"http://www.squarespace.com/about/careers?gh_jid=8392750": {
-"bar": false,
-"d": "2026-12-16",
-"nospon": false,
-"ok": true,
-"pay": [
-185500,
-299000
-],
-"spon": false,
-"yrs": 10
-},
 "http://www.squarespace.com/about/careers?gh_jid=8392753": {
 "bar": false,
 "d": "2026-12-16",
@@ -35,6 +23,18 @@
 ],
 "spon": false,
 "yrs": null
+},
+"http://www.squarespace.com/about/careers?gh_jid=8494016": {
+"bar": false,
+"d": "2026-12-16",
+"nospon": false,
+"ok": true,
+"pay": [
+185500,
+299000
+],
+"spon": false,
+"yrs": 10
 },
 "https://aig.wd1.myworkdayjobs.com/aig/job/NY-New-York/Corporate-Secretary-Technology---Operations-Analyst_JR2603081": {
 "bar": false,
@@ -8304,18 +8304,6 @@
 "spon": false,
 "yrs": 9
 },
-"https://www.builtinboston.com/job/senior-director-developer-platform-and-experiences/13548376": {
-"bar": false,
-"d": "2026-12-16",
-"nospon": false,
-"ok": true,
-"pay": [
-237500,
-395500
-],
-"spon": false,
-"yrs": 10
-},
 "https://www.builtinboston.com/job/senior-engineer/12376048": {
 "bar": true,
 "d": "2026-12-05",
@@ -11325,6 +11313,15 @@
 74000,
 124000
 ],
+"spon": false,
+"yrs": null
+},
+"https://www.builtinnyc.com/job/power-platform-engineer/12367190": {
+"bar": false,
+"d": "2026-12-16",
+"nospon": false,
+"ok": true,
+"pay": null,
 "spon": false,
 "yrs": null
 },
@@ -14487,18 +14484,6 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.compass.com/careers?gh_jid=8226313": {
-"bar": false,
-"d": "2026-12-16",
-"nospon": false,
-"ok": true,
-"pay": [
-210000,
-230000
-],
-"spon": false,
-"yrs": 10
-},
 "https://www.compass.com/careers?gh_jid=8249576": {
 "bar": false,
 "d": "2026-12-16",
@@ -14510,6 +14495,18 @@
 ],
 "spon": false,
 "yrs": 3
+},
+"https://www.compass.com/careers?gh_jid=8458656": {
+"bar": false,
+"d": "2026-12-16",
+"nospon": false,
+"ok": true,
+"pay": [
+210000,
+230000
+],
+"spon": false,
+"yrs": 10
 },
 "https://www.efinancialcareers.com/jobs-United_States-CT-Stamford-Associate_Developer.id24878462": {
 "bar": false,
@@ -14570,6 +14567,18 @@
 ],
 "spon": false,
 "yrs": 15
+},
+"https://www.efinancialcareers.com/jobs-United_States-MA-Boston-Alpha_Product_Business_Analyst_AVP.id24952958": {
+"bar": false,
+"d": "2026-12-16",
+"nospon": false,
+"ok": true,
+"pay": [
+70000,
+130000
+],
+"spon": false,
+"yrs": 6
 },
 "https://www.efinancialcareers.com/jobs-United_States-MA-Boston-Corporate_Functions_Lead_Software_Engineer_-_VP_III.id24992770": {
 "bar": false,
@@ -16571,15 +16580,6 @@
 "pay": null,
 "spon": false,
 "yrs": 8
-},
-"https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Business_Analyst_-_Vice_President.id24967452": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 7
 },
 "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-Senior_Business_Analyst_-_Vice_President.id25028176": {
 "bar": false,
@@ -18951,18 +18951,6 @@
 "spon": false,
 "yrs": 7
 },
-"https://www.linkedin.com/jobs/view/4405698038/": {
-"bar": false,
-"d": "2026-12-16",
-"nospon": false,
-"ok": true,
-"pay": [
-97392,
-182594
-],
-"spon": false,
-"yrs": 5
-},
 "https://www.linkedin.com/jobs/view/4414366112/": {
 "bar": false,
 "d": "2026-12-10",
@@ -19053,18 +19041,6 @@
 "spon": false,
 "yrs": 2
 },
-"https://www.linkedin.com/jobs/view/4478764279/": {
-"bar": false,
-"d": "2026-12-16",
-"nospon": false,
-"ok": true,
-"pay": [
-77000,
-202000
-],
-"spon": false,
-"yrs": 3
-},
 "https://www.linkedin.com/jobs/view/4480380836/": {
 "bar": false,
 "d": "2026-12-12",
@@ -19073,15 +19049,6 @@
 "pay": null,
 "spon": false,
 "yrs": 2
-},
-"https://www.linkedin.com/jobs/view/4481545024/": {
-"bar": false,
-"d": "2026-12-16",
-"nospon": false,
-"ok": true,
-"pay": null,
-"spon": false,
-"yrs": 6
 },
 "https://www.linkedin.com/jobs/view/4481627420/": {
 "bar": false,
@@ -19121,18 +19088,6 @@
 "pay": [
 97000,
 120000
-],
-"spon": false,
-"yrs": 3
-},
-"https://www.linkedin.com/jobs/view/4484209959/": {
-"bar": false,
-"d": "2026-12-15",
-"nospon": false,
-"ok": true,
-"pay": [
-77000,
-202000
 ],
 "spon": false,
 "yrs": 3
@@ -19331,6 +19286,24 @@
 "pay": null,
 "spon": false,
 "yrs": 5
+},
+"https://www.linkedin.com/jobs/view/4501383331/": {
+"bar": false,
+"d": "2026-12-16",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 4
+},
+"https://www.linkedin.com/jobs/view/4502629951/": {
+"bar": true,
+"d": "2026-12-16",
+"nospon": false,
+"ok": true,
+"pay": null,
+"spon": false,
+"yrs": 2
 },
 "https://www.mongodb.com/careers/job/?gh_jid=6982487": {
 "bar": false,
