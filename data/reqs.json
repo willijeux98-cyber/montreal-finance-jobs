@@ -474,6 +474,25 @@
 ],
 "yh": 6.0
 },
+"https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Fixed-Income-Trading-Analyst_R260024556": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-16",
+"fpa": 0,
+"fr": false,
+"front": 9,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4519,
+"ok": true,
+"ops": 2,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Managing-Director---Head--Credit-and-Portfolio-Management_R260030640": {
 "cfa": "",
 "cpa": false,
@@ -2144,6 +2163,25 @@
 "yd": [],
 "yh": null
 },
+"https://careersen-mackenzieinvestments.icims.com/jobs/6381/investment-product-manager/job": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-16",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 255,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://careersen-mackenzieinvestments.icims.com/jobs/6756/summer-intern-2027---global-macro-research-analyst/job": {
 "cfa": "",
 "cpa": false,
@@ -2882,6 +2920,28 @@
 ],
 "yh": null
 },
+"https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Toronto/Investment-Banking-Associate--M-A_R2615337-2": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-16",
+"fpa": 0,
+"fr": false,
+"front": 14,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 4487,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "A minimum of two years of prior work experience in investment banking, with M&A experience strongly preferred",
+"y": 2,
+"yd": [
+"investing",
+"deals"
+],
+"yh": null
+},
 "https://emplois.bnc.ca/en_CA/careers/JobDetail/7045P-ANALYSTE/36980": {
 "cfa": "",
 "cpa": false,
@@ -3610,28 +3670,6 @@
 "general"
 ],
 "yh": 4
-},
-"https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Associ--Gestion-d-actifs-Fonds-de-croissance-du-Canada---Associate--Canada-Growth-Fund-Investment-Management_R4582": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-08",
-"fpa": 1,
-"fr": true,
-"front": 16,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7038,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Two (2) to five (5) years of relevant financial analysis, accounting, modelling, valuation and/or transactional experience in consulting or investment banking services, financing, investing or corporate development",
-"y": 2,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 5
 },
 "https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Associate--Infrastructure-Investments_R4523": {
 "cfa": "progress",
@@ -6663,25 +6701,6 @@
 "yd": [],
 "yh": null
 },
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50933219": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": true,
-"front": 0,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 3009,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://www.jobbank.gc.ca/jobsearch/jobposting/50936440": {
 "cfa": "",
 "cpa": false,
@@ -6693,6 +6712,25 @@
 "jr": false,
 "mba": false,
 "n": 2550,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50937523": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-16",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2831,
 "ok": true,
 "ops": 0,
 "opsy": false,
@@ -6780,27 +6818,6 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4446911451/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 19,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 6508,
-"ok": true,
-"ops": 1,
-"opsy": false,
-"q": "1-3 years of experience in the analysis of fixed income instruments such as public bonds, private debt placements, and commercial mortgages as well as alternative funds, gained in commercial, corporate, or investment …",
-"y": 1.0,
-"yd": [
-"investing"
-],
-"yh": 3.0
-},
 "https://www.linkedin.com/jobs/view/4451028055/": {
 "cfa": "",
 "cpa": false,
@@ -6821,27 +6838,6 @@
 "investing"
 ],
 "yh": null
-},
-"https://www.linkedin.com/jobs/view/4452290328/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 0,
-"fr": false,
-"front": 5,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 4880,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1-3 years of work experience in relevant fields such as:",
-"y": 1.0,
-"yd": [
-"general"
-],
-"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4466354481/": {
 "cfa": "",
@@ -6969,50 +6965,6 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4490960213/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 38,
-"inv": true,
-"jr": true,
-"mba": false,
-"n": 6881,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Ideally 1–3 years of relevant experience in fixed income, credit trading, investment management, capital markets or a related buy-side or sell-side role.",
-"y": 1.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
-},
-"https://www.linkedin.com/jobs/view/4492084468/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 41,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5883,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1–5 years of experience in M&A, investment banking, corporate development, private equity, or a related field.",
-"y": 1.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 5.0
-},
 "https://www.linkedin.com/jobs/view/4492176170/": {
 "cfa": "",
 "cpa": false,
@@ -7034,47 +6986,26 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4492307963/": {
-"cfa": "",
+"https://www.linkedin.com/jobs/view/4492192985/": {
+"cfa": "progress",
 "cpa": false,
 "d": "2026-12-16",
-"fpa": 1,
-"fr": false,
-"front": 23,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 8271,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "De 2 à 4 ans d’expérience en analyse de crédit.",
-"y": 2.0,
-"yd": [
-"investing"
-],
-"yh": 4.0
-},
-"https://www.linkedin.com/jobs/view/4493285834/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 0,
+"fpa": 4,
 "fr": true,
-"front": 26,
-"inv": false,
+"front": 17,
+"inv": true,
 "jr": false,
 "mba": false,
-"n": 6196,
+"n": 9924,
 "ok": true,
-"ops": 0,
+"ops": 1,
 "opsy": false,
-"q": "2 years to 4 years of credit analysis experience",
-"y": 4.0,
+"q": "Three to five years of relevant experience in credit or risk management, including credit analysis, lending, debt financing, or portfolio management.",
+"y": 3,
 "yd": [
 "investing"
 ],
-"yh": null
+"yh": 5
 },
 "https://www.linkedin.com/jobs/view/4493999196/": {
 "cfa": "progress",
@@ -7287,25 +7218,6 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4498653746/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 3,
-"fr": false,
-"front": 6,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 7098,
-"ok": true,
-"ops": 2,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://www.linkedin.com/jobs/view/4500418399/": {
 "cfa": "progress",
 "cpa": false,
@@ -7407,28 +7319,6 @@
 "q": "",
 "y": null,
 "yd": [],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4503029536/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 20,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 5884,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "A minimum of 2 years of experience in investment banking, mergers and acquisitions, or transaction advisory is required",
-"y": 2.0,
-"yd": [
-"investing",
-"deals"
-],
 "yh": null
 },
 "https://www.originmerchant.com/wp-content/uploads/2026/10/Origin-Merchant-Partners-2027-Summer-Analyst-Montreal.pdf": {
