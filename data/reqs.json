@@ -5680,27 +5680,6 @@
 ],
 "yh": 10.0
 },
-"https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Associate-Director---Commodity-Local-Market-Risk_R-0000190887": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-10",
-"fpa": 0,
-"fr": false,
-"front": 9,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 7380,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Market Risk Expertise (3–7 Years): Extensive experience in trade floor market risk functions",
-"y": 3.0,
-"yd": [
-"general"
-],
-"yh": 7.0
-},
 "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Summer-Analyst--4-months-_R-0000194942": {
 "cfa": "",
 "cpa": false,
@@ -6539,67 +6518,6 @@
 "yd": [],
 "yh": null
 },
-"https://www.bnpparibas.ca/en/jobs/credit-portfolio-manager-project-finance/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-05",
-"fpa": 0,
-"fr": false,
-"front": 14,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 8168,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 5 years of experience in commercial/investment banking, credit rating, financial modelling, or financial and credit analysis.",
-"y": 5.0,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://www.bnpparibas.ca/en/jobs/market-risk-analyst-fixed-income-structured-products/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-05",
-"fpa": 0,
-"fr": false,
-"front": 9,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 8084,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.bnpparibas.ca/en/jobs/portfolio-management-origination-active-management-associate/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-07",
-"fpa": 0,
-"fr": false,
-"front": 13,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 8201,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 3-5 years of experience in credit within a large international bank or financial services firm.",
-"y": 3.0,
-"yd": [
-"investing"
-],
-"yh": 5.0
-},
 "https://www.brex.com/careers/8606833002?gh_jid=8606833002": {
 "cfa": "",
 "cpa": false,
@@ -6663,19 +6581,19 @@
 ],
 "yh": null
 },
-"https://www.jobbank.gc.ca/jobsearch/jobposting/50890383": {
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50901112": {
 "cfa": "",
 "cpa": false,
-"d": "2026-12-16",
-"fpa": 1,
+"d": "2026-12-17",
+"fpa": 2,
 "fr": true,
 "front": 3,
 "inv": false,
 "jr": false,
 "mba": false,
-"n": 6935,
+"n": 6578,
 "ok": true,
-"ops": 0,
+"ops": 4,
 "opsy": false,
 "q": "",
 "y": null,
@@ -6758,67 +6676,27 @@
 "yd": [],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4410861031/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-14",
-"fpa": 1,
-"fr": false,
-"front": 17,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 9370,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4439360031/": {
+"https://www.linkedin.com/jobs/view/4381122954/": {
 "cfa": "",
 "cpa": false,
-"d": "2026-12-14",
+"d": "2026-12-17",
 "fpa": 0,
 "fr": false,
-"front": 17,
+"front": 33,
 "inv": true,
 "jr": false,
-"mba": true,
-"n": 4663,
+"mba": false,
+"n": 6465,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "Bachelor’s degree and a minimum of 3 years of investment banking, corporate finance and/or M&A experience with a top-tier investment bank OR a Master of Business Administration degree concentrating in Finance with rel…",
-"y": 3.0,
+"q": "0 à 3 ans d’expérience en Banque d’Investissement, Private Equity, Développement Corporate, Transaction Services ou domaine connexe",
+"y": 0.0,
 "yd": [
 "investing",
 "deals"
 ],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4451028055/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-12",
-"fpa": 2,
-"fr": true,
-"front": 15,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 6137,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "A minimum of 4 years relevant work experience in direct real estate or healthcare investing, including principal investing, fund management, investment banking / investment sales, or lending.",
-"y": 4.0,
-"yd": [
-"investing"
-],
-"yh": null
+"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4452290328/": {
 "cfa": "",
@@ -6840,6 +6718,28 @@
 "general"
 ],
 "yh": 3.0
+},
+"https://www.linkedin.com/jobs/view/4463604433/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 24,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 9831,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "2 to 5 years of experience in corporate development, investment banking, transaction advisory, private equity, or management consulting. .",
+"y": 2.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 5.0
 },
 "https://www.linkedin.com/jobs/view/4466354481/": {
 "cfa": "",
@@ -6863,24 +6763,27 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4470602369/": {
+"https://www.linkedin.com/jobs/view/4468847484/": {
 "cfa": "",
 "cpa": false,
-"d": "2026-12-14",
+"d": "2026-12-17",
 "fpa": 0,
 "fr": false,
-"front": 2,
-"inv": false,
+"front": 18,
+"inv": true,
 "jr": false,
 "mba": false,
-"n": 4998,
+"n": 5515,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
+"q": "The ideal candidate will possess 2-3 years of experience working in consulting, private equity, investment banking or other similar experience;",
+"y": 2.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 3.0
 },
 "https://www.linkedin.com/jobs/view/4484511974/": {
 "cfa": "",
@@ -6925,27 +6828,6 @@
 ],
 "yh": 3.0
 },
-"https://www.linkedin.com/jobs/view/4489033848/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": true,
-"front": 2,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5258,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "5-7 years of experience in Financial Services, Mortgages, preferably in commercial mortgages",
-"y": 5.0,
-"yd": [
-"general"
-],
-"yh": 7.0
-},
 "https://www.linkedin.com/jobs/view/4489621037/": {
 "cfa": "progress",
 "cpa": false,
@@ -6967,91 +6849,27 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4492176170/": {
+"https://www.linkedin.com/jobs/view/4492084468/": {
 "cfa": "",
 "cpa": false,
-"d": "2026-12-16",
-"fpa": 3,
-"fr": false,
-"front": 8,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 7469,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum of 5 years of experience in construction & development financing",
-"y": 5.0,
-"yd": [
-"investing"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4492192985/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 4,
-"fr": true,
-"front": 17,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 9924,
-"ok": true,
-"ops": 1,
-"opsy": false,
-"q": "Three to five years of relevant experience in credit or risk management, including credit analysis, lending, debt financing, or portfolio management.",
-"y": 3,
-"yd": [
-"investing"
-],
-"yh": 5
-},
-"https://www.linkedin.com/jobs/view/4492592862/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 1,
-"fr": true,
-"front": 19,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 5851,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum of 7 years of professional experience in real estate acquisitions, land development, infrastructure delivery or a related field.",
-"y": 7.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4493430190/": {
-"cfa": "mention",
-"cpa": false,
-"d": "2026-12-16",
+"d": "2026-12-17",
 "fpa": 0,
-"fr": true,
-"front": 15,
+"fr": false,
+"front": 41,
 "inv": true,
 "jr": false,
 "mba": false,
-"n": 5523,
+"n": 5883,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "5-10 years of experience in investment analysis, portfolio management, or investment research, ideally within wealth management, asset management, a family office, or an institutional investment setting.",
-"y": 5.0,
+"q": "1–5 years of experience in M&A, investment banking, corporate development, private equity, or a related field.",
+"y": 1.0,
 "yd": [
 "investing",
 "deals"
 ],
-"yh": 10.0
+"yh": 5.0
 },
 "https://www.linkedin.com/jobs/view/4494600981/": {
 "cfa": "",
@@ -7074,27 +6892,6 @@
 "deals"
 ],
 "yh": 4.0
-},
-"https://www.linkedin.com/jobs/view/4494657568/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": true,
-"front": 7,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 8751,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "Minimum 10-12 years of progressive experience in climate finance, infrastructure finance, development finance, investment banking, private capital mobilisation, blended finance, or related fields.",
-"y": 10.0,
-"yd": [
-"investing"
-],
-"yh": 12.0
 },
 "https://www.linkedin.com/jobs/view/4494737001/": {
 "cfa": "",
@@ -7156,6 +6953,28 @@
 "y": 2,
 "yd": [
 "investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4495977776/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 23,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 3785,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum of two years of relevant experience in M&A, investment banking, private equity, corporate development or a related field.",
+"y": 2,
+"yd": [
+"investing",
+"deals"
 ],
 "yh": null
 },
@@ -7221,6 +7040,28 @@
 "y": 5.0,
 "yd": [
 "investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4502215138/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 9,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4771,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "3 years of related experience in financial analysis, investment analysis, management consulting, banking, technology commercialization or working with technology-based small and medium-sized enterprises.",
+"y": 3.0,
+"yd": [
+"investing",
+"deals"
 ],
 "yh": null
 },
