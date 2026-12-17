@@ -2982,28 +2982,6 @@
 ],
 "yh": null
 },
-"https://emplois.bnc.ca/en_CA/careers/JobDetail/Alberta-Canada-70021-Analyst-Calgary-IB/36601": {
-"cfa": "",
-"cpa": false,
-"d": "2026-11-07",
-"fpa": 0,
-"fr": false,
-"front": 10,
-"inv": false,
-"jr": true,
-"mba": false,
-"n": 6614,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1 to 3 years of experience in upstream oil and gas, reserves evaluation, investment banking, equity research, capital markets and/or energy/infrastructure",
-"y": 1.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
-},
 "https://emplois.bnc.ca/en_CA/careers/JobDetail/Alberta-Canada-7095P-Analyst-IB-Calgary/36899": {
 "cfa": "",
 "cpa": false,
@@ -5304,25 +5282,6 @@
 "yd": [],
 "yh": null
 },
-"https://radical.getro.com/jobs#revops-deal-desk-analyst": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-16",
-"fpa": 0,
-"fr": false,
-"front": 2,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 2535,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/CALGARY-Alberta-Canada/XMLNAME-2028-Capital-Markets--Global-Markets-Program-Summer-Analyst--4-Months-_R-0000195090": {
 "cfa": "",
 "cpa": false,
@@ -6518,6 +6477,67 @@
 "yd": [],
 "yh": null
 },
+"https://www.bnpparibas.ca/en/jobs/credit-portfolio-manager-project-finance/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 15,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 8209,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 5 years of experience in commercial/investment banking, credit rating, financial modelling, or financial and credit analysis.",
+"y": 5.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.bnpparibas.ca/en/jobs/market-risk-analyst-fixed-income-structured-products/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 9,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 8084,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.bnpparibas.ca/en/jobs/portfolio-management-origination-active-management-associate/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 13,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 8201,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 3-5 years of experience in credit within a large international bank or financial services firm.",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": 5.0
+},
 "https://www.brex.com/careers/8606833002?gh_jid=8606833002": {
 "cfa": "",
 "cpa": false,
@@ -6638,6 +6658,46 @@
 "yd": [],
 "yh": null
 },
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50942001": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 6557,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50942367": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 5801,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Experience: 3 years to less than 5 years.",
+"y": 3.0,
+"yd": [
+"general"
+],
+"yh": null
+},
 "https://www.leithwheeler.com/careers#gestionnaire-de-portefeuille-actions": {
 "cfa": "",
 "cpa": false,
@@ -6698,6 +6758,109 @@
 ],
 "yh": 3.0
 },
+"https://www.linkedin.com/jobs/view/4405954610/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 5,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2637,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4416333317/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 19,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 3566,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "2+ years of experience trading options, equities, futures, or related products in a professional trading environment",
+"y": 2.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4446185850/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 2,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 3102,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "A minimum of 3 years in an Investor Services role in a Hedge Fund Administrator",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4446911451/": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 19,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 6508,
+"ok": true,
+"ops": 1,
+"opsy": false,
+"q": "1-3 years of experience in the analysis of fixed income instruments such as public bonds, private debt placements, and commercial mortgages as well as alternative funds, gained in commercial, corporate, or investment …",
+"y": 1.0,
+"yd": [
+"investing"
+],
+"yh": 3.0
+},
+"https://www.linkedin.com/jobs/view/4451028055/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 2,
+"fr": true,
+"front": 15,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 6137,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "A minimum of 4 years relevant work experience in direct real estate or healthcare investing, including principal investing, fund management, investment banking / investment sales, or lending.",
+"y": 4.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4452290328/": {
 "cfa": "",
 "cpa": false,
@@ -6719,71 +6882,88 @@
 ],
 "yh": 3.0
 },
-"https://www.linkedin.com/jobs/view/4463604433/": {
-"cfa": "progress",
+"https://www.linkedin.com/jobs/view/4471533145/": {
+"cfa": "",
 "cpa": false,
 "d": "2026-12-17",
 "fpa": 0,
 "fr": false,
-"front": 24,
-"inv": true,
+"front": 9,
+"inv": false,
 "jr": false,
 "mba": false,
-"n": 9831,
+"n": 4662,
 "ok": true,
-"ops": 0,
+"ops": 4,
 "opsy": false,
-"q": "2 to 5 years of experience in corporate development, investment banking, transaction advisory, private equity, or management consulting. .",
-"y": 2.0,
+"q": "What you must bring to this role: 8+ years of experience in QA Leadership, Test Management, or End-to-End Testing roles within Capital Markets.",
+"y": 8.0,
 "yd": [
-"investing",
-"deals"
+"investing"
 ],
-"yh": 5.0
+"yh": null
 },
-"https://www.linkedin.com/jobs/view/4466354481/": {
-"cfa": "",
+"https://www.linkedin.com/jobs/view/4478436963/": {
+"cfa": "mention",
 "cpa": false,
-"d": "2026-12-14",
+"d": "2026-12-17",
 "fpa": 0,
 "fr": false,
-"front": 68,
-"inv": true,
+"front": 8,
+"inv": false,
 "jr": false,
 "mba": false,
-"n": 13946,
+"n": 5960,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "2+ ans d’expérience en marchés des capitaux, capital-investissement, capital de risque, investissement de type « acheter et conserver » ou fusions et acquisitions.",
+"q": "2+ years experience in investment research or related positions",
 "y": 2.0,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4479215781/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 6,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 7736,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "3+ years of experience in investment banking, venture capital, private equity, management consulting, hedge fund analysis, or an early-stage startup, backgrounds where forming and defending a view under pressure is th…",
+"y": 3.0,
 "yd": [
 "investing",
 "deals"
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4468847484/": {
+"https://www.linkedin.com/jobs/view/4481906943/": {
 "cfa": "",
 "cpa": false,
 "d": "2026-12-17",
 "fpa": 0,
 "fr": false,
-"front": 18,
-"inv": true,
+"front": 7,
+"inv": false,
 "jr": false,
 "mba": false,
-"n": 5515,
+"n": 1928,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "The ideal candidate will possess 2-3 years of experience working in consulting, private equity, investment banking or other similar experience;",
-"y": 2.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4484511974/": {
 "cfa": "",
@@ -6806,27 +6986,27 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4487858765/": {
-"cfa": "mention",
+"https://www.linkedin.com/jobs/view/4487261987/": {
+"cfa": "",
 "cpa": false,
-"d": "2026-12-14",
+"d": "2026-12-17",
 "fpa": 0,
 "fr": false,
-"front": 47,
-"inv": true,
+"front": 4,
+"inv": false,
 "jr": false,
 "mba": false,
-"n": 7927,
+"n": 3142,
 "ok": true,
-"ops": 0,
-"opsy": false,
-"q": "1 à 3+ ans d’expérience en banque d’investissement, capital-investissement, développement corporatif, services transactionnels ou M&A",
-"y": 1.0,
+"ops": 2,
+"opsy": true,
+"q": "4+ years’ experience working in a Hedge Fund Administration Firm with experience in all aspects of the role of an Investor Services Administrator.",
+"y": 4.0,
 "yd": [
-"investing",
-"deals"
+"ops",
+"investing"
 ],
-"yh": 3.0
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4489621037/": {
 "cfa": "progress",
@@ -6849,27 +7029,67 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4492084468/": {
+"https://www.linkedin.com/jobs/view/4491391905/": {
 "cfa": "",
 "cpa": false,
 "d": "2026-12-17",
 "fpa": 0,
 "fr": false,
-"front": 41,
-"inv": true,
+"front": 1,
+"inv": false,
 "jr": false,
 "mba": false,
-"n": 5883,
+"n": 5877,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "1–5 years of experience in M&A, investment banking, corporate development, private equity, or a related field.",
-"y": 1.0,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4494206771/": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 7,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 6583,
+"ok": true,
+"ops": 3,
+"opsy": false,
+"q": "This role requires a seasoned professional with 3+ years of relevant work experience to conduct a thorough assessment of non-investment operational risks within investment managers' businesses and deliver key insights…",
+"y": 3.0,
 "yd": [
-"investing",
-"deals"
+"investing"
 ],
-"yh": 5.0
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4494421204/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 1,
+"fr": false,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 3519,
+"ok": true,
+"ops": 6,
+"opsy": true,
+"q": "At least 5 years' experience working in the fund administration industry with experience managing staff.",
+"y": 5.0,
+"yd": [
+"ops",
+"investing"
+],
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4494600981/": {
 "cfa": "",
@@ -6893,6 +7113,27 @@
 ],
 "yh": 4.0
 },
+"https://www.linkedin.com/jobs/view/4494689784/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 21,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2427,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "3–5 years of trading experience in a major oil and gas company, commodities trading house, or banking.",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": 5.0
+},
 "https://www.linkedin.com/jobs/view/4494737001/": {
 "cfa": "",
 "cpa": false,
@@ -6913,6 +7154,28 @@
 "investing"
 ],
 "yh": 2.0
+},
+"https://www.linkedin.com/jobs/view/4494891557/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 3,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 4891,
+"ok": true,
+"ops": 4,
+"opsy": true,
+"q": "Minimum of 15+ years of investment fund accounting experience inclusive of private equity fund administration",
+"y": 15.0,
+"yd": [
+"ops",
+"investing"
+],
+"yh": null
 },
 "https://www.linkedin.com/jobs/view/4494906836/": {
 "cfa": "",
@@ -6935,6 +7198,27 @@
 ],
 "yh": 4.0
 },
+"https://www.linkedin.com/jobs/view/4495203591/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 1,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 6324,
+"ok": true,
+"ops": 3,
+"opsy": false,
+"q": "Prior experience in the fund industry of at least 3-5 years is required",
+"y": 3.0,
+"yd": [
+"investing"
+],
+"yh": 5.0
+},
 "https://www.linkedin.com/jobs/view/4495845112/": {
 "cfa": "",
 "cpa": false,
@@ -6956,25 +7240,128 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4495977776/": {
+"https://www.linkedin.com/jobs/view/4495962835/": {
 "cfa": "",
 "cpa": false,
 "d": "2026-12-17",
 "fpa": 0,
 "fr": false,
-"front": 23,
-"inv": true,
+"front": 10,
+"inv": false,
 "jr": false,
 "mba": false,
-"n": 3785,
+"n": 1616,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "Minimum of two years of relevant experience in M&A, investment banking, private equity, corporate development or a related field.",
-"y": 2,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4497676227/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 16,
+"inv": false,
+"jr": true,
+"mba": false,
+"n": 4188,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "0 to 3 years of relevant experience; co-op, internship, valuation, corporate finance or commercial real estate exposure is valued",
+"y": 0.0,
 "yd": [
-"investing",
-"deals"
+"general"
+],
+"yh": 3.0
+},
+"https://www.linkedin.com/jobs/view/4497814697/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2815,
+"ok": true,
+"ops": 2,
+"opsy": false,
+"q": "4+ years’ experience working in the Finance sector.",
+"y": 4.0,
+"yd": [
+"general"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4497830391/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 1,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 2885,
+"ok": true,
+"ops": 7,
+"opsy": true,
+"q": "5+ years’ experience working in Fund Administration, hedge funds, or private equity funds, with at least 3 of those at Supervisor level is desired.",
+"y": 5.0,
+"yd": [
+"ops",
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4499362604/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 4,
+"fr": false,
+"front": 3,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2276,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "2–8 years of financial modelling experience, preferably within real estate",
+"y": 2.0,
+"yd": [
+"general"
+],
+"yh": 8.0
+},
+"https://www.linkedin.com/jobs/view/4500296216/": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 1,
+"fr": false,
+"front": 0,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 5397,
+"ok": true,
+"ops": 5,
+"opsy": false,
+"q": "4+ years’ experience in managing a team of Fund Accountants, Senior Fund Accountants and Supervisors",
+"y": 4.0,
+"yd": [
+"investing"
 ],
 "yh": null
 },
@@ -7082,6 +7469,27 @@
 "q": "",
 "y": null,
 "yd": [],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4503218586/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 3,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4174,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Zéro (0) à cinq (5) ans d’expérience , selon le parcours professionnel et académique;",
+"y": 5,
+"yd": [
+"general"
+],
 "yh": null
 },
 "https://www.originmerchant.com/wp-content/uploads/2026/10/Origin-Merchant-Partners-2027-Summer-Analyst-Montreal.pdf": {
