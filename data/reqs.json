@@ -2775,25 +2775,6 @@
 "yd": [],
 "yh": null
 },
-"https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/London/Senior-Associate--Listed-Real-Estate---Equities-Analyst_JR00702": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-12",
-"fpa": 1,
-"fr": false,
-"front": 15,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4672,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
-},
 "https://cppib.wd10.myworkdayjobs.com/cppinvestments/job/New-York/Senior-Associate--Real-Estate_JR00985": {
 "cfa": "progress",
 "cpa": false,
@@ -4177,6 +4158,27 @@
 "deals"
 ],
 "yh": 4.0
+},
+"https://jobs.scotiabank.com/job/Toronto-Associate-Manager%2C-Investment-Distribution-Management-ON-M5H-0B4/609070617/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": true,
+"front": 8,
+"inv": true,
+"jr": true,
+"mba": false,
+"n": 6295,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Entry-level to early-career experience in asset management, financial services or an investment-related function; up to 5+ years of relevant experience is an asset.",
+"y": 0,
+"yd": [
+"investing"
+],
+"yh": 5.0
 },
 "https://jobs.scotiabank.com/job/Toronto-Associate-Portfolio-Manager-ON-M5H-0B4/609060417/": {
 "cfa": "progress",
@@ -6847,27 +6849,26 @@
 ],
 "yh": 5.0
 },
-"https://www.linkedin.com/jobs/view/4493999196/": {
-"cfa": "progress",
+"https://www.linkedin.com/jobs/view/4492307963/": {
+"cfa": "",
 "cpa": false,
 "d": "2026-12-17",
-"fpa": 0,
-"fr": true,
-"front": 11,
+"fpa": 1,
+"fr": false,
+"front": 23,
 "inv": false,
 "jr": false,
 "mba": false,
-"n": 4505,
+"n": 8271,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "2-5 years of relevant real estate investment experience at a pension fund, endowment, foundation, consulting firm, fund of funds, or investment manager or equivalent",
+"q": "De 2 à 4 ans d’expérience en analyse de crédit.",
 "y": 2.0,
 "yd": [
-"investing",
-"deals"
+"investing"
 ],
-"yh": 5.0
+"yh": 4.0
 },
 "https://www.linkedin.com/jobs/view/4494657950/": {
 "cfa": "",
@@ -6890,6 +6891,49 @@
 "deals"
 ],
 "yh": null
+},
+"https://www.linkedin.com/jobs/view/4494660841/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 0,
+"fr": false,
+"front": 15,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 9979,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 12 years of experience originating, structuring, and executing transactions in a DFI/MDB, banking, insurance, asset management, or institutional investment environment, including experience mobilizing private …",
+"y": 12.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4495409122/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-17",
+"fpa": 3,
+"fr": false,
+"front": 5,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4124,
+"ok": true,
+"ops": 0,
+"opsy": true,
+"q": "3 à 5 ans d’expérience en opérations financières",
+"y": 3.0,
+"yd": [
+"ops"
+],
+"yh": 5.0
 },
 "https://www.linkedin.com/jobs/view/4495549696/": {
 "cfa": "progress",
