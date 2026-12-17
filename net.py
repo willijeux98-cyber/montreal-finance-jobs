@@ -2,7 +2,7 @@
 The safety net: sweeps of public job searches for Canadian high-finance roles at firms the board list doesn't read
 directly (boutique hedge funds, search funds, small PE and VC shops that only post on LinkedIn).
 
-  LinkedIn            logged-out job search, all of Canada, entry and associate level, last 30 days
+  LinkedIn            logged-out job search, all of Canada plus a Montreal pass, entry and associate level, last 30 days
   Job Bank            Government of Canada job bank, all of Canada, newest first
   eFinancialCareers   the finance job board's own search API, Toronto / Montreal / Vancouver / Calgary
 
@@ -12,6 +12,7 @@ boards missed.
 import datetime as dt
 import html
 import os
+import random
 import re
 import time
 
@@ -65,25 +66,52 @@ STATS = {"li_requests": 0, "li_limited": 0, "li_cards": 0, "li_unique": 0, "jb_r
          "efc_requests": 0, "efc_cards": 0}
 
 
+# Montreal gets its own pass: small Montreal shops (family offices, boutiques) that post only on LinkedIn sink below
+# Toronto in a Canada-wide search.
+MTL_QUERIES = [
+    "investment analyst", "private equity", "equity research", "hedge fund", "family office", "portfolio analyst",
+    "M&A analyst", "corporate development", "investment banking", "analyste investissement", "analyste placements",
+    "fusions et acquisitions", "capital de risque", "gestion de portefeuille",
+]
+LI_PAUSE = 4.0   # seconds between pages; at 1.5 s LinkedIn throttled most of each sweep (55 of 87 calls, 16 Dec)
+
+
+def _li_plan():
+    """Every (query, place) pair, rotated by build so a throttled sweep doesn't starve the same queries every time."""
+    plan = [(q, "Canada") for q in QUERIES] + [(q, "Montreal, Quebec, Canada") for q in MTL_QUERIES]
+    if QUICK:
+        return plan[:6]
+    k = int(time.time() // 7200) * 7 % len(plan)
+    return plan[k:] + plan[:k]
+
+
 def linkedin(budget=None):
-    """LinkedIn's public (logged-out) job search: all of Canada, entry and associate level (f_E=2,3), last 30 days.
-    10 results a page; one request at a time, with patient retries when LinkedIn asks us to slow down. Stops after
+    """LinkedIn's public (logged-out) job search: all of Canada plus a Montreal pass, entry and associate level
+    (f_E=2,3), last 30 days. 10 results a page; one request at a time, paced, and when LinkedIn says slow down the
+    sweep cools off and retries the same page instead of moving on (moving on only meets another 429). Stops after
     `budget` seconds whatever happens."""
     budget = budget or (120 if QUICK else 1500)
     out, seen, read = [], set(), 0
     t0 = time.time()
     s = requests.Session()
     s.headers.update(UA)
-    for q in QUERIES[:6] if QUICK else QUERIES:
+
+    def left():
+        return budget - (time.time() - t0)
+
+    for q, place in _li_plan():
         for start in range(0, 250, 10):
-            if time.time() - t0 > budget:
+            if left() <= 0:
                 STATS["li_unique"] = len(out)
                 return out, read
             r = None
-            for wait in (0, 20, 45):
-                time.sleep(wait)
+            for wait in (0, 30, 90, 180):
+                if wait:
+                    if left() < wait:
+                        break
+                    time.sleep(wait + random.uniform(0, 5))
                 STATS["li_requests"] += 1
-                r = s.get(LI_URL, params={"keywords": q, "location": "Canada", "f_TPR": "r2592000", "f_E": "2,3",
+                r = s.get(LI_URL, params={"keywords": q, "location": place, "f_TPR": "r2592000", "f_E": "2,3",
                                           "start": start}, timeout=40)
                 if r.status_code != 429:
                     break
@@ -112,7 +140,7 @@ def linkedin(budget=None):
                                 hq=False, net="LinkedIn"))
             if len(cards) < 10 or not fresh:
                 break
-            time.sleep(1.5)
+            time.sleep(LI_PAUSE + random.uniform(0, 2))
     STATS["li_unique"] = len(out)
     if not out and STATS["li_limited"]:
         raise RuntimeError("LinkedIn rate-limited the sweep")

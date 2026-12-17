@@ -896,10 +896,13 @@ def main():
                 errors.append(f"{label}: {type(e).__name__}" + (f" {code}" if code else ""))
                 print(f"  ! {label} failed: {e}", file=sys.stderr)
 
-    # Jarislowsky Fraser posts through Scotiabank's board: give those seats their real name
+    # Jarislowsky Fraser posts through Scotiabank's board: give those seats their real name. Its own corner of that
+    # site (jobs.scotiabank.com/JFL) is read too, so drop a Scotiabank copy of a seat already read there.
+    jfl = {fold(j["t"] or "") for j in raw if j.get("src") == "Jarislowsky Fraser"}
     for j in raw:
         if j["c"] == "Scotiabank" and re.search(r"jarislowsky|\bSJF\b", j["t"] or "", re.I):
             j["c"], j["cat"], j["hq"] = "Jarislowsky Fraser", "am", True
+    raw = [j for j in raw if not (j.get("src") == "Scotiabank" and j["c"] == "Jarislowsky Fraser" and fold(j["t"] or "") in jfl)]
 
     # The net: keep a row only if its firm's own board didn't already give us postings
     from sources import CA_HQ

@@ -320,6 +320,32 @@ def rmk(name, cat, hq, base):
     return out, len(out)
 
 
+RMK_ROW = re.compile(r'<tr class="data-row".*?</tr>', re.S)
+
+
+def rmk_search(name, cat, hq, base):
+    """A firm's own corner of a SuccessFactors site (Jarislowsky Fraser at jobs.scotiabank.com/JFL): its sitemap is
+    the parent's, so read the search pages instead, 25 jobs a page."""
+    out, seen, root = [], set(), re.match(r"https?://[^/]+", base).group(0)
+    for start in range(0, 500, 25):
+        t = _get(base.rstrip("/") + "/search/", params={"q": "", "locationsearch": "", "startrow": start},
+                 headers={**UA, "Accept": "text/html"}).text
+        fresh = 0
+        for row in RMK_ROW.findall(t):
+            a = re.search(r'<a[^>]+class="jobTitle-link"[^>]+href="([^"]+)"[^>]*>(.*?)</a>', row, re.S)
+            if not a or a.group(1) in seen:
+                continue
+            seen.add(a.group(1))
+            fresh += 1
+            loc = re.search(r'<span class="jobLocation">\s*(.*?)\s*</span>', row, re.S)
+            title = _clean(a.group(2).replace("&amp;apos;", "'"))
+            link = root + html.unescape(html.unescape(a.group(1)))   # hrefs arrive double-escaped ("&amp;apos;")
+            out.append(_p(name, cat, title, _clean(loc.group(1)) if loc else "", link, None, hq))
+        if fresh < 25:
+            break
+    return out, len(out)
+
+
 def jibe(name, cat, hq, base):
     """Jibe career sites (KPMG): JSON API. Only a User-Agent header, or it returns nothing. Searched city by city."""
     out, seen = [], set()
@@ -497,6 +523,17 @@ def careers_page(name, cat, hq, url):
     if not out:   # job cards often wrap each title in <header>/<footer>: look again without stripping those
         strip = False
         out = _scan_careers(t, name, cat, hq, url, strip_chrome=False)
+    if not out:   # the list sits in an embedded job board (Sigma-RH, Jobillico...): read the frame instead
+        for src in re.findall(r'<iframe[^>]+src=["\'](https?://[^"\']+)["\']', t, re.I)[:2]:
+            if re.search(r"youtube|vimeo|google|maps|cookie", src, re.I):
+                continue
+            try:
+                ft = _get(html.unescape(src), headers={**UA, "Accept": "text/html"}).text
+            except Exception:
+                continue
+            out = _scan_careers(ft, name, cat, hq, html.unescape(src), strip_chrome=False)
+            if out:
+                return out, len(out)
     # paged listings (Drupal / WordPress "?page=1"): follow up to 6 more pages
     if out and re.search(r'href="[^"]*[?&]page=1\b', t):
         have = {j["u"] for j in out}
@@ -585,6 +622,7 @@ FETCHERS = {
     "teamtailor": lambda n, c, h, k: teamtailor(n, c, h, k),
     "ultipro": lambda n, c, h, k: ultipro(n, c, h, *k),
     "rmk": lambda n, c, h, k: rmk(n, c, h, k),
+    "rmk_search": lambda n, c, h, k: rmk_search(n, c, h, k),
     "workday_fr": lambda n, c, h, k: workday(n, c, h, k[0], int(k[1]), k[2], lang="fr-CA"),
     "phenom": lambda n, c, h, k: phenom(n, c, h, *k),
     "lbc": lambda n, c, h, k: lbc(n, c, h, k),
@@ -789,6 +827,10 @@ MANUAL = [
     ("oracle", ["https://fa-ewqm-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1"], "Innergex", "corpdev"),
     ("ashby", "lightspeedhq", "Lightspeed", "corpdev"),
     ("rmk", "https://talent.metro.ca", "Metro", "corpdev"),
+    # added 17 Dec 2026, Montreal coverage audit: firms whose careers pages hand off to a job system discovery missed
+    ("workday", ["lifeworks", 3, "External"], "TELUS Health", "am"),   # TELUS Health's board (ex-LifeWorks)
+    ("rmk", "https://careers.telus.com", "TELUS", "corpdev"),
+    ("rmk_search", "https://jobs.scotiabank.com/JFL", "Jarislowsky Fraser", "am"),
 ]
 
 
@@ -812,11 +854,16 @@ CAREERS_PATH = re.compile(r"career|carri|job|emploi|join|joindre|rejoindre|talen
 NEWSY_PATH = re.compile(r"/(news|nouvelles|announcements?|actualit[eé]s|blogue?|insights|news_items|investment_fund|press|communiques?)(/|$)", re.I)
 
 
+CAREERS_HOST = re.compile(r"^https?://(careers?|carrieres?|jobs|emplois?|talent|recrutement)\.", re.I)
+
+
 def real_careers_url(u):
-    """Discovery sometimes lands on a news story or blog post that mentions careers. Skip those."""
+    """Discovery sometimes lands on a news story or blog post that mentions careers. Skip those.
+    A careers subdomain counts too (carrieres.optimumfinancier.com/en/available-positions)."""
     path = re.sub(r"^https?://[^/]+", "", u or "")
     last = [x for x in path.split("/") if x][-1:] or [""]
-    return bool(CAREERS_PATH.search(path)) and not NEWSY_PATH.search(path) and last[0].count("-") <= 4
+    careersy = CAREERS_PATH.search(path) or CAREERS_HOST.match(u or "")
+    return bool(careersy) and not NEWSY_PATH.search(path) and last[0].count("-") <= 4
 
 
 def build_sources():
