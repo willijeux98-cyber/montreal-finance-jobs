@@ -661,6 +661,30 @@ def read_reqs(cands):
 
 
 SOURCES = [(lambda _s, f=f: f(), None, label) for f, label in build_sources()]
+# Strictly front-office finance (18 Dec 2026): no quant or risk seats, no tech-firm finance (FP&A, treasury), and no
+# product, data, analytics, operations, treasury, business-development or consulting-transformation titles.
+OFF_SEATS = {"quant", "fin"}
+NOT_FRONT = re.compile(r"product (manag|owner|special|strateg|lead|analyst)|\bdata\b(?! cent)|donn[ée]es|analytics|analytique|"
+                       r"digital(?! infra)|num[ée]rique|forecast|pr[ée]vision|business development|d[ée]veloppement des affaires|"
+                       r"transformation|value creation|cr[ée]ation de valeur|strategy (and|&) execution|strat[ée]gie et ex[ée]cution|"
+                       r"operations|op[ée]rations|performance|treasury|tr[ée]sorerie|market intelligence|investment consulting|"
+                       r"\bquant|quantitati|\brisk\b|\brisques?\b|"
+                       r"tutor|teacher|enseignant|domain research|investment communications|regulatory|r[ée]glementaire|"
+                       r"distribution|asset investment", re.I)
+# AI-training gig platforms and tutoring shops that dress tasks up as analyst jobs
+NOT_FRONT_FIRM = re.compile(r"crewlia|lorvale|outlier|mercor|alignerr|data ?annotation|turing\b", re.I)
+
+
+def front_office(j):
+    return (j.get("st") not in OFF_SEATS and not NOT_FRONT.search(j.get("t") or "")
+            and not NOT_FRONT_FIRM.search(j.get("c") or ""))
+
+
+def week_start(today):
+    """The board wipes every Sunday at midnight: a week runs Monday 00:00 to Sunday 23:59 (Montreal time)."""
+    return today - dt.timedelta(days=today.weekday())
+
+
 MIN_SHOW = 6   # shown from 6 up (6 = "long shot"); every investment-titled posting is still tracked so Applied can tell "still posted"
 
 
@@ -1070,6 +1094,22 @@ def main():
     print(f"job-site rows kept from earlier builds (seen in the last {NET_KEEP_DAYS} days): {len(kept_net)}")
     net_rows = {u: e for u, e in net_rows.items() if (TODAY - dt.date.fromisoformat(e["d"])).days <= NET_KEEP_DAYS}
     json.dump(net_rows, open(NET_ROWS_PATH, "w", encoding="utf-8"), ensure_ascii=False, sort_keys=True)
+
+    # front office only, and this week only: the board starts empty every Monday 00:00 and lists what was both posted
+    # and first spotted since then. `alive` keeps every live posting so Applied can still tell "still posted".
+    wk = week_start(TODAY)
+    before = len(jobs)
+    jobs = [j for j in jobs if front_office(j)]
+    off = before - len(jobs)
+
+    def this_week(j):
+        first = seen.get(j["u"])
+        if first and dt.date.fromisoformat(first) < wk:
+            return False
+        return j.get("a") is None or TODAY - dt.timedelta(days=j["a"]) >= wk
+    before = len(jobs)
+    jobs = [j for j in jobs if this_week(j)]
+    print(f"front office only: {off} seats dropped; weekly reset (since Mon {wk.isoformat()}): {before - len(jobs)} older seats off the page")
     direct = [l for _, _, l in SOURCES if not l.endswith(" sweep")]
     edition = "morning" if _NOW.hour < 11 else "midday" if _NOW.hour < 17 else "evening"
     meta = dict(run=TODAY.strftime("%a %d %b %Y"), iso=TODAY.isoformat(), at=_NOW.strftime("%H:%M"),
@@ -1077,7 +1117,7 @@ def main():
                 boards=len([l for l in direct if l not in failed]), scanned=scanned, errors=errors,
                 empty=len(empty), net=dict(read=netread, kept=netkept, dropped=netdrop, **__import__("net").STATS),
                 firms=len({j["c"] for j in jobs}), min=MIN_SHOW, tracked=len(alive), reqs=dict(REQS_STATS), wd=dict(reqs.WD_STATS),
-                profile=PROFILE)
+                profile=PROFILE, week=wk.isoformat())
 
     page = open(TEMPLATE, encoding="utf-8").read()
     payload = json.dumps({"meta": meta, "jobs": jobs, "alive": alive}, ensure_ascii=True).replace("<", "\\u003c")
