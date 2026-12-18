@@ -6338,6 +6338,25 @@
 "yd": [],
 "yh": null
 },
+"https://www.jobbank.gc.ca/jobsearch/jobposting/50960523": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": true,
+"front": 0,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 2992,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
 "https://www.leithwheeler.com/careers#gestionnaire-de-portefeuille-actions": {
 "cfa": "",
 "cpa": false,
@@ -6526,6 +6545,27 @@
 ],
 "yh": 2.0
 },
+"https://www.linkedin.com/jobs/view/4469218637/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": true,
+"front": 15,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 8236,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "3 à 5 années d’expérience professionnelle pertinente.",
+"y": 3.0,
+"yd": [
+"general"
+],
+"yh": 5.0
+},
 "https://www.linkedin.com/jobs/view/4469229387/": {
 "cfa": "progress",
 "cpa": false,
@@ -6546,46 +6586,6 @@
 "general"
 ],
 "yh": 5.0
-},
-"https://www.linkedin.com/jobs/view/4472963007/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-18",
-"fpa": 1,
-"fr": false,
-"front": 9,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 10229,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "De 5 à 10 ans d’expérience pertinente en gestion des risques, en gestion intégrée des risques, en finance, en gouvernance ou dans un domaine connexe.",
-"y": 5.0,
-"yd": [
-"general"
-],
-"yh": 10.0
-},
-"https://www.linkedin.com/jobs/view/4477885774/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-18",
-"fpa": 0,
-"fr": true,
-"front": 7,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 4166,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "",
-"y": null,
-"yd": [],
-"yh": null
 },
 "https://www.linkedin.com/jobs/view/4477890419/": {
 "cfa": "progress",
@@ -6623,28 +6623,6 @@
 "q": "2+ years of transactional services experience and 5+ years of total experience of accounting and/or finance experience in a consulting and/or corporate environment including",
 "y": 5.0,
 "yd": [
-"deals"
-],
-"yh": null
-},
-"https://www.linkedin.com/jobs/view/4479215781/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-18",
-"fpa": 0,
-"fr": false,
-"front": 6,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7736,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "3+ years of experience in investment banking, venture capital, private equity, management consulting, hedge fund analysis, or an early-stage startup, backgrounds where forming and defending a view under pressure is th…",
-"y": 3.0,
-"yd": [
-"investing",
 "deals"
 ],
 "yh": null
@@ -6924,6 +6902,70 @@
 ],
 "yh": 5.0
 },
+"https://www.linkedin.com/jobs/view/4494189889/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 2,
+"fr": true,
+"front": 1,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 7650,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum de 5 ans d’expérience en gestion d’une marque nationale ou d’un portefeuille de fournisseurs, incluant une responsabilité liée aux résultats financiers (P&L).",
+"y": 5.0,
+"yd": [
+"general"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4494657568/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": true,
+"front": 7,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 8749,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum 10-12 years of progressive experience in climate finance, infrastructure finance, development finance, investment banking, private capital mobilisation, blended finance, or related fields.",
+"y": 10.0,
+"yd": [
+"investing"
+],
+"yh": 12.0
+},
+"https://www.linkedin.com/jobs/view/4494657950/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": false,
+"front": 18,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 12743,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum de 12 années d'expérience dans l'origination, la structuration et l'exécution de transactions au sein d'une IFD, d'une BMD, d'une institution bancaire, d'une compagnie d'assurance, d'une société de gestion d'a…",
+"y": 12.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": null
+},
 "https://www.linkedin.com/jobs/view/4494660841/": {
 "cfa": "",
 "cpa": false,
@@ -7194,27 +7236,6 @@
 ],
 "yh": 4.0
 },
-"https://www.linkedin.com/jobs/view/4500515197/": {
-"cfa": "progress",
-"cpa": false,
-"d": "2026-12-18",
-"fpa": 0,
-"fr": false,
-"front": 31,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 7882,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "5+ years of relevant experience in commercial real estate investment, private equity, investment banking, or a related field, with direct involvement in acquisition, disposition, or development transactions, preferabl…",
-"y": 5.0,
-"yd": [
-"investing"
-],
-"yh": null
-},
 "https://www.linkedin.com/jobs/view/4501487389/": {
 "cfa": "",
 "cpa": false,
@@ -7297,26 +7318,27 @@
 "yd": [],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4503759835/": {
-"cfa": "",
+"https://www.linkedin.com/jobs/view/4502986967/": {
+"cfa": "progress",
 "cpa": false,
 "d": "2026-12-18",
 "fpa": 0,
 "fr": false,
-"front": 0,
-"inv": false,
+"front": 17,
+"inv": true,
 "jr": false,
 "mba": false,
-"n": 715,
+"n": 3854,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "More than 10 years of relevant project management experience in large-scale contexts",
-"y": 10.0,
+"q": "3–5 years of relevant experience within real estate investments, private equity, investment banking, management consulting, or a related field.",
+"y": 3.0,
 "yd": [
-"general"
+"investing",
+"deals"
 ],
-"yh": null
+"yh": 5.0
 },
 "https://www.originmerchant.com/wp-content/uploads/2026/10/Origin-Merchant-Partners-2027-Summer-Analyst-Montreal.pdf": {
 "cfa": "",
