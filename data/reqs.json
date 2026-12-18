@@ -2436,27 +2436,6 @@
 ],
 "yh": null
 },
-"https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Conseiller-principal-ou-conseillre-principale--Dveloppement-de-produits-d-investissement_R2613628-1": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-12",
-"fpa": 0,
-"fr": true,
-"front": 1,
-"inv": false,
-"jr": false,
-"mba": false,
-"n": 3040,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "A minimum of eight years of relevant experience",
-"y": 8,
-"yd": [
-"general"
-],
-"yh": null
-},
 "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Expert-ou-experte-en-infrastructure--cls-publiques--PKI---Cryptographie_R2613878-1": {
 "cfa": "",
 "cpa": false,
@@ -3714,6 +3693,28 @@
 "general"
 ],
 "yh": null
+},
+"https://jobs.scotiabank.com/job/Toronto-Associate%2C-Investment-Banking%2C-Mining-&-Metals-Toronto%2C-ON-ON-M5H0B4/604138417/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": true,
+"front": 19,
+"inv": true,
+"jr": true,
+"mba": false,
+"n": 7425,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "2 to 4 years of capital markets, accounting or financial valuation work experience",
+"y": 2.0,
+"yd": [
+"investing",
+"deals"
+],
+"yh": 4.0
 },
 "https://jobs.scotiabank.com/job/Toronto-Associate-Director%2C-Equity-Quant-ON-M5H1H1/603422617/": {
 "cfa": "",
@@ -6393,47 +6394,23 @@
 "yd": [],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4381122954/": {
+"https://www.linkedin.com/jobs/view/4470602369/": {
 "cfa": "",
 "cpa": false,
-"d": "2026-12-17",
+"d": "2026-12-18",
 "fpa": 0,
 "fr": false,
-"front": 33,
-"inv": true,
-"jr": false,
-"mba": false,
-"n": 6465,
-"ok": true,
-"ops": 0,
-"opsy": false,
-"q": "0 à 3 ans d’expérience en Banque d’Investissement, Private Equity, Développement Corporate, Transaction Services ou domaine connexe",
-"y": 0.0,
-"yd": [
-"investing",
-"deals"
-],
-"yh": 3.0
-},
-"https://www.linkedin.com/jobs/view/4446885163/": {
-"cfa": "",
-"cpa": false,
-"d": "2026-12-17",
-"fpa": 0,
-"fr": false,
-"front": 10,
+"front": 2,
 "inv": false,
 "jr": false,
 "mba": false,
-"n": 4281,
+"n": 4998,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "Minimum of 1 year of investment banking at a financial analyst level REQUIRED (2 years are preferred)",
-"y": 2.0,
-"yd": [
-"investing"
-],
+"q": "",
+"y": null,
+"yd": [],
 "yh": null
 },
 "https://www.linkedin.com/jobs/view/4489621037/": {
@@ -6457,60 +6434,185 @@
 ],
 "yh": null
 },
-"https://www.linkedin.com/jobs/view/4495977776/": {
+"https://www.linkedin.com/jobs/view/4490947906/": {
 "cfa": "",
 "cpa": false,
-"d": "2026-12-17",
+"d": "2026-12-18",
 "fpa": 0,
 "fr": false,
-"front": 23,
-"inv": true,
-"jr": false,
+"front": 2,
+"inv": false,
+"jr": true,
 "mba": false,
-"n": 3785,
+"n": 5715,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "Minimum of two years of relevant experience in M&A, investment banking, private equity, corporate development or a related field.",
+"q": "1-3 years of experience working in investment risk analysis, reporting, and technology.",
+"y": 1.0,
+"yd": [
+"investing"
+],
+"yh": 3.0
+},
+"https://www.linkedin.com/jobs/view/4492667724/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": true,
+"front": 2,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 3676,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "De deux à cinq ans d’expérience pertinente en investissement immobilier auprès d’une caisse de retraite, d’un fonds de dotation, d’une fondation, d’une société de conseil, d’un fonds de fonds, d’une société de gestion…",
+"y": 2,
+"yd": [
+"investing"
+],
+"yh": 5
+},
+"https://www.linkedin.com/jobs/view/4495845112/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": true,
+"front": 13,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 4990,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Minimum de deux ans d’expérience en modélisation financière et en analyse des investissements immobiliers.",
+"y": 2,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4495960968/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": false,
+"front": 7,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 1208,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "",
+"y": null,
+"yd": [],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4500418399/": {
+"cfa": "progress",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 1,
+"fr": false,
+"front": 22,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 3304,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "Two to four years’ experience in investment banking (M&A), private equity, transaction advisory, corporate development or another deal-oriented corporate finance role",
 "y": 2,
 "yd": [
 "investing",
 "deals"
 ],
-"yh": null
+"yh": 4
 },
-"https://www.linkedin.com/jobs/view/4497676227/": {
-"cfa": "",
+"https://www.linkedin.com/jobs/view/4500749274/": {
+"cfa": "mention",
 "cpa": false,
-"d": "2026-12-17",
-"fpa": 0,
+"d": "2026-12-18",
+"fpa": 1,
 "fr": false,
-"front": 16,
+"front": 8,
 "inv": false,
-"jr": true,
+"jr": false,
 "mba": false,
-"n": 4188,
+"n": 8185,
 "ok": true,
 "ops": 0,
 "opsy": false,
-"q": "0 to 3 years of relevant experience; co-op, internship, valuation, corporate finance or commercial real estate exposure is valued",
-"y": 0.0,
+"q": "1+ years of experience in the investment industry",
+"y": 1.0,
 "yd": [
-"general"
+"investing"
 ],
-"yh": 3.0
+"yh": null
 },
-"https://www.linkedin.com/jobs/view/4502254629/": {
+"https://www.linkedin.com/jobs/view/4501933979/": {
 "cfa": "",
 "cpa": false,
-"d": "2026-12-17",
-"fpa": 0,
+"d": "2026-12-18",
+"fpa": 3,
 "fr": false,
 "front": 3,
 "inv": true,
-"jr": true,
+"jr": false,
 "mba": false,
-"n": 3029,
+"n": 7286,
+"ok": true,
+"ops": 1,
+"opsy": true,
+"q": "Minimum three (3) years of experience in utility planning, asset management, business analytics, engineering analysis, data analytics, or related fields.",
+"y": 3,
+"yd": [
+"ops",
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4502031610/": {
+"cfa": "mention",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 2,
+"fr": false,
+"front": 4,
+"inv": false,
+"jr": false,
+"mba": false,
+"n": 7516,
+"ok": true,
+"ops": 0,
+"opsy": false,
+"q": "A minimum of four years of relevant investment management experience.",
+"y": 4,
+"yd": [
+"investing"
+],
+"yh": null
+},
+"https://www.linkedin.com/jobs/view/4502778759/": {
+"cfa": "",
+"cpa": false,
+"d": "2026-12-18",
+"fpa": 0,
+"fr": false,
+"front": 4,
+"inv": true,
+"jr": false,
+"mba": false,
+"n": 3026,
 "ok": true,
 "ops": 0,
 "opsy": false,
